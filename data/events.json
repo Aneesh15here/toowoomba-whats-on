@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T02:40:26.502Z",
+  "generatedAt": "2026-11-28T16:52:00.858Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,10 +27,10 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 56,
+      "kept": 54,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 56 earlier listing(s) from this source."
+        "Kept 54 earlier listing(s) from this source."
       ]
     },
     {
@@ -47,7 +47,7 @@
       "id": "meetup",
       "ok": true,
       "parsed": 8,
-      "kept": 4,
+      "kept": 3,
       "error": null,
       "notes": [
         "Reads the public find page for au--toowoomba. Disallowed query strings are not used."
@@ -95,7 +95,7 @@
       "id": "garage",
       "ok": true,
       "parsed": 2,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "notes": [
         "Facebook and Instagram are not fetched. List those sales through the share form.",
@@ -127,148 +127,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/indelarts-film-empiretheatre-t4-2026"
-    },
-    {
-      "id": "adb723b400019b36",
-      "kind": "garage",
-      "title": "ALL MUST GO!",
-      "start": "2026-11-28T10:00:00+10:00",
-      "end": "2026-11-28T14:00:00+10:00",
-      "allDay": false,
-      "venue": "Private house",
-      "suburb": "South Toowoomba",
-      "address": "Private house",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "garage"
-      ],
-      "source": "garage",
-      "sourceUrl": "https://www.buysearchsell.com.au/buy-sell/garage-sales/all-must-go/6386953/",
-      "summary": "SOUTH TOOWOOMBA\n 9 Tame Street\nEVERYTHING MUST GO! MASSIVE HOUSE CLEARANCE — CASH ONLY. This Saturday, the 28th, from 10 a.m. to 2 p.m. ONLY. *Games and collectibles. *Tools and gardening equipment. *Lawn mower. …",
-      "items": "SOUTH TOOWOOMBA\n 9 Tame Street\nEVERYTHING MUST GO! MASSIVE HOUSE CLEARANCE — CASH ONLY. This Saturday, the 28th, from 10 a.m. to 2 p.m. ONLY. *Games and collectibles. *Tools and gardening equipment. *Lawn mower. …"
-    },
-    {
-      "id": "5eebb124000ece1d",
-      "kind": "event",
-      "title": "Cruise For Kids 2026 Family-friendly Motor Vehicle Show & Shine and Community Cruise Registration",
-      "start": "2026-11-28T10:00:00+10:00",
-      "end": "2026-11-28T16:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba Showgrounds",
-      "suburb": "Glenvale",
-      "address": "CVQJ+Q9, Glenvale QLD 4350, Australia",
-      "price": "Free–$20",
-      "ageGroups": [
-        "kids",
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/copy-of-cruise-for-kids-2026-family-friendly-motor-vehicle-show-and-shine-fun-day-and-community-cruise"
-    },
-    {
-      "id": "5aa691950009af03",
-      "kind": "event",
-      "title": "Cruise For Kids 2026 Family-Friendly Motor Vehicle Show & Shine/Fun Day",
-      "start": "2026-11-28T10:00:00+10:00",
-      "end": "2026-11-28T16:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba Showgrounds",
-      "suburb": "Glenvale",
-      "address": "CVQJ+Q9, Glenvale QLD 4350, Australia",
-      "price": "Free–$5",
-      "ageGroups": [
-        "kids",
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/cruise-for-kids-2026-family-friendly-motor-vehicle-show-and-shine-fun-day-and-community-cruise"
-    },
-    {
-      "id": "2186a085000405b0",
-      "kind": "event",
-      "title": "Conscious dancing leading to deep relaxation",
-      "start": "2026-11-28T12:00:00+10:00",
-      "end": "2026-11-28T13:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba",
-      "suburb": "Toowoomba",
-      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/conscious-dancing-leading-to-deep-relaxation-tickets-2005497271325",
-      "summary": "Conscious dancing in person, with a casual, fun path to deep relaxation."
-    },
-    {
-      "id": "3ea7d9c700022b1f",
-      "kind": "event",
-      "title": "Rnb 90s - 2000s Before Dark",
-      "start": "2026-11-28T16:00:00+10:00",
-      "end": "2026-11-28T21:00:00+10:00",
-      "allDay": false,
-      "venue": "Cube Hotel",
-      "suburb": "Toowoomba",
-      "address": "Cube Hotel, 169 Margaret Street, Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "music"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/rnb-90s-2000s-before-dark-tickets-2002506823816",
-      "summary": "Get ready to vibe to the smoothest RnB jams from the 90s and 2000s before the sun goes down."
-    },
-    {
-      "id": "e744fb530007379f",
-      "kind": "event",
-      "title": "Live & Local @ The Powerhouse - Saturday 28 November 2026",
-      "start": "2026-11-28T18:30:00+10:00",
-      "end": "2026-11-28T22:30:00+10:00",
-      "allDay": false,
-      "venue": "The Powerhouse Toowoomba",
-      "suburb": "Toowoomba City",
-      "address": "Powerhouse, 20-26 Neil St, Toowoomba City QLD 4350, Australia",
-      "price": "Free",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/live-and-local-the-powerhouse-november-28th"
     },
     {
       "id": "5f618633000442ba",
@@ -316,28 +174,6 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/de-stress-rejuvenate-with-heartfulness-meditation-toowoomba-city-library-tickets-849276237087",
       "summary": "[Toowoomba] Heartfulness Relaxation & Meditation sessions"
-    },
-    {
-      "id": "91a98b5c000537c5",
-      "kind": "event",
-      "title": "Toowoomba Online Speed Dating for Local Singles",
-      "start": "2026-11-29T19:00:00+10:00",
-      "end": "2026-11-29T20:00:00+10:00",
-      "allDay": false,
-      "venue": "5 Victoria Street",
-      "suburb": "Toowoomba City",
-      "address": "5 Victoria St, Toowoomba City QLD 4350, Australia, Toowoomba City, au",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "meetup",
-      "sourceUrl": "https://www.meetup.com/flour-and-friends-fresh-pasta-circle/events/317593076/",
-      "summary": "Flour and Friends Fresh Pasta Circle"
     },
     {
       "id": "79d6d7630005af45",
@@ -426,6 +262,29 @@
       "source": "meetup",
       "sourceUrl": "https://www.meetup.com/community-english-class/events/317573433/",
       "summary": "Community English Class"
+    },
+    {
+      "id": "cdddb63b000d0242",
+      "kind": "event",
+      "title": "Toowoomba: A Therapist's Guide to Mobility Scooter Prescription",
+      "start": "2026-12-01T09:30:00+10:00",
+      "end": "2026-12-01T12:30:00+10:00",
+      "allDay": false,
+      "venue": "Independent Living Specialists (ILS) - Toowoomba Service Department",
+      "suburb": "Toowoomba City",
+      "address": "18 Prescott St, Toowoomba City QLD 4350, Australia",
+      "price": "Free",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "free"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/toowoomba-a-therapist-s-guide-to-mobility-scooter-prescription"
     },
     {
       "id": "6d29201500066167",
@@ -1385,6 +1244,30 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/end-of-year-celebration-6-december-2026"
+    },
+    {
+      "id": "48ef291900051462",
+      "kind": "event",
+      "title": "Nano-Smooth Look & Learn - Toowoomba",
+      "start": "2026-12-07T09:30:00+10:00",
+      "end": "2026-12-07T12:30:00+10:00",
+      "allDay": false,
+      "venue": "TAFE Queensland - Toowoomba",
+      "suburb": "Toowoomba City",
+      "address": "100 Bridge St, Toowoomba City QLD 4350, Australia",
+      "price": "Free",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education",
+        "free"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/nano-smooth-look-and-learn-toowoomba"
     },
     {
       "id": "3600ec390005fb8c",
@@ -2470,6 +2353,30 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
+    },
+    {
+      "id": "2e5473a3000a4050",
+      "kind": "event",
+      "title": "Connect and Learn - Tool Sharpening for Garden & Home",
+      "start": "2027-01-18T18:30:00+10:00",
+      "end": "2027-01-18T20:30:00+10:00",
+      "allDay": false,
+      "venue": "Level 3 Meeting Rooms, Toowoomba City Library",
+      "suburb": "Toowoomba City",
+      "address": "Herries St, Toowoomba City QLD 4350, Australia",
+      "price": "Free–$50",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education",
+        "free"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/connect-and-learn-tool-sharpening-for-garden-and-home"
     },
     {
       "id": "72be527e0002ff17",
