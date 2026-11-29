@@ -1469,6 +1469,27 @@
       "url": "https://www.facebook.com/events/1165058045977233/",
       "items": "",
       "summary": "Sunday 20 December, 4:00 pm–6:00 pm at City Golf Club, 254 South St, Toowoomba. Christmas family fun day. Free entry. Organised by City Golf Club Toowoomba."
+    },
+    {
+      "status": "approved",
+      "kind": "event",
+      "title": "Line Dancing @ TONIC – Celebration Special",
+      "start": "2026-12-09T18:00:00+10:00",
+      "end": null,
+      "allDay": false,
+      "venue": "Tonic Lounge & Bar",
+      "suburb": "Toowoomba City",
+      "address": "183-187 Margaret St, Toowoomba City",
+      "organiser": "Hope In My Boots and Tonic Lounge & Bar",
+      "price": "$15 at the door, no bookings",
+      "ageGroups": ["families"],
+      "communities": ["multicultural"],
+      "categories": [],
+      "source": "community (facebook)",
+      "sourceUrl": "https://www.facebook.com/events/1763599988296605/",
+      "url": "https://www.facebook.com/events/1763599988296605/",
+      "items": "",
+      "summary": "Wednesday 9 December, from 6:00 pm at Tonic Lounge & Bar, 183-187 Margaret St, Toowoomba City. $15 at the door, no bookings. It runs fortnightly, see listing. Organised by Hope In My Boots and Tonic Lounge & Bar. No end time was published."
     }
   ]
 }
