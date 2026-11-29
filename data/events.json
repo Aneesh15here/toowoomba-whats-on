@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:52:00.858Z",
+  "generatedAt": "2026-11-29T01:14:44.292Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,12 +25,13 @@
     },
     {
       "id": "eventbrite",
-      "ok": false,
-      "parsed": 0,
-      "kept": 54,
-      "error": "Eventbrite HTTP 405",
+      "ok": true,
+      "parsed": 79,
+      "kept": 59,
+      "error": null,
       "notes": [
-        "Kept 54 earlier listing(s) from this source."
+        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
+        "Stopped after at most 4 public result pages."
       ]
     },
     {
@@ -150,30 +151,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
-    },
-    {
-      "id": "3a82056c000a9773",
-      "kind": "event",
-      "title": "De-stress & Rejuvenate with Heartfulness meditation @Toowoomba city library",
-      "start": "2026-11-29T10:00:00+10:00",
-      "end": "2026-11-29T11:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba City Library",
-      "suburb": "Toowoomba City",
-      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/de-stress-rejuvenate-with-heartfulness-meditation-toowoomba-city-library-tickets-849276237087",
-      "summary": "[Toowoomba] Heartfulness Relaxation & Meditation sessions"
     },
     {
       "id": "79d6d7630005af45",
@@ -566,6 +543,30 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/the-society-for-tactical-regrets-and-perilous-renewal-tickets-1982486446328",
       "summary": "An ongoing series of one-shot D&D games for teenagers and young adult players of all skill levels."
+    },
+    {
+      "id": "ee9e1f5c000a9aa1",
+      "kind": "event",
+      "title": "De-stress & Rejuvenate with Heartfulness meditation @Toowoomba city library",
+      "start": "2026-12-02T17:45:00+10:00",
+      "end": "2026-12-02T18:45:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba City Library",
+      "suburb": "Toowoomba City",
+      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/de-stress-rejuvenate-with-heartfulness-meditation-toowoomba-city-library-tickets-849274672407",
+      "summary": "[Toowoomba] Heartfulness Relaxation & Meditation sessions"
     },
     {
       "id": "d175dd270001c2d1",
@@ -1085,54 +1086,6 @@
       "summary": "Fold a little piece of fun with our origami card making session."
     },
     {
-      "id": "6f030ac20003e017",
-      "kind": "event",
-      "title": "The Pinch Pottery Workshop",
-      "start": "2026-12-05T11:00:00+10:00",
-      "end": "2026-12-05T13:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba Choral Society",
-      "suburb": "North Toowoomba",
-      "address": "Toowoomba Choral Society, Cnr of Raff and Bridge Streets, North Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com/e/the-pinch-pottery-workshop-tickets-2005498924269",
-      "summary": "Learn pinch pot pottery in a relaxed, guided workshop. All materials, glazing, firing and treats included. Beginners welcome!"
-    },
-    {
-      "id": "a37206d400050108",
-      "kind": "event",
-      "title": "The Clay Experience Pottery Workshop",
-      "start": "2026-12-05T14:00:00+10:00",
-      "end": "2026-12-05T17:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba Choral Society",
-      "suburb": "North Toowoomba",
-      "address": "Toowoomba Choral Society, Cnr of Raff and Bridge Streets, North Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com/e/the-clay-experience-pottery-workshop-tickets-2005497690579",
-      "summary": "Pull up a chair at the clay table. We’ll teach you how to shape clay and work with you as you bring your ideas to life. Tea and treats, too!"
-    },
-    {
       "id": "62ba59390004c5fe",
       "kind": "event",
       "title": "toowoomba queer social ★ 18+ prom night",
@@ -1154,28 +1107,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/toowoomba-queer-social-18-prom-night"
-    },
-    {
-      "id": "01a18b42000431ce",
-      "kind": "event",
-      "title": "Fa La La La Flaws: An Ugly Christmas Shirt Mingle",
-      "start": "2026-12-05T18:30:00+10:00",
-      "end": "2026-12-05T22:00:00+10:00",
-      "allDay": false,
-      "venue": "The Rock",
-      "suburb": "Toowoomba City",
-      "address": "The Rock, 526 Ruthven Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/fa-la-la-la-flaws-an-ugly-christmas-shirt-mingle-tickets-2002292824739",
-      "summary": "Rock your ugliest Christmas shirt and jingle all night at the fun and festive Fa La La La Flaws mingle!"
     },
     {
       "id": "2709ebba00051025",
@@ -1316,6 +1247,30 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/unisq-library-book-club-tickets-1982853331692",
       "summary": "Come along and talk about the latest books you've read.  Read to the monthly theme for inspiration or bring your latest reads instead!"
+    },
+    {
+      "id": "c9d91a9900022966",
+      "kind": "event",
+      "title": "December Art in the Park",
+      "start": "2026-12-08T16:00:00+10:00",
+      "end": "2026-12-08T18:00:00+10:00",
+      "allDay": false,
+      "venue": "104B Neil St",
+      "suburb": "South Toowoomba",
+      "address": "104B Neil St, 104B Neil Street, South Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "arts"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com/e/december-art-in-the-park-tickets-2004567191431",
+      "summary": "A free  social group for queer folks, their friends, family, and allies. Come and join us in making mosaics, or bring your own project!"
     },
     {
       "id": "64b60211000823bd",
@@ -1505,6 +1460,30 @@
       "sourceUrl": "https://events.humanitix.com/patrick-james-live-in-concert-groom-park-hall-toowoomba"
     },
     {
+      "id": "f79a8e8e000a05d7",
+      "kind": "event",
+      "title": "1-Day Public Speaking and Presentation Skills Training in Geelong",
+      "start": "2026-12-11T08:00:00+10:00",
+      "end": "2026-12-11T16:00:00+10:00",
+      "allDay": false,
+      "venue": "The venue is yet to be announced",
+      "suburb": "Toowoomba",
+      "address": "The venue is yet to be announced, For any assistance, please reach out to events@wisdomhubglobal.com, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com/e/1-day-public-speaking-and-presentation-skills-training-in-geelong-tickets-1991374507759",
+      "summary": "Learn to communicate with confidence, deliver engaging presentations, and influence any audience effectively."
+    },
+    {
       "id": "c0f4607f00056fbc",
       "kind": "event",
       "title": "Gingerbread People Decorating for Young Carers",
@@ -1601,6 +1580,28 @@
       "alsoFrom": [
         "humanitix"
       ]
+    },
+    {
+      "id": "cecb8ba500021108",
+      "kind": "event",
+      "title": "Dance your way to Peace",
+      "start": "2026-12-12T12:00:00+10:00",
+      "end": "2026-12-12T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/dance-your-way-to-peace-tickets-2005513274190",
+      "summary": "Conscious dancing in person, with a casual, fun path to deep relaxation."
     },
     {
       "id": "aa91c0d700022269",
@@ -1981,6 +1982,28 @@
       "summary": "Summer Fest"
     },
     {
+      "id": "2c312f8e0003cc44",
+      "kind": "event",
+      "title": "Christmas Meditation for Calm and Kindness",
+      "start": "2026-12-19T12:00:00+10:00",
+      "end": "2026-12-19T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/christmas-meditation-for-calm-and-kindness-tickets-2005513324340",
+      "summary": "A quiet guided meditation on kindness and calm during the Christmas season. Not a religious service — just an hour of stillness."
+    },
+    {
       "id": "c3b6b3f3000491be",
       "kind": "event",
       "title": "Holiday Sing Along & Social Gathering",
@@ -2051,28 +2074,6 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/sparks-fly-singles-only-nye-80s-party-toowoomba-tickets-2004461816251",
       "summary": "Get ready for a fun NYE 80's party for SINGLES ONLY - dress up, ice breaker games and more at Flipp'd, Toowoomba!"
-    },
-    {
-      "id": "9e240d4700048732",
-      "kind": "event",
-      "title": "NYE Charity Casino Night",
-      "start": "2026-12-31T19:00:00+10:00",
-      "end": "2026-12-31T23:30:00+10:00",
-      "allDay": false,
-      "venue": "Rink 46 home of Drayton Bowls Club",
-      "suburb": "Drayton",
-      "address": "Rink 46 home of Drayton Bowls Club, 46 Gipps Street, Drayton, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/nye-charity-casino-night-tickets-1994107920470",
-      "summary": "Bring in 2027 here at Rink 46 - Charity Casino Night raising money for Little Wings. Las Vegas Style!"
     },
     {
       "id": "cbd952be000330fb",
@@ -2164,6 +2165,52 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/toowoomba-inclusive-community-connections"
+    },
+    {
+      "id": "bf5019250002c937",
+      "kind": "event",
+      "title": "New Year Celebration Meditation",
+      "start": "2027-01-09T12:00:00+10:00",
+      "end": "2027-01-09T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/new-year-celebration-meditation-tickets-2005513581108",
+      "summary": "Celebrate the New Year in person with slow, conscious dance movements that lead into deep relaxation meditation."
+    },
+    {
+      "id": "d20144fc0003e123",
+      "kind": "event",
+      "title": "The Pinch Pottery Workshop",
+      "start": "2027-01-09T14:00:00+10:00",
+      "end": "2027-01-09T16:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba Choral Society",
+      "suburb": "North Toowoomba",
+      "address": "Toowoomba Choral Society, Cnr of Raff and Bridge Streets, North Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/the-pinch-pottery-workshop-tickets-2005499128881",
+      "summary": "Learn pinch pot pottery in a relaxed, guided workshop. All materials, glazing, firing and treats included. Beginners welcome!"
     },
     {
       "id": "11ec97650003c55a",
@@ -2332,6 +2379,30 @@
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
     },
     {
+      "id": "170fc91d00053f9d",
+      "kind": "event",
+      "title": "Free Breathwork Meditation for the Toowoomba Community",
+      "start": "2027-01-16T12:00:00+10:00",
+      "end": "2027-01-16T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/free-breathwork-meditation-for-the-toowoomba-community-tickets-2005513678399",
+      "summary": "Join Harshit Walia at Toowoomba City Library for a free, beginner-friendly hour of breathwork and quiet sitting."
+    },
+    {
       "id": "873a58b400044205",
       "kind": "event",
       "title": "🧵 The Creative Studios: Sew & Sing | Toowoomba",
@@ -2492,6 +2563,28 @@
       "categories": [],
       "source": "unisq",
       "sourceUrl": "https://www.unisq.edu.au/events/2027/01/mcgregor"
+    },
+    {
+      "id": "2b218b1c00025aca",
+      "kind": "event",
+      "title": "Dancing Meditation Program",
+      "start": "2027-01-23T12:00:00+10:00",
+      "end": "2027-01-23T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/dancing-meditation-program-tickets-2005513880002",
+      "summary": "Join the local community for free, guided slow dancing that leads into deep relaxation meditation."
     },
     {
       "id": "445f2a6a00030ec3",
@@ -2722,6 +2815,30 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/toowoomba-speed-dating-tickets-2004759704242",
       "summary": "Meet local singles in person, spark a real connection, and see where the day takes you at Sober Socials Speed Dating!"
+    },
+    {
+      "id": "d6247edc0004fd9c",
+      "kind": "event",
+      "title": "Super Bowl LXI at Tatts Hotel Toowoomba | VIP Package",
+      "start": "2027-02-15T08:30:00+10:00",
+      "end": "2027-02-15T13:30:00+10:00",
+      "allDay": false,
+      "venue": "Tatts Hotel",
+      "suburb": "Toowoomba City",
+      "address": "Tatts Hotel, 180 Margaret Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "sport"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/super-bowl-lxi-at-tatts-hotel-toowoomba-vip-package-tickets-2005522453646",
+      "summary": "Watch Super Bowl LXI from exclusive seats by the giant screen at Tatts. Your $89 VIP ticket includes a 4-hour food and beverage package."
     },
     {
       "id": "ec0e212200038fbe",
