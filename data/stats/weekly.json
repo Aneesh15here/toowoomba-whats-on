@@ -1,162 +1,225 @@
 {
-  "updated": "2026-11-23T12:46:17.295Z",
+  "updated": "2026-11-30T13:43:01.576Z",
   "site": "whatsontoowoomba",
   "status": "ok",
   "period": {
-    "start": "2026-11-16T12:00:00.000Z",
-    "end": "2026-11-23T12:00:00.000Z",
-    "previousStart": "2026-11-09T12:00:00.000Z",
-    "previousEnd": "2026-11-16T12:00:00.000Z"
+    "start": "2026-11-23T13:00:00.000Z",
+    "end": "2026-11-30T13:00:00.000Z",
+    "previousStart": "2026-11-16T13:00:00.000Z",
+    "previousEnd": "2026-11-23T13:00:00.000Z"
   },
   "totals": {
     "week": {
+      "visits": 132,
+      "events": 20,
+      "pages": 112
+    },
+    "previousWeek": {
       "visits": 61,
       "events": 6,
       "pages": 55
     },
-    "previousWeek": {
-      "visits": 42,
-      "events": 1,
-      "pages": 41
-    },
     "change": {
-      "visits": 19,
-      "events": 5,
-      "pages": 14
+      "visits": 71,
+      "events": 14,
+      "pages": 57
     }
   },
   "pages": [
     {
       "path": "/",
       "title": "What's on in Toowoomba",
-      "count": 18
+      "count": 23
     },
     {
-      "path": "/garage-sales",
-      "title": "Toowoomba garage sales · What's On Toowoomba",
-      "count": 7
-    },
-    {
-      "path": "/this-weekend",
-      "title": "Toowoomba events this weekend · What's On Toowoomba",
-      "count": 6
+      "path": "/events/bec9ce9a00056238",
+      "title": "DownsSteam Christmas Lights Train Trip · 28 Nov 2026, 7:00 pm · What's On Toowoomba",
+      "count": 14
     },
     {
       "path": "/events/5bda5da400041641",
       "title": "Community Christmas Carols · 20 Dec 2026, 4:00 pm · What's On Toowoomba",
-      "count": 4
+      "count": 6
+    },
+    {
+      "path": "/garage-sales",
+      "title": "Toowoomba garage sales · What's On Toowoomba",
+      "count": 6
     },
     {
       "path": "/404.html",
       "title": "Page not found · What's On Toowoomba",
-      "count": 3
+      "count": 5
     },
     {
-      "path": "/credits.html",
-      "title": "Photograph credits · What's On Toowoomba",
-      "count": 3
+      "path": "/things-to-do.html",
+      "title": "Things to do around Toowoomba · What's On Toowoomba",
+      "count": 5
     },
     {
-      "path": "/category/free",
-      "title": "Free events in Toowoomba · What's On Toowoomba",
-      "count": 2
-    },
-    {
-      "path": "/events/e008d1a10006d732",
-      "title": "Toowoomba’s Endless Edit - Sunday 22nd NOVEMBER, 2026 · 22 Nov 2026, 8:00 am · What's On Toowoomba",
-      "count": 2
+      "path": "/events/fbe39bd6000518e7",
+      "title": "Mayoral Carols by Candlelight (Triple M) · 13 Dec 2026, 6:00 pm · What's On Toowoomba",
+      "count": 4
     },
     {
       "path": "/search",
       "title": "Search events · What's On Toowoomba",
-      "count": 2
+      "count": 4
     },
     {
-      "path": "/events/3ce28eac00040a6e",
-      "title": "Wyreema Hall Christmas Markets · 21 Nov 2026, 8:00 am · What's On Toowoomba",
-      "count": 1
+      "path": "/this-weekend",
+      "title": "Toowoomba events this weekend · What's On Toowoomba",
+      "count": 4
+    },
+    {
+      "path": "/events/dfeaa5f3000377f9",
+      "title": "2026 QLD Roadshow - Toowoomba · 25 Nov 2026, 9:00 am · What's On Toowoomba",
+      "count": 3
     },
     {
       "path": "/events/5eebb124000ece1d",
       "title": "Cruise For Kids 2026 Family-friendly Motor Vehicle Show & Shine… · 28 Nov 2026, 10:00 am · What's On Toowoomba",
+      "count": 2
+    },
+    {
+      "path": "/events/5f618633000442ba",
+      "title": "🧵 The Creative Studios: Sew & Sing | Toowoomba · 29 Nov 2026, 10:00 am · What's On Toowoomba",
+      "count": 2
+    },
+    {
+      "path": "/events/6d29201500066167",
+      "title": "Christmas Cookie Mix in a Jar Create • Connect • Celebrate · 1 Dec 2026, 10:00 am · What's On Toowoomba",
+      "count": 2
+    },
+    {
+      "path": "/events/adb723b400019b36",
+      "title": "ALL MUST GO! · 28 Nov 2026, 10:00 am · What's On Toowoomba",
+      "count": 2
+    },
+    {
+      "path": "/events/bfe0925f0003d5de",
+      "title": "GOCOO taiko workshop with Kaoly Asano · 1 Dec 2026, 5:30 pm · What's On Toowoomba",
+      "count": 2
+    },
+    {
+      "path": "/events/c7acdd8e0004ce0f",
+      "title": "Toowoomba's Christmas Wonderland · 5 Dec 2026, 7:00 pm · What's On Toowoomba",
+      "count": 2
+    },
+    {
+      "path": "/events/e744fb530007379f",
+      "title": "Live & Local @ The Powerhouse - Saturday 28 November 2026 · 28 Nov 2026, 6:30 pm · What's On Toowoomba",
+      "count": 2
+    },
+    {
+      "path": "/suburb/toowoomba",
+      "title": "What's on in Toowoomba · What's On Toowoomba",
+      "count": 2
+    },
+    {
+      "path": "/category/education",
+      "title": "Classes and library events in Toowoomba · What's On Toowoomba",
       "count": 1
     },
     {
-      "path": "/events/c98f7df90008b9cf",
-      "title": "ACORN Qld Regional Education Day - Toowoomba · 27 Feb 2027, 8:00 am · What's On Toowoomba",
-      "count": 1
-    },
-    {
-      "path": "/events/ec0e212200038fbe",
-      "title": "Toowoomba - COMMONS WORSHIP NIGHTS · 20 Feb 2027, 5:30 pm · What's On Toowoomba",
-      "count": 1
-    },
-    {
-      "path": "/events/ef201f9c00062016",
-      "title": "The Athlete & The Alchemist Breathwork Journey | Toowoomba · 28 Feb 2027, 4:00 pm · What's On Toowoomba",
-      "count": 1
-    },
-    {
-      "path": "/suburb/glenvale",
-      "title": "What's on in Glenvale · What's On Toowoomba",
-      "count": 1
-    },
-    {
-      "path": "/suburb/newtown",
-      "title": "What's on in Newtown · What's On Toowoomba",
-      "count": 1
-    },
-    {
-      "path": "/this-week",
-      "title": "Toowoomba events this week · What's On Toowoomba",
+      "path": "/category/free",
+      "title": "Free events in Toowoomba · What's On Toowoomba",
       "count": 1
     }
   ],
   "referrers": [
     {
       "name": "Google",
-      "count": 26,
+      "count": 42,
       "scheme": "g",
       "kind": "search"
     },
     {
       "name": "chatgpt.com",
-      "count": 15,
+      "count": 22,
       "scheme": "c",
       "kind": "other"
     },
     {
       "name": "(direct)",
-      "count": 7,
+      "count": 11,
       "scheme": "o",
       "kind": "direct"
     },
     {
-      "name": "www.facebook.com",
+      "name": "toowoombaminute.substack.com",
+      "count": 11,
+      "scheme": "h",
+      "kind": "other"
+    },
+    {
+      "name": "substack",
+      "count": 10,
+      "scheme": "c",
+      "kind": "other"
+    },
+    {
+      "name": "facebook.com",
+      "count": 1,
+      "scheme": "h",
+      "kind": "other"
+    },
+    {
+      "name": "substack.com",
       "count": 1,
       "scheme": "h",
       "kind": "other"
     }
   ],
   "traffic": {
-    "search": 26,
-    "direct": 7,
-    "other": 16
+    "search": 42,
+    "direct": 11,
+    "other": 45
   },
   "events": [
     {
       "path": "outbound-facebook.com",
       "title": "Outbound event link",
-      "count": 3
+      "count": 7
     },
     {
       "path": "outbound-events.humanitix.com",
       "title": "Outbound event link",
+      "count": 3
+    },
+    {
+      "path": "outbound-buysearchsell.com.au",
+      "title": "Outbound event link",
       "count": 2
     },
     {
-      "path": "outbound-tr.qld.gov.au",
+      "path": "outbound-eventbrite.com.au",
       "title": "Outbound event link",
+      "count": 2
+    },
+    {
+      "path": "things-filter-outdoor",
+      "title": "Things to do filter outdoor",
+      "count": 2
+    },
+    {
+      "path": "outbound-eventbrite.com",
+      "title": "Outbound event link",
+      "count": 1
+    },
+    {
+      "path": "outbound-meetup.com",
+      "title": "Outbound event link",
+      "count": 1
+    },
+    {
+      "path": "outbound-parkrun.com.au",
+      "title": "Outbound event link",
+      "count": 1
+    },
+    {
+      "path": "things-filter-family",
+      "title": "Things to do filter family",
       "count": 1
     }
   ]
