@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:55:27.358Z",
+  "generatedAt": "2026-11-30T21:23:47.586Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,10 +27,10 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 58,
+      "kept": 57,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 58 earlier listing(s) from this source."
+        "Kept 57 earlier listing(s) from this source."
       ]
     },
     {
@@ -94,7 +94,7 @@
     {
       "id": "garage",
       "ok": true,
-      "parsed": 1,
+      "parsed": 0,
       "kept": 0,
       "error": null,
       "notes": [
@@ -127,50 +127,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/indelarts-film-empiretheatre-t4-2026"
-    },
-    {
-      "id": "ea56c0310003e496",
-      "kind": "event",
-      "title": "Book club, Board Games & Connect",
-      "start": "2026-11-30T14:00:00+10:00",
-      "end": "2026-11-30T15:00:00+10:00",
-      "allDay": false,
-      "venue": "Wellways Toowoomba",
-      "suburb": "East Toowoomba",
-      "address": "Wellways Toowoomba, 15-17 Kitchen St, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/book-club-board-games-connect-tickets-2004099277889",
-      "summary": "Enjoy books, board games and great conversation while building connections with other carers."
-    },
-    {
-      "id": "eaaec3810004b334",
-      "kind": "event",
-      "title": "Free Community English Class – Toowoomba",
-      "start": "2026-12-01T09:00:00+10:00",
-      "end": "2026-12-01T10:30:00+10:00",
-      "allDay": false,
-      "venue": "Newtown State School",
-      "suburb": "Toowoomba",
-      "address": "24 Albert St, Newtown, Toowoomba, au",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "meetup",
-      "sourceUrl": "https://www.meetup.com/community-english-class/events/317573433/",
-      "summary": "Community English Class"
     },
     {
       "id": "6d29201500066167",
@@ -758,6 +714,28 @@
       "source": "meetup",
       "sourceUrl": "https://www.meetup.com/toowoomba-wordpress-meetup/events/317350974/",
       "summary": "Toowoomba WordPress Meetup"
+    },
+    {
+      "id": "84cb58d40004b3d9",
+      "kind": "event",
+      "title": "Free Community English Class – Toowoomba",
+      "start": "2026-12-04T09:00:00+10:00",
+      "end": "2026-12-04T10:30:00+10:00",
+      "allDay": false,
+      "venue": "Newtown State School",
+      "suburb": "Toowoomba",
+      "address": "24 Albert St, Newtown, Toowoomba, au",
+      "price": "See listing",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "meetup",
+      "sourceUrl": "https://www.meetup.com/community-english-class/events/317612473/",
+      "summary": "Community English Class"
     },
     {
       "id": "ed3eda640004017d",
