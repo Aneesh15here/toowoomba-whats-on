@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:23:17.790Z",
+  "generatedAt": "2026-12-02T05:45:41.683Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -17,7 +17,7 @@
       "id": "library",
       "ok": true,
       "parsed": 23,
-      "kept": 8,
+      "kept": 7,
       "error": null,
       "notes": [
         "The Spydus library catalogue disallows robots, so session dates are read from council program pages."
@@ -27,17 +27,17 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 53,
+      "kept": 51,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 53 earlier listing(s) from this source."
+        "Kept 51 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": true,
       "parsed": 32,
-      "kept": 49,
+      "kept": 50,
       "error": null,
       "notes": [
         "Uses the public Australia/Toowoomba search page."
@@ -127,101 +127,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/indelarts-film-empiretheatre-t4-2026"
-    },
-    {
-      "id": "42aeac1c00048997",
-      "kind": "event",
-      "title": "Canvas Memories: Mod Podge Photo Art",
-      "start": "2026-12-02T09:30:00+10:00",
-      "end": "2026-12-02T10:30:00+10:00",
-      "allDay": false,
-      "venue": "Wellways Carer Gateway",
-      "suburb": "Toowoomba",
-      "address": "Wellways Carer Gateway, 15-17 Kitchener Street, Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "arts"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/canvas-memories-mod-podge-photo-art-tickets-2005344712016",
-      "summary": "Create a personalised photo canvas using Mod Podge. Bring your own photo or print one at the Hub, get creative, and enjoy a relaxed morning"
-    },
-    {
-      "id": "dd114f0b0003bac4",
-      "kind": "event",
-      "title": "Coffee and Connect - The Weekly Pause",
-      "start": "2026-12-02T09:30:00+10:00",
-      "end": "2026-12-02T10:30:00+10:00",
-      "allDay": false,
-      "venue": "15-17 Kitchener St",
-      "suburb": "East Toowoomba",
-      "address": "15-17 Kitchener St, 15-17 Kitchener Street, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/coffee-and-connect-the-weekly-pause-tickets-2004101788398",
-      "summary": "Take a break, grab a coffee, and chill with other carers to reset for your week."
-    },
-    {
-      "id": "c77491650003686d",
-      "kind": "event",
-      "title": "Read + Play — Millmerran Library",
-      "start": "2026-12-02T10:00:00+10:00",
-      "end": "2026-12-02T10:30:00+10:00",
-      "allDay": false,
-      "venue": "Millmerran Library",
-      "suburb": "",
-      "address": "Millmerran Library",
-      "price": "See listing",
-      "ageGroups": [
-        "kids",
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "library",
-      "sourceUrl": "https://www.tr.qld.gov.au/Places-and-activities/Libraries/Library-programs-and-events/First-5-Forever-and-0-5-year-sessions",
-      "summary": "First 5 Forever and 0-5 year sessions. Read + Play. Millmerran Library: Millmerran Library: Wednesday 21 October, 4 November, 18 November, and 2 December, 10 - 10.30am"
-    },
-    {
-      "id": "bc9d883f00046d80",
-      "kind": "event",
-      "title": "Conversations with the Chair Toowoomba",
-      "start": "2026-12-02T10:30:00+10:00",
-      "end": "2026-12-02T13:00:00+10:00",
-      "allDay": false,
-      "venue": "Highfields Library",
-      "suburb": "Highfields",
-      "address": "32 Obrien Rd, Highfields QLD 4352, Australia",
-      "price": "Free",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education",
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/conversations-with-the-chair-toowoomba"
     },
     {
       "id": "10040c060003a777",
@@ -550,30 +455,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/building-a-website-with-ai-or-toowoomba-or-intermediate"
-    },
-    {
-      "id": "9be9337d0004f095",
-      "kind": "event",
-      "title": "Let's meetup to share and learn more about WordPress",
-      "start": "2026-12-03T18:00:00+10:00",
-      "end": "2026-12-03T20:00:00+10:00",
-      "allDay": false,
-      "venue": "2 Derwak St",
-      "suburb": "Harristown",
-      "address": "2 Derwak St, Harristown, QL, au",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "meetup",
-      "sourceUrl": "https://www.meetup.com/toowoomba-wordpress-meetup/events/317350974/",
-      "summary": "Toowoomba WordPress Meetup"
     },
     {
       "id": "84cb58d40004b3d9",
@@ -944,6 +825,28 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/end-of-year-celebration-6-december-2026"
+    },
+    {
+      "id": "3a0a6cd8000188d1",
+      "kind": "event",
+      "title": "Language Exchange",
+      "start": "2026-12-06T16:00:00+10:00",
+      "end": "2026-12-06T16:45:00+10:00",
+      "allDay": false,
+      "venue": "New Hope",
+      "suburb": "Toowoomba",
+      "address": "12 Peace Street, Toowoomba, AU",
+      "price": "See listing",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "meetup",
+      "sourceUrl": "https://www.meetup.com/international-hangouts-toowoomba/events/317640043/",
+      "summary": "International Hangouts Toowoomba"
     },
     {
       "id": "48ef291900051462",
@@ -2030,6 +1933,30 @@
       "summary": "Make a personalised bowl for your fur baby in this guided 2 hour pottery workshop. Materials, glazing, firing and (human) treats included!"
     },
     {
+      "id": "7a5ef0980003b5f4",
+      "kind": "event",
+      "title": "Group Art Therapy Program",
+      "start": "2027-01-11T10:00:00+10:00",
+      "end": "2027-01-11T11:30:00+10:00",
+      "allDay": false,
+      "venue": "Multicultural Australia",
+      "suburb": "Toowoomba City",
+      "address": "15 Snell St, Toowoomba City QLD 4350, Australia",
+      "price": "Free",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "arts",
+        "free"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/group-art-therapy-program-uvmu4frh"
+    },
+    {
       "id": "6bfd3f63000623a4",
       "kind": "event",
       "title": "Toowoomba: ACOTAR 7 Early Store Openings at QBD Books",
@@ -2972,6 +2899,29 @@
       "categories": [],
       "source": "unisq",
       "sourceUrl": "https://www.unisq.edu.au/events/2027/08/open-days-2027/toowoomba-open-day"
+    },
+    {
+      "id": "7faaffb60005ddd7",
+      "kind": "event",
+      "title": "RRR Women Conference 2027: Many voices one table",
+      "start": "2027-09-16T09:00:00+10:00",
+      "end": "2027-09-17T17:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba Showgrounds",
+      "suburb": "",
+      "address": "Glenvale QLD 4350, Australia",
+      "price": "$360–$510",
+      "ageGroups": [
+        "adults"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/rrr-women-conference-2027-many-voices-one-table"
     }
   ]
 }
