@@ -1490,6 +1490,27 @@
       "url": "https://www.facebook.com/events/1763599988296605/",
       "items": "",
       "summary": "Wednesday 9 December, from 6:00 pm at Tonic Lounge & Bar, 183-187 Margaret St, Toowoomba City. $15 at the door, no bookings. It runs fortnightly, see listing. Organised by Hope In My Boots and Tonic Lounge & Bar. No end time was published."
+    },
+    {
+      "status": "approved",
+      "kind": "garage",
+      "title": "Garage sale",
+      "start": "2026-12-05T07:00:00+10:00",
+      "end": "2026-12-05T14:00:00+10:00",
+      "allDay": false,
+      "venue": "Collier St",
+      "suburb": "Rangeville",
+      "address": "Collier St, Rangeville",
+      "organiser": "Annette Johnson",
+      "price": "See listing",
+      "ageGroups": ["families"],
+      "communities": ["multicultural"],
+      "categories": ["garage"],
+      "source": "community (facebook)",
+      "sourceUrl": "https://www.facebook.com/marketplace/item/29854588104231159/",
+      "url": "https://www.facebook.com/marketplace/item/29854588104231159/",
+      "items": "",
+      "summary": "Open 7:00 am–2:00 pm on Saturday 5 December at Collier St, Rangeville. No house number was published. Entry was not published. Toys, bikes, furniture, golf gear, crockery, camping gear, oil paintings, and books. Item prices were not published. Organised by Annette Johnson."
     }
   ]
 }
