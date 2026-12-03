@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:12:54.708Z",
+  "generatedAt": "2026-12-03T20:32:54.509Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,20 +25,19 @@
     },
     {
       "id": "eventbrite",
-      "ok": true,
-      "parsed": 79,
+      "ok": false,
+      "parsed": 0,
       "kept": 44,
-      "error": null,
+      "error": "Eventbrite HTTP 405",
       "notes": [
-        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
-        "Stopped after at most 4 public result pages."
+        "Kept 44 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": true,
       "parsed": 32,
-      "kept": 59,
+      "kept": 58,
       "error": null,
       "notes": [
         "Uses the public Australia/Toowoomba search page."
@@ -47,8 +46,8 @@
     {
       "id": "meetup",
       "ok": true,
-      "parsed": 8,
-      "kept": 3,
+      "parsed": 7,
+      "kept": 2,
       "error": null,
       "notes": [
         "Reads the public find page for au--toowoomba. Disallowed query strings are not used."
@@ -57,8 +56,8 @@
     {
       "id": "empire",
       "ok": true,
-      "parsed": 4,
-      "kept": 4,
+      "parsed": 3,
+      "kept": 3,
       "error": null,
       "notes": [
         "Uses schema.org Event data when present, otherwise the what's-on cards."
@@ -128,53 +127,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/indelarts-film-empiretheatre-t4-2026"
-    },
-    {
-      "id": "d175dd270001c2d1",
-      "kind": "event",
-      "title": "Into the Woods",
-      "start": "2026-12-03T00:00:00+10:00",
-      "end": null,
-      "allDay": true,
-      "venue": "The Empire",
-      "suburb": "Toowoomba",
-      "address": "The Empire, Toowoomba",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "music",
-        "arts"
-      ],
-      "source": "empire",
-      "sourceUrl": "https://empiretheatre.com.au/whats-on/into-the-woods",
-      "summary": "Opera Queensland, Queensland Theatre Company and Queensland Symphony Orchestra collaborate to bring a new production of this Tony Award-winning masterpiece to the Empire Theatre stage."
-    },
-    {
-      "id": "84cb58d40004b3d9",
-      "kind": "event",
-      "title": "Free Community English Class – Toowoomba",
-      "start": "2026-12-04T09:00:00+10:00",
-      "end": "2026-12-04T10:30:00+10:00",
-      "allDay": false,
-      "venue": "Newtown State School",
-      "suburb": "Toowoomba",
-      "address": "24 Albert St, Newtown, Toowoomba, au",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "meetup",
-      "sourceUrl": "https://www.meetup.com/community-english-class/events/317612473/",
-      "summary": "Community English Class"
     },
     {
       "id": "ed3eda640004017d",
@@ -273,28 +225,6 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/festive-bath-salts-gift-workshop-tickets-2005438080283",
       "summary": "Create your own festive bath salts in a personalised gift jar. Enjoy a relaxed morning of creativity, connection and Christmas cheer!"
-    },
-    {
-      "id": "5b4f53130004f281",
-      "kind": "event",
-      "title": "Free Community English Class – Toowoomba",
-      "start": "2026-12-04T13:30:00+10:00",
-      "end": "2026-12-04T14:30:00+10:00",
-      "allDay": false,
-      "venue": "Harlaxton State School",
-      "suburb": "Toowoomba",
-      "address": "110 Ruthven St, Toowoomba, Toowoomba, au",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "meetup",
-      "sourceUrl": "https://www.meetup.com/community-english-class/events/317614943/",
-      "summary": "Community English Class"
     },
     {
       "id": "b3402e5200049db4",
@@ -549,6 +479,28 @@
       "summary": "International Hangouts Toowoomba"
     },
     {
+      "id": "7c8e0c4b0004b47e",
+      "kind": "event",
+      "title": "Free Community English Class – Toowoomba",
+      "start": "2026-12-07T09:00:00+10:00",
+      "end": "2026-12-07T10:30:00+10:00",
+      "allDay": false,
+      "venue": "Newtown State School",
+      "suburb": "Toowoomba",
+      "address": "24 Albert St, Newtown, Toowoomba, au",
+      "price": "See listing",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "meetup",
+      "sourceUrl": "https://www.meetup.com/community-english-class/events/317652298/",
+      "summary": "Community English Class"
+    },
+    {
       "id": "48ef291900051462",
       "kind": "event",
       "title": "Nano-Smooth Look & Learn - Toowoomba",
@@ -710,29 +662,6 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/the-society-for-tactical-regrets-and-perilous-renewal-tickets-1982486447331",
       "summary": "An ongoing series of one-shot D&D games for teenagers and young adult players of all skill levels."
-    },
-    {
-      "id": "a25288dc0006814d",
-      "kind": "event",
-      "title": "🎲 Wednesday Dungeons and Dragons",
-      "start": "2026-12-09T17:30:00+10:00",
-      "end": "2026-12-09T21:30:00+10:00",
-      "allDay": false,
-      "venue": "T Block, University of Southern Queensland",
-      "suburb": "Darling Heights",
-      "address": "UniSQ Toowoomba, 487-535 West St, Darling Heights QLD 4350, Australia",
-      "price": "Free",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/wednesday-night-dungeons-and-dragons"
     },
     {
       "id": "95aa3dab00029220",
@@ -1217,29 +1146,6 @@
       "source": "library",
       "sourceUrl": "https://www.tr.qld.gov.au/Places-and-activities/Libraries/Library-programs-and-events/First-5-Forever-and-0-5-year-sessions",
       "summary": "First 5 Forever and 0-5 year sessions. Read + Play. Yarraman Library: Tuesday 20 October, 17 November, 15 December, 19 January, 10.15 - 10.45am"
-    },
-    {
-      "id": "0de84040000680ee",
-      "kind": "event",
-      "title": "🎲 Wednesday Dungeons and Dragons",
-      "start": "2026-12-16T17:30:00+10:00",
-      "end": "2026-12-16T21:30:00+10:00",
-      "allDay": false,
-      "venue": "T Block, University of Southern Queensland",
-      "suburb": "Darling Heights",
-      "address": "UniSQ Toowoomba, 487-535 West St, Darling Heights QLD 4350, Australia",
-      "price": "Free",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/wednesday-night-dungeons-and-dragons"
     },
     {
       "id": "cc4f82e100088082",
@@ -2853,6 +2759,27 @@
       "categories": [],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/brett-blake-flasher-than-a-rat-with-a-gold-tooth-toowoomba"
+    },
+    {
+      "id": "406339de00030a4e",
+      "kind": "event",
+      "title": "Kirsty Webeck - Count Me In - Toowoomba",
+      "start": "2027-05-26T19:30:00+10:00",
+      "end": "2027-05-26T20:30:00+10:00",
+      "allDay": false,
+      "venue": "The Irish",
+      "suburb": "Toowoomba City",
+      "address": "80 Russell St, Toowoomba City QLD 4350, Australia",
+      "price": "$35–$38",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/kirsty-webeck-count-me-in-toowoomba"
     },
     {
       "id": "901bd5a1000266a8",
