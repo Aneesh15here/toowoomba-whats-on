@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:32:54.509Z",
+  "generatedAt": "2026-12-04T16:58:06.612Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -17,7 +17,7 @@
       "id": "library",
       "ok": true,
       "parsed": 23,
-      "kept": 6,
+      "kept": 4,
       "error": null,
       "notes": [
         "The Spydus library catalogue disallows robots, so session dates are read from council program pages."
@@ -27,17 +27,17 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 44,
+      "kept": 41,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 44 earlier listing(s) from this source."
+        "Kept 41 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": true,
       "parsed": 32,
-      "kept": 58,
+      "kept": 49,
       "error": null,
       "notes": [
         "Uses the public Australia/Toowoomba search page."
@@ -56,8 +56,8 @@
     {
       "id": "empire",
       "ok": true,
-      "parsed": 3,
-      "kept": 3,
+      "parsed": 2,
+      "kept": 2,
       "error": null,
       "notes": [
         "Uses schema.org Event data when present, otherwise the what's-on cards."
@@ -94,8 +94,8 @@
     {
       "id": "garage",
       "ok": true,
-      "parsed": 0,
-      "kept": 0,
+      "parsed": 2,
+      "kept": 2,
       "error": null,
       "notes": [
         "Facebook and Instagram are not fetched. List those sales through the share form.",
@@ -129,126 +129,6 @@
       "sourceUrl": "https://events.humanitix.com/indelarts-film-empiretheatre-t4-2026"
     },
     {
-      "id": "ed3eda640004017d",
-      "kind": "event",
-      "title": "DROP IN | Bikkies and Boardgames",
-      "start": "2026-12-04T10:00:00+10:00",
-      "end": "2026-12-04T12:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba City Library",
-      "suburb": "Toowoomba City",
-      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/drop-in-bikkies-and-boardgames-tickets-2000918407821",
-      "summary": "Looking for a way to give your brain a workout and meet new people over a cuppa and bit of friendly competition?"
-    },
-    {
-      "id": "4ee52dd70003bbbb",
-      "kind": "event",
-      "title": "Read + Play — Cecil Plains Library",
-      "start": "2026-12-04T10:00:00+10:00",
-      "end": "2026-12-04T10:30:00+10:00",
-      "allDay": false,
-      "venue": "Cecil Plains Library",
-      "suburb": "",
-      "address": "Cecil Plains Library",
-      "price": "See listing",
-      "ageGroups": [
-        "kids",
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "library",
-      "sourceUrl": "https://www.tr.qld.gov.au/Places-and-activities/Libraries/Library-programs-and-events/First-5-Forever-and-0-5-year-sessions",
-      "summary": "First 5 Forever and 0-5 year sessions. Read + Play. Cecil Plains Library: Friday 23 October, 6 November, 20 November, and 4 December, 10am – 10.30am"
-    },
-    {
-      "id": "bd23f6e900052147",
-      "kind": "event",
-      "title": "Talk, Read, Sing, Play in the Community — Harlaxton Hub",
-      "start": "2026-12-04T10:00:00+10:00",
-      "end": "2026-12-04T11:00:00+10:00",
-      "allDay": false,
-      "venue": "Harlaxton Hub",
-      "suburb": "",
-      "address": "Harlaxton Hub",
-      "price": "See listing",
-      "ageGroups": [
-        "kids",
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "library",
-      "sourceUrl": "https://www.tr.qld.gov.au/Places-and-activities/Libraries/Library-programs-and-events/First-5-Forever-and-0-5-year-sessions",
-      "summary": "First 5 Forever and 0-5 year sessions. Talk, Read, Sing, Play in the Community. Harlaxton Hub: Friday 6 November and 4 December, 10am - 11am"
-    },
-    {
-      "id": "7c102e130003d97f",
-      "kind": "event",
-      "title": "Festive Bath Salts Gift Workshop",
-      "start": "2026-12-04T13:30:00+10:00",
-      "end": "2026-12-04T14:30:00+10:00",
-      "allDay": false,
-      "venue": "Wellways Toowoomba",
-      "suburb": "Toowoomba",
-      "address": "Wellways Toowoomba, 15-17 Kitchener Street, Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/festive-bath-salts-gift-workshop-tickets-2005438080283",
-      "summary": "Create your own festive bath salts in a personalised gift jar. Enjoy a relaxed morning of creativity, connection and Christmas cheer!"
-    },
-    {
-      "id": "b3402e5200049db4",
-      "kind": "event",
-      "title": "Sparks Fly Singles Only Bowling - Toowoomba",
-      "start": "2026-12-04T18:30:00+10:00",
-      "end": "2026-12-04T21:00:00+10:00",
-      "allDay": false,
-      "venue": "Sunset Superbowl",
-      "suburb": "Glenvale",
-      "address": "Sunset Superbowl, 527 South Street, Glenvale, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/sparks-fly-singles-only-bowling-toowoomba-tickets-2003439200580",
-      "summary": "Join us for a night of fun for SINGLES ONLY bowling at Sunset Bowling, Toowoomba"
-    },
-    {
       "id": "1122ea050006945b",
       "kind": "event",
       "title": "Toowoomba Disciple Making Accelerator",
@@ -273,15 +153,15 @@
       "sourceUrl": "https://events.humanitix.com/toowoomba-disciple-making-accelrator"
     },
     {
-      "id": "06dd47150001e3a2",
-      "kind": "event",
-      "title": "Theatre of Magic",
-      "start": "2026-12-05T00:00:00+10:00",
-      "end": null,
-      "allDay": true,
-      "venue": "The Empire",
-      "suburb": "Toowoomba",
-      "address": "The Empire, Toowoomba",
+      "id": "f4018de900016f29",
+      "kind": "garage",
+      "title": "MOVING INTERSTATE",
+      "start": "2026-12-05T06:00:00+10:00",
+      "end": "2026-12-05T13:00:00+10:00",
+      "allDay": false,
+      "venue": "House",
+      "suburb": "South Toowoomba",
+      "address": "House",
       "price": "See listing",
       "ageGroups": [
         "families"
@@ -290,11 +170,12 @@
         "multicultural"
       ],
       "categories": [
-        "arts"
+        "garage"
       ],
-      "source": "empire",
-      "sourceUrl": "https://empiretheatre.com.au/whats-on/theatre-of-magic-2026",
-      "summary": "Theatre of Magic returns to The Empire in 2026 with four spellbinding nights, kicking off in February. Experience Australia's most magical night out!"
+      "source": "garage",
+      "sourceUrl": "https://www.buysearchsell.com.au/buy-sell/garage-sales/moving-interstate/6388395/",
+      "summary": "SOUTH TOOWOOMBA\n 9 Tame Street\nMASSIVE EVERYTHING MUST GO GARAGE SALE – LAST CHANCE BEFORE CHRISTMAS! CASH ONLY – NO EFTPOS RAIN OR SHINE! This is an undercover garage sale 📅 THIS SATURDAY – …",
+      "items": "SOUTH TOOWOOMBA\n 9 Tame Street\nMASSIVE EVERYTHING MUST GO GARAGE SALE – LAST CHANCE BEFORE CHRISTMAS! CASH ONLY – NO EFTPOS RAIN OR SHINE! This is an undercover garage sale 📅 THIS SATURDAY – …"
     },
     {
       "id": "6bd114e90003c7b1",
@@ -316,6 +197,31 @@
       "categories": [],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/actv-games-2-0-toowoomba"
+    },
+    {
+      "id": "5551b4d400027cf6",
+      "kind": "garage",
+      "title": "CLEARING OUT SALE",
+      "start": "2026-12-05T07:00:00+10:00",
+      "end": "2026-12-05T14:00:00+10:00",
+      "allDay": false,
+      "venue": "Sat 05 Dec 07:00AM - 02:00PM",
+      "suburb": "South Toowoomba",
+      "address": "Sat 05 Dec 07:00AM - 02:00PM",
+      "price": "See listing",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "garage"
+      ],
+      "source": "garage",
+      "sourceUrl": "https://www.buysearchsell.com.au/buy-sell/garage-sales/clearing-out-sale/6388471/",
+      "summary": "SOUTH TOOWOOMBA\n 269 Hume Street\n Huge house, shed and office garage sale!\n - Tandem trailer and campervan\n - John Deere Sabre and Cox ride-on mowers\n - James Baroud rooftop tent and camping …",
+      "items": "SOUTH TOOWOOMBA\n 269 Hume Street\n Huge house, shed and office garage sale!\n - Tandem trailer and campervan\n - John Deere Sabre and Cox ride-on mowers\n - James Baroud rooftop tent and camping …"
     },
     {
       "id": "c2837a9e00041d08",
@@ -976,31 +882,6 @@
       "alsoFrom": [
         "humanitix"
       ]
-    },
-    {
-      "id": "f9cb6d2a000690a7",
-      "kind": "event",
-      "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
-      "start": "2026-12-12T12:00:00+10:00",
-      "end": "2026-12-12T14:00:00+10:00",
-      "allDay": false,
-      "venue": "Middle Ridge Uniting Church",
-      "suburb": "Centenary Heights",
-      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
-      "price": "$99",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "arts",
-        "education"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
     },
     {
       "id": "aa91c0d700022269",
@@ -2031,31 +1912,6 @@
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
     },
     {
-      "id": "31424cfa000693aa",
-      "kind": "event",
-      "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
-      "start": "2027-01-29T17:00:00+10:00",
-      "end": "2027-01-29T19:00:00+10:00",
-      "allDay": false,
-      "venue": "Middle Ridge Uniting Church",
-      "suburb": "Centenary Heights",
-      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
-      "price": "$99",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "arts",
-        "education"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
-    },
-    {
       "id": "ed12cae80005884a",
       "kind": "event",
       "title": "Turkish Mosaic Lamp Workshop - Toowoomba",
@@ -2083,55 +1939,6 @@
       "alsoFrom": [
         "humanitix"
       ]
-    },
-    {
-      "id": "7023401200069025",
-      "kind": "event",
-      "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
-      "start": "2027-01-30T11:00:00+10:00",
-      "end": "2027-01-30T13:00:00+10:00",
-      "allDay": false,
-      "venue": "Middle Ridge Uniting Church",
-      "suburb": "Centenary Heights",
-      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
-      "price": "$99",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "arts",
-        "education"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
-    },
-    {
-      "id": "2142408800058535",
-      "kind": "event",
-      "title": "Turkish Mosaic Lamp Workshop (Toowoomba)",
-      "start": "2027-01-30T12:00:00+10:00",
-      "end": "2027-01-30T14:00:00+10:00",
-      "allDay": false,
-      "venue": "Middle Ridge Uniting Church",
-      "suburb": "Centenary Heights",
-      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
-      "price": "$79–$159",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "education"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/turkish-mosaic-lamp-workshop-toowoomba"
     },
     {
       "id": "d7ff95e800044113",
@@ -2478,102 +2285,25 @@
       "sourceUrl": "https://events.humanitix.com/greenlife-industry-tour-boomaroo"
     },
     {
-      "id": "2de06092000692aa",
+      "id": "31bfcc1400042e6c",
       "kind": "event",
-      "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
-      "start": "2027-03-05T17:00:00+10:00",
-      "end": "2027-03-05T19:00:00+10:00",
-      "allDay": false,
-      "venue": "Middle Ridge Uniting Church",
-      "suburb": "Centenary Heights",
-      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
-      "price": "$99",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "arts",
-        "education"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
-    },
-    {
-      "id": "6c5825d80005876a",
-      "kind": "event",
-      "title": "Turkish Mosaic Lamp Workshop (Toowoomba)",
+      "title": "An Evening of Hope",
       "start": "2027-03-05T18:00:00+10:00",
-      "end": "2027-03-05T20:00:00+10:00",
+      "end": "2027-03-05T22:00:00+10:00",
       "allDay": false,
-      "venue": "Middle Ridge Uniting Church",
-      "suburb": "Centenary Heights",
-      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
-      "price": "$79–$159",
+      "venue": "Queensland Museum Cobb+Co | Toowoomba",
+      "suburb": "Toowoomba City",
+      "address": "27 Lindsay St, Toowoomba City QLD 4350, Australia",
+      "price": "$155–$1550",
       "ageGroups": [
         "families"
       ],
       "communities": [
         "multicultural"
       ],
-      "categories": [
-        "faith",
-        "education"
-      ],
+      "categories": [],
       "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/turkish-mosaic-lamp-workshop-toowoomba"
-    },
-    {
-      "id": "cec8a7a90006915d",
-      "kind": "event",
-      "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
-      "start": "2027-03-06T11:00:00+10:00",
-      "end": "2027-03-06T13:00:00+10:00",
-      "allDay": false,
-      "venue": "Middle Ridge Uniting Church",
-      "suburb": "Centenary Heights",
-      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
-      "price": "$99",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "arts",
-        "education"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
-    },
-    {
-      "id": "e150845f00058645",
-      "kind": "event",
-      "title": "Turkish Mosaic Lamp Workshop (Toowoomba)",
-      "start": "2027-03-06T12:00:00+10:00",
-      "end": "2027-03-06T14:00:00+10:00",
-      "allDay": false,
-      "venue": "Middle Ridge Uniting Church",
-      "suburb": "Centenary Heights",
-      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
-      "price": "$79–$159",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "education"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/turkish-mosaic-lamp-workshop-toowoomba"
+      "sourceUrl": "https://events.humanitix.com/an-evening-of-hope-2027"
     },
     {
       "id": "4d672f7d000a6d46",
