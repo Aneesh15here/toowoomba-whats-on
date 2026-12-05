@@ -144,6 +144,7 @@ test("generated pages include the count.js snippet", () => {
   const htmlFiles = [...built.files.entries()].filter(([rel]) => rel.endsWith(".html"));
   assert.ok(htmlFiles.length > 3);
   for (const [rel, html] of htmlFiles) {
+    if (html.includes('http-equiv="refresh"')) continue;
     assert.equal(html.split(SNIPPET).length - 1, 1, rel);
     assert.match(html, /\/js\/analytics\.js/, rel);
     assert.match(html, /class="privacy-note"/, rel);
