@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:58:06.612Z",
+  "generatedAt": "2026-12-05T02:26:15.924Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,17 +27,17 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 41,
+      "kept": 40,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 41 earlier listing(s) from this source."
+        "Kept 40 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": true,
       "parsed": 32,
-      "kept": 49,
+      "kept": 54,
       "error": null,
       "notes": [
         "Uses the public Australia/Toowoomba search page."
@@ -178,27 +178,6 @@
       "items": "SOUTH TOOWOOMBA\n 9 Tame Street\nMASSIVE EVERYTHING MUST GO GARAGE SALE – LAST CHANCE BEFORE CHRISTMAS! CASH ONLY – NO EFTPOS RAIN OR SHINE! This is an undercover garage sale 📅 THIS SATURDAY – …"
     },
     {
-      "id": "6bd114e90003c7b1",
-      "kind": "event",
-      "title": "ACTV GAMES 2.0 TOOWOOMBA",
-      "start": "2026-12-05T06:15:00+10:00",
-      "end": "2026-12-05T08:00:00+10:00",
-      "allDay": false,
-      "venue": "ACTV STRENGTH CO TOOWOOMBA  ",
-      "suburb": "Toowoomba City",
-      "address": "12 Evelyn St, Toowoomba City QLD 4350, Australia",
-      "price": "$150",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/actv-games-2-0-toowoomba"
-    },
-    {
       "id": "5551b4d400027cf6",
       "kind": "garage",
       "title": "CLEARING OUT SALE",
@@ -222,30 +201,6 @@
       "sourceUrl": "https://www.buysearchsell.com.au/buy-sell/garage-sales/clearing-out-sale/6388471/",
       "summary": "SOUTH TOOWOOMBA\n 269 Hume Street\n Huge house, shed and office garage sale!\n - Tandem trailer and campervan\n - John Deere Sabre and Cox ride-on mowers\n - James Baroud rooftop tent and camping …",
       "items": "SOUTH TOOWOOMBA\n 269 Hume Street\n Huge house, shed and office garage sale!\n - Tandem trailer and campervan\n - John Deere Sabre and Cox ride-on mowers\n - James Baroud rooftop tent and camping …"
-    },
-    {
-      "id": "c2837a9e00041d08",
-      "kind": "event",
-      "title": "Fun Factory: Origami Card Making",
-      "start": "2026-12-05T10:30:00+10:00",
-      "end": "2026-12-05T12:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba City Library",
-      "suburb": "Toowoomba City",
-      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/fun-factory-origami-card-making-tickets-2002014374888",
-      "summary": "Fold a little piece of fun with our origami card making session."
     },
     {
       "id": "62ba59390004c5fe",
@@ -882,6 +837,31 @@
       "alsoFrom": [
         "humanitix"
       ]
+    },
+    {
+      "id": "f9cb6d2a000690a7",
+      "kind": "event",
+      "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
+      "start": "2026-12-12T12:00:00+10:00",
+      "end": "2026-12-12T14:00:00+10:00",
+      "allDay": false,
+      "venue": "Middle Ridge Uniting Church",
+      "suburb": "Centenary Heights",
+      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
+      "price": "$99",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "arts",
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
     },
     {
       "id": "aa91c0d700022269",
@@ -1912,6 +1892,31 @@
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
     },
     {
+      "id": "31424cfa000693aa",
+      "kind": "event",
+      "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
+      "start": "2027-01-29T17:00:00+10:00",
+      "end": "2027-01-29T19:00:00+10:00",
+      "allDay": false,
+      "venue": "Middle Ridge Uniting Church",
+      "suburb": "Centenary Heights",
+      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
+      "price": "$99",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "arts",
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
+    },
+    {
       "id": "ed12cae80005884a",
       "kind": "event",
       "title": "Turkish Mosaic Lamp Workshop - Toowoomba",
@@ -1939,6 +1944,31 @@
       "alsoFrom": [
         "humanitix"
       ]
+    },
+    {
+      "id": "7023401200069025",
+      "kind": "event",
+      "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
+      "start": "2027-01-30T11:00:00+10:00",
+      "end": "2027-01-30T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Middle Ridge Uniting Church",
+      "suburb": "Centenary Heights",
+      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
+      "price": "$99",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "arts",
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
     },
     {
       "id": "d7ff95e800044113",
@@ -2285,6 +2315,31 @@
       "sourceUrl": "https://events.humanitix.com/greenlife-industry-tour-boomaroo"
     },
     {
+      "id": "2de06092000692aa",
+      "kind": "event",
+      "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
+      "start": "2027-03-05T17:00:00+10:00",
+      "end": "2027-03-05T19:00:00+10:00",
+      "allDay": false,
+      "venue": "Middle Ridge Uniting Church",
+      "suburb": "Centenary Heights",
+      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
+      "price": "$99",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "arts",
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
+    },
+    {
       "id": "31bfcc1400042e6c",
       "kind": "event",
       "title": "An Evening of Hope",
@@ -2304,6 +2359,31 @@
       "categories": [],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/an-evening-of-hope-2027"
+    },
+    {
+      "id": "cec8a7a90006915d",
+      "kind": "event",
+      "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
+      "start": "2027-03-06T11:00:00+10:00",
+      "end": "2027-03-06T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Middle Ridge Uniting Church",
+      "suburb": "Centenary Heights",
+      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
+      "price": "$99",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "arts",
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
     },
     {
       "id": "4d672f7d000a6d46",
