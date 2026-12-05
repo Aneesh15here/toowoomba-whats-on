@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:26:15.924Z",
+  "generatedAt": "2026-12-05T17:11:36.552Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -37,7 +37,7 @@
       "id": "humanitix",
       "ok": true,
       "parsed": 32,
-      "kept": 54,
+      "kept": 58,
       "error": null,
       "notes": [
         "Uses the public Australia/Toowoomba search page."
@@ -46,7 +46,7 @@
     {
       "id": "meetup",
       "ok": true,
-      "parsed": 7,
+      "parsed": 6,
       "kept": 2,
       "error": null,
       "notes": [
@@ -95,7 +95,7 @@
       "id": "garage",
       "ok": true,
       "parsed": 2,
-      "kept": 2,
+      "kept": 0,
       "error": null,
       "notes": [
         "Facebook and Instagram are not fetched. List those sales through the share form.",
@@ -127,124 +127,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/indelarts-film-empiretheatre-t4-2026"
-    },
-    {
-      "id": "1122ea050006945b",
-      "kind": "event",
-      "title": "Toowoomba Disciple Making Accelerator",
-      "start": "2026-12-04T18:30:00+10:00",
-      "end": "2026-12-05T16:00:00+10:00",
-      "allDay": false,
-      "venue": "Victory Life Church North Toowoomba",
-      "suburb": "North Toowoomba",
-      "address": "8 Hume St, North Toowoomba QLD 4350, Australia",
-      "price": "Free–$15",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/toowoomba-disciple-making-accelrator"
-    },
-    {
-      "id": "f4018de900016f29",
-      "kind": "garage",
-      "title": "MOVING INTERSTATE",
-      "start": "2026-12-05T06:00:00+10:00",
-      "end": "2026-12-05T13:00:00+10:00",
-      "allDay": false,
-      "venue": "House",
-      "suburb": "South Toowoomba",
-      "address": "House",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "garage"
-      ],
-      "source": "garage",
-      "sourceUrl": "https://www.buysearchsell.com.au/buy-sell/garage-sales/moving-interstate/6388395/",
-      "summary": "SOUTH TOOWOOMBA\n 9 Tame Street\nMASSIVE EVERYTHING MUST GO GARAGE SALE – LAST CHANCE BEFORE CHRISTMAS! CASH ONLY – NO EFTPOS RAIN OR SHINE! This is an undercover garage sale 📅 THIS SATURDAY – …",
-      "items": "SOUTH TOOWOOMBA\n 9 Tame Street\nMASSIVE EVERYTHING MUST GO GARAGE SALE – LAST CHANCE BEFORE CHRISTMAS! CASH ONLY – NO EFTPOS RAIN OR SHINE! This is an undercover garage sale 📅 THIS SATURDAY – …"
-    },
-    {
-      "id": "5551b4d400027cf6",
-      "kind": "garage",
-      "title": "CLEARING OUT SALE",
-      "start": "2026-12-05T07:00:00+10:00",
-      "end": "2026-12-05T14:00:00+10:00",
-      "allDay": false,
-      "venue": "Sat 05 Dec 07:00AM - 02:00PM",
-      "suburb": "South Toowoomba",
-      "address": "Sat 05 Dec 07:00AM - 02:00PM",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "garage"
-      ],
-      "source": "garage",
-      "sourceUrl": "https://www.buysearchsell.com.au/buy-sell/garage-sales/clearing-out-sale/6388471/",
-      "summary": "SOUTH TOOWOOMBA\n 269 Hume Street\n Huge house, shed and office garage sale!\n - Tandem trailer and campervan\n - John Deere Sabre and Cox ride-on mowers\n - James Baroud rooftop tent and camping …",
-      "items": "SOUTH TOOWOOMBA\n 269 Hume Street\n Huge house, shed and office garage sale!\n - Tandem trailer and campervan\n - John Deere Sabre and Cox ride-on mowers\n - James Baroud rooftop tent and camping …"
-    },
-    {
-      "id": "62ba59390004c5fe",
-      "kind": "event",
-      "title": "toowoomba queer social ★ 18+ prom night",
-      "start": "2026-12-05T17:00:00+10:00",
-      "end": "2026-12-05T23:00:00+10:00",
-      "allDay": false,
-      "venue": "Greek Hall @ 240 Hume Street",
-      "suburb": "South Toowoomba",
-      "address": "240 Hume St, South Toowoomba QLD 4350, Australia",
-      "price": "Free–$30",
-      "ageGroups": [
-        "young-adults"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/toowoomba-queer-social-18-prom-night"
-    },
-    {
-      "id": "2709ebba00051025",
-      "kind": "event",
-      "title": "Liam Higgins - Love Is A Language Tour - Toowoomba",
-      "start": "2026-12-05T19:00:00+10:00",
-      "end": "2026-12-05T23:00:00+10:00",
-      "allDay": false,
-      "venue": "Volcanic Brewing",
-      "suburb": "Toowoomba City",
-      "address": "2/161 James St, Toowoomba City QLD 4350, Australia",
-      "price": "$25",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/liam-higgins-love-is-a-language-tour-toowoomba"
     },
     {
       "id": "40b9756f000441c9",
@@ -523,6 +405,29 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/the-society-for-tactical-regrets-and-perilous-renewal-tickets-1982486447331",
       "summary": "An ongoing series of one-shot D&D games for teenagers and young adult players of all skill levels."
+    },
+    {
+      "id": "a25288dc0006814d",
+      "kind": "event",
+      "title": "🎲 Wednesday Dungeons and Dragons",
+      "start": "2026-12-09T17:30:00+10:00",
+      "end": "2026-12-09T21:30:00+10:00",
+      "allDay": false,
+      "venue": "T Block, University of Southern Queensland",
+      "suburb": "Darling Heights",
+      "address": "UniSQ Toowoomba, 487-535 West St, Darling Heights QLD 4350, Australia",
+      "price": "Free",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "free"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/wednesday-night-dungeons-and-dragons"
     },
     {
       "id": "95aa3dab00029220",
@@ -1007,6 +912,29 @@
       "source": "library",
       "sourceUrl": "https://www.tr.qld.gov.au/Places-and-activities/Libraries/Library-programs-and-events/First-5-Forever-and-0-5-year-sessions",
       "summary": "First 5 Forever and 0-5 year sessions. Read + Play. Yarraman Library: Tuesday 20 October, 17 November, 15 December, 19 January, 10.15 - 10.45am"
+    },
+    {
+      "id": "0de84040000680ee",
+      "kind": "event",
+      "title": "🎲 Wednesday Dungeons and Dragons",
+      "start": "2026-12-16T17:30:00+10:00",
+      "end": "2026-12-16T21:30:00+10:00",
+      "allDay": false,
+      "venue": "T Block, University of Southern Queensland",
+      "suburb": "Darling Heights",
+      "address": "UniSQ Toowoomba, 487-535 West St, Darling Heights QLD 4350, Australia",
+      "price": "Free",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "free"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/wednesday-night-dungeons-and-dragons"
     },
     {
       "id": "cc4f82e100088082",
@@ -1971,6 +1899,30 @@
       "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
     },
     {
+      "id": "2142408800058535",
+      "kind": "event",
+      "title": "Turkish Mosaic Lamp Workshop (Toowoomba)",
+      "start": "2027-01-30T12:00:00+10:00",
+      "end": "2027-01-30T14:00:00+10:00",
+      "allDay": false,
+      "venue": "Middle Ridge Uniting Church",
+      "suburb": "Centenary Heights",
+      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
+      "price": "$79–$159",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/turkish-mosaic-lamp-workshop-toowoomba"
+    },
+    {
       "id": "d7ff95e800044113",
       "kind": "event",
       "title": "🧵 The Creative Studios: Sew & Sing | Toowoomba",
@@ -2108,6 +2060,30 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/super-bowl-lxi-at-tatts-hotel-toowoomba-vip-package-tickets-2005522453646",
       "summary": "Watch Super Bowl LXI from exclusive seats by the giant screen at Tatts. Your $89 VIP ticket includes a 4-hour food and beverage package."
+    },
+    {
+      "id": "f5df0384000533bc",
+      "kind": "event",
+      "title": "CIM CTF Creation Challenge Hands-On Workshop - Toowoomba",
+      "start": "2027-02-20T10:30:00+10:00",
+      "end": "2027-02-20T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba City",
+      "address": "100 Bridge St, Toowoomba City QLD 4350, Australia",
+      "price": "Free–$35",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education",
+        "free"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/cim-ctf-creation-challenge-hands-on-workshop-toowoomba"
     },
     {
       "id": "ec0e212200038fbe",
@@ -2361,6 +2337,30 @@
       "sourceUrl": "https://events.humanitix.com/an-evening-of-hope-2027"
     },
     {
+      "id": "6c5825d80005876a",
+      "kind": "event",
+      "title": "Turkish Mosaic Lamp Workshop (Toowoomba)",
+      "start": "2027-03-05T18:00:00+10:00",
+      "end": "2027-03-05T20:00:00+10:00",
+      "allDay": false,
+      "venue": "Middle Ridge Uniting Church",
+      "suburb": "Centenary Heights",
+      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
+      "price": "$79–$159",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/turkish-mosaic-lamp-workshop-toowoomba"
+    },
+    {
       "id": "cec8a7a90006915d",
       "kind": "event",
       "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
@@ -2384,6 +2384,30 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
+    },
+    {
+      "id": "e150845f00058645",
+      "kind": "event",
+      "title": "Turkish Mosaic Lamp Workshop (Toowoomba)",
+      "start": "2027-03-06T12:00:00+10:00",
+      "end": "2027-03-06T14:00:00+10:00",
+      "allDay": false,
+      "venue": "Middle Ridge Uniting Church",
+      "suburb": "Centenary Heights",
+      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
+      "price": "$79–$159",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/turkish-mosaic-lamp-workshop-toowoomba"
     },
     {
       "id": "4d672f7d000a6d46",
