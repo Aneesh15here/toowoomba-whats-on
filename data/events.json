@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:51:56.501Z",
+  "generatedAt": "2026-12-07T21:50:55.377Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -37,7 +37,7 @@
       "id": "humanitix",
       "ok": true,
       "parsed": 32,
-      "kept": 57,
+      "kept": 58,
       "error": null,
       "notes": [
         "Uses the public Australia/Toowoomba search page."
@@ -94,7 +94,7 @@
     {
       "id": "garage",
       "ok": true,
-      "parsed": 2,
+      "parsed": 1,
       "kept": 0,
       "error": null,
       "notes": [
@@ -127,52 +127,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/indelarts-film-empiretheatre-t4-2026"
-    },
-    {
-      "id": "48ef291900051462",
-      "kind": "event",
-      "title": "Nano-Smooth Look & Learn - Toowoomba",
-      "start": "2026-12-07T09:30:00+10:00",
-      "end": "2026-12-07T12:30:00+10:00",
-      "allDay": false,
-      "venue": "TAFE Queensland - Toowoomba",
-      "suburb": "Toowoomba City",
-      "address": "100 Bridge St, Toowoomba City QLD 4350, Australia",
-      "price": "Free",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education",
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/nano-smooth-look-and-learn-toowoomba"
-    },
-    {
-      "id": "d69c19d80004b4b5",
-      "kind": "event",
-      "title": "Free Community English Class – Toowoomba",
-      "start": "2026-12-08T09:00:00+10:00",
-      "end": "2026-12-08T10:30:00+10:00",
-      "allDay": false,
-      "venue": "Newtown State School",
-      "suburb": "Toowoomba",
-      "address": "24 Albert St, Newtown, Toowoomba, au",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "meetup",
-      "sourceUrl": "https://www.meetup.com/community-english-class/events/317665140/",
-      "summary": "Community English Class"
     },
     {
       "id": "3ec4083000023b60",
@@ -500,6 +454,28 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com/e/1-day-public-speaking-and-presentation-skills-training-in-geelong-tickets-1991374507759",
       "summary": "Learn to communicate with confidence, deliver engaging presentations, and influence any audience effectively."
+    },
+    {
+      "id": "d7c67ee60004b36a",
+      "kind": "event",
+      "title": "Free Community English Class – Toowoomba",
+      "start": "2026-12-11T09:00:00+10:00",
+      "end": "2026-12-11T10:30:00+10:00",
+      "allDay": false,
+      "venue": "Newtown State School",
+      "suburb": "Toowoomba",
+      "address": "24 Albert St, Newtown, Toowoomba, au",
+      "price": "See listing",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "meetup",
+      "sourceUrl": "https://www.meetup.com/community-english-class/events/317709047/",
+      "summary": "Community English Class"
     },
     {
       "id": "06ff1b5a0007ed5b",
@@ -1237,6 +1213,30 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/pottery-for-paws-workshop-tickets-2005500424757",
       "summary": "Make a personalised bowl for your fur baby in this guided 2 hour pottery workshop. Materials, glazing, firing and (human) treats included!"
+    },
+    {
+      "id": "7a5ef0980003b5f4",
+      "kind": "event",
+      "title": "Group Art Therapy Program",
+      "start": "2027-01-11T10:00:00+10:00",
+      "end": "2027-01-11T11:30:00+10:00",
+      "allDay": false,
+      "venue": "Multicultural Australia",
+      "suburb": "Toowoomba City",
+      "address": "15 Snell St, Toowoomba City QLD 4350, Australia",
+      "price": "Free",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "arts",
+        "free"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/group-art-therapy-program-uvmu4frh"
     },
     {
       "id": "6bfd3f63000623a4",
@@ -2583,6 +2583,27 @@
       "categories": [],
       "source": "unisq",
       "sourceUrl": "https://www.unisq.edu.au/events/2027/08/open-days-2027/toowoomba-open-day"
+    },
+    {
+      "id": "9d1e7e0700042d55",
+      "kind": "event",
+      "title": "An Intimate Evening With Blake Pavey - Toowoomba",
+      "start": "2027-09-08T19:30:00+10:00",
+      "end": "2027-09-08T20:30:00+10:00",
+      "allDay": false,
+      "venue": "The Irish",
+      "suburb": "Toowoomba City",
+      "address": "80 Russell St, Toowoomba City QLD 4350, Australia",
+      "price": "$35",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/an-intimate-evening-with-blake-pavey-toowoomba"
     },
     {
       "id": "7faaffb60005ddd7",
