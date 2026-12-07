@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:05:12.868Z",
+  "generatedAt": "2026-12-07T01:51:56.501Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,17 +27,17 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 39,
+      "kept": 38,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 39 earlier listing(s) from this source."
+        "Kept 38 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": true,
       "parsed": 32,
-      "kept": 58,
+      "kept": 57,
       "error": null,
       "notes": [
         "Uses the public Australia/Toowoomba search page."
@@ -151,30 +151,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/nano-smooth-look-and-learn-toowoomba"
-    },
-    {
-      "id": "3600ec390005fb8c",
-      "kind": "event",
-      "title": "Meet the Author & Writer's Workshop: Lee Boehm",
-      "start": "2026-12-07T10:00:00+10:00",
-      "end": "2026-12-07T11:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba City Library",
-      "suburb": "Toowoomba City",
-      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/meet-the-author-writers-workshop-lee-boehm-tickets-2003274213098",
-      "summary": "Bring Your Ancestors’ Stories to Life\u000bJoin passionate family historian and author Lee Boehm for an inspiring writer’s workshop."
     },
     {
       "id": "d69c19d80004b4b5",
@@ -2057,29 +2033,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/cim-ctf-creation-challenge-hands-on-workshop-toowoomba"
-    },
-    {
-      "id": "ec0e212200038fbe",
-      "kind": "event",
-      "title": "Toowoomba - COMMONS WORSHIP NIGHTS",
-      "start": "2027-02-20T17:30:00+10:00",
-      "end": "2027-02-20T21:30:00+10:00",
-      "allDay": false,
-      "venue": "Highlands Church",
-      "suburb": "Kearneys Spring",
-      "address": "Kearney's Spring, 495-513 Hume St, Kearneys Spring QLD 4350, Australia",
-      "price": "$58–$85",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/copy-of-toowoomba-commons-worship-nights"
     },
     {
       "id": "f1d200d200064b14",
