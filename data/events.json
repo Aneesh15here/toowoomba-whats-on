@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:45:05.479Z",
+  "generatedAt": "2026-12-08T20:22:55.301Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,10 +27,10 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 37,
+      "kept": 36,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 37 earlier listing(s) from this source."
+        "Kept 36 earlier listing(s) from this source."
       ]
     },
     {
@@ -104,30 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "c9d91a9900022966",
-      "kind": "event",
-      "title": "December Art in the Park",
-      "start": "2026-12-08T16:00:00+10:00",
-      "end": "2026-12-08T18:00:00+10:00",
-      "allDay": false,
-      "venue": "104B Neil St",
-      "suburb": "South Toowoomba",
-      "address": "104B Neil St, 104B Neil Street, South Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "arts"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com/e/december-art-in-the-park-tickets-2004567191431",
-      "summary": "A free  social group for queer folks, their friends, family, and allies. Come and join us in making mosaics, or bring your own project!"
-    },
     {
       "id": "64b60211000823bd",
       "kind": "event",
