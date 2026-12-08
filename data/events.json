@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:50:55.377Z",
+  "generatedAt": "2026-12-08T06:45:05.479Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,17 +27,17 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 38,
+      "kept": 37,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 38 earlier listing(s) from this source."
+        "Kept 37 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": true,
       "parsed": 32,
-      "kept": 58,
+      "kept": 59,
       "error": null,
       "notes": [
         "Uses the public Australia/Toowoomba search page."
@@ -104,54 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "c4aee75a00057f59",
-      "kind": "event",
-      "title": "Term 4 2026: indelarts Toowoomba Film Class - Empire Theatre",
-      "start": "2026-10-06T01:00:00+10:00",
-      "end": "2026-12-08T14:30:00+10:00",
-      "allDay": false,
-      "venue": "The Empire",
-      "suburb": "Toowoomba City",
-      "address": "54-56 Neil St, Toowoomba City QLD 4350, Australia",
-      "price": "Free–$270",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "arts",
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/indelarts-film-empiretheatre-t4-2026"
-    },
-    {
-      "id": "3ec4083000023b60",
-      "kind": "event",
-      "title": "UniSQ Library Book Club",
-      "start": "2026-12-08T13:00:00+10:00",
-      "end": "2026-12-08T14:00:00+10:00",
-      "allDay": false,
-      "venue": "USQ Library",
-      "suburb": "Darling Heights",
-      "address": "USQ Library, Room R104, Darling Heights, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/unisq-library-book-club-tickets-1982853331692",
-      "summary": "Come along and talk about the latest books you've read.  Read to the monthly theme for inspiration or bring your latest reads instead!"
-    },
     {
       "id": "c9d91a9900022966",
       "kind": "event",
@@ -838,6 +790,29 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/bxnetworking-highfields-business-networking-reimagined-in-queensland-tickets-1984605502482",
       "summary": "Unlock the power of word-of-mouth marketing and get hundreds of quality referrals flowing into your business"
+    },
+    {
+      "id": "f8902dbe0006e1ad",
+      "kind": "event",
+      "title": "Power BI Analytics & Dashboard: 2 Day Intensive Training | Toowoomba",
+      "start": "2026-12-17T08:00:00+10:00",
+      "end": "2026-12-17T16:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "",
+      "address": "Toowoomba QLD, Australia",
+      "price": "$1698–$1898",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/power-bi-analytics-and-dashboard-2-day-intensive-training-or-toowoomba"
     },
     {
       "id": "3ffd7c10000272b1",
@@ -1779,6 +1754,31 @@
       ]
     },
     {
+      "id": "caee2fc90007b550",
+      "kind": "event",
+      "title": "Turkish Coffee & Ceramic Painting Workshop (Toowoomba)",
+      "start": "2027-01-30T09:00:00+10:00",
+      "end": "2027-01-30T11:00:00+10:00",
+      "allDay": false,
+      "venue": "Middle Ridge Uniting Church",
+      "suburb": "Centenary Heights",
+      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
+      "price": "$99–$179",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "arts",
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/turkish-coffee-ceramic-painting-workshop-toowoomba"
+    },
+    {
       "id": "7023401200069025",
       "kind": "event",
       "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
@@ -2009,30 +2009,6 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/super-bowl-lxi-at-tatts-hotel-toowoomba-vip-package-tickets-2005522453646",
       "summary": "Watch Super Bowl LXI from exclusive seats by the giant screen at Tatts. Your $89 VIP ticket includes a 4-hour food and beverage package."
-    },
-    {
-      "id": "f5df0384000533bc",
-      "kind": "event",
-      "title": "CIM CTF Creation Challenge Hands-On Workshop - Toowoomba",
-      "start": "2027-02-20T10:30:00+10:00",
-      "end": "2027-02-20T13:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba",
-      "suburb": "Toowoomba City",
-      "address": "100 Bridge St, Toowoomba City QLD 4350, Australia",
-      "price": "Free–$35",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education",
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/cim-ctf-creation-challenge-hands-on-workshop-toowoomba"
     },
     {
       "id": "f1d200d200064b14",
@@ -2285,6 +2261,31 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/turkish-mosaic-lamp-workshop-toowoomba"
+    },
+    {
+      "id": "78d87fc20007b6b0",
+      "kind": "event",
+      "title": "Turkish Coffee & Ceramic Painting Workshop (Toowoomba)",
+      "start": "2027-03-06T09:00:00+10:00",
+      "end": "2027-03-06T11:00:00+10:00",
+      "allDay": false,
+      "venue": "Middle Ridge Uniting Church",
+      "suburb": "Centenary Heights",
+      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
+      "price": "$99–$179",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "arts",
+        "education"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/turkish-coffee-ceramic-painting-workshop-toowoomba"
     },
     {
       "id": "cec8a7a90006915d",
