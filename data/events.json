@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:22:55.301Z",
+  "generatedAt": "2026-12-09T04:46:46.211Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,17 +27,17 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 36,
+      "kept": 34,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 36 earlier listing(s) from this source."
+        "Kept 34 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": true,
       "parsed": 32,
-      "kept": 59,
+      "kept": 60,
       "error": null,
       "notes": [
         "Uses the public Australia/Toowoomba search page."
@@ -104,50 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "64b60211000823bd",
-      "kind": "event",
-      "title": "Bx Networking Toowoomba - Business Networking in Brisbane",
-      "start": "2026-12-09T08:00:00+10:00",
-      "end": "2026-12-09T10:00:00+10:00",
-      "allDay": false,
-      "venue": "The Southern Hotel Toowoomba",
-      "suburb": "Kearneys Spring",
-      "address": "The Southern Hotel Toowoomba, 839 Ruthven Street, Kearneys Spring, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "adults"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/bx-networking-toowoomba-business-networking-in-brisbane-tickets-1983316335549",
-      "summary": "Business Networking Reimagined - Unlock the power of word-of-mouth marketing & get hundreds of quality referrals flowing into your business"
-    },
-    {
-      "id": "9bae78280003bc30",
-      "kind": "event",
-      "title": "Coffee and Connect - The Weekly Pause",
-      "start": "2026-12-09T09:30:00+10:00",
-      "end": "2026-12-09T10:30:00+10:00",
-      "allDay": false,
-      "venue": "15-17 Kitchener St",
-      "suburb": "East Toowoomba",
-      "address": "15-17 Kitchener St, 15-17 Kitchener Street, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/coffee-and-connect-the-weekly-pause-tickets-2004101789401",
-      "summary": "Take a break, grab a coffee, and chill with other carers to reset for your week."
-    },
     {
       "id": "e136dfa900058ddf",
       "kind": "event",
@@ -406,29 +362,6 @@
       "summary": "Community English Class"
     },
     {
-      "id": "06ff1b5a0007ed5b",
-      "kind": "event",
-      "title": "Google Tag Manager Basics: 1-Day Learning Session | Toowoomba",
-      "start": "2026-12-11T09:00:00+10:00",
-      "end": "2026-12-11T17:00:00+10:00",
-      "allDay": false,
-      "venue": "To be announced, Toowoomba",
-      "suburb": "",
-      "address": "Toowoomba",
-      "price": "$849–$949",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/google-tag-manager-basics-1-day-learning-session-or-toowoomba"
-    },
-    {
       "id": "0729af050004f212",
       "kind": "event",
       "title": "Free Community English Class – Toowoomba",
@@ -499,29 +432,6 @@
       "categories": [],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/intimo"
-    },
-    {
-      "id": "86df23fb0006bab6",
-      "kind": "event",
-      "title": "Event Planner Professional Development: 1 Day Training in Toowoomba",
-      "start": "2026-12-12T08:00:00+10:00",
-      "end": "2026-12-12T16:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba",
-      "suburb": "",
-      "address": "Toowoomba QLD, Australia",
-      "price": "$779–$879",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/event-planner-professional-development-1-day-training-in-toowoomba"
     },
     {
       "id": "bfa9ec3e0007b598",
@@ -766,29 +676,6 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/bxnetworking-highfields-business-networking-reimagined-in-queensland-tickets-1984605502482",
       "summary": "Unlock the power of word-of-mouth marketing and get hundreds of quality referrals flowing into your business"
-    },
-    {
-      "id": "f8902dbe0006e1ad",
-      "kind": "event",
-      "title": "Power BI Analytics & Dashboard: 2 Day Intensive Training | Toowoomba",
-      "start": "2026-12-17T08:00:00+10:00",
-      "end": "2026-12-17T16:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba",
-      "suburb": "",
-      "address": "Toowoomba QLD, Australia",
-      "price": "$1698–$1898",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/power-bi-analytics-and-dashboard-2-day-intensive-training-or-toowoomba"
     },
     {
       "id": "3ffd7c10000272b1",
@@ -1630,6 +1517,29 @@
       "sourceUrl": "https://events.humanitix.com/toowoomba-inclusive-community-connections"
     },
     {
+      "id": "2be66ead00039ede",
+      "kind": "event",
+      "title": "LGBTQIA+SB LAC in Community Toowoomba",
+      "start": "2027-01-28T09:00:00+10:00",
+      "end": "2027-01-28T16:00:00+10:00",
+      "allDay": false,
+      "venue": "Wattle House",
+      "suburb": "",
+      "address": "Wattle House - Bernoth Centre, 2-5, 661 Ruthven Street, Toowoomba, QLD, 4350",
+      "price": "Free",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "free"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/lgbtqia-sb-lac-in-community-toowoomba"
+    },
+    {
       "id": "5bed49de000403fa",
       "kind": "event",
       "title": "Toowoomba Inclusive Social Connections",
@@ -1674,6 +1584,30 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
+    },
+    {
+      "id": "1e9ee27e000c8b1a",
+      "kind": "event",
+      "title": "Toowoomba - Ready for the road: Guiding your learner from L to P",
+      "start": "2027-01-28T17:00:00+10:00",
+      "end": "2027-01-28T19:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba Sports Club (Great Western Function Room)",
+      "suburb": "Toowoomba City",
+      "address": "360 Ruthven St, Toowoomba City QLD 4350, Australia",
+      "price": "Free",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education",
+        "free"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/copy-of-toowoomba-ready-for-the-road-guiding-your-learner-from-l-to-p"
     },
     {
       "id": "31424cfa000693aa",
@@ -2313,6 +2247,27 @@
       "sourceUrl": "https://events.humanitix.com/turkish-mosaic-lamp-workshop-toowoomba"
     },
     {
+      "id": "001fefb50004c08b",
+      "kind": "event",
+      "title": "HOMECOMING | YIN & CACAO TOUR | TOOWOOMBA",
+      "start": "2027-03-07T14:00:00+10:00",
+      "end": "2027-03-07T16:30:00+10:00",
+      "allDay": false,
+      "venue": "Oaks Toowoomba Hotel",
+      "suburb": "Toowoomba City",
+      "address": "25 Annand St, Toowoomba City QLD 4350, Australia",
+      "price": "$69–$79",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/copy-of-homecoming-or-yin-and-cacao-tour-or-toowoomba"
+    },
+    {
       "id": "4d672f7d000a6d46",
       "kind": "event",
       "title": "Connect and Learn - Preserving Produce: Zucchinis 10 Ways",
@@ -2475,6 +2430,30 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/toowoomba-qld-starts-at-60-meetup"
+    },
+    {
+      "id": "9be0c3580005afa1",
+      "kind": "event",
+      "title": "CIM CTF Creation Challenge & Hands-On Workshop - Toowoomba",
+      "start": "2027-05-15T10:30:00+10:00",
+      "end": "2027-05-15T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba City",
+      "address": "100 Bridge St, Toowoomba City QLD 4350, Australia",
+      "price": "Free–$35",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education",
+        "free"
+      ],
+      "source": "humanitix",
+      "sourceUrl": "https://events.humanitix.com/cim-ctf-creation-challenge-and-hands-on-workshop-toowoomba"
     },
     {
       "id": "c51ddb6400057d3a",
