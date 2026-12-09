@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T04:46:46.211Z",
+  "generatedAt": "2026-12-09T23:25:57.486Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
       "id": "council",
       "ok": true,
-      "parsed": 7,
+      "parsed": 17,
       "kept": 3,
       "error": null,
       "notes": [
@@ -27,20 +27,20 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 34,
+      "kept": 32,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 34 earlier listing(s) from this source."
+        "Kept 32 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
-      "ok": true,
-      "parsed": 32,
-      "kept": 60,
-      "error": null,
+      "ok": false,
+      "parsed": 0,
+      "kept": 56,
+      "error": "Humanitix page had no event data",
       "notes": [
-        "Uses the public Australia/Toowoomba search page."
+        "Kept 56 earlier listing(s) from this source."
       ]
     },
     {
@@ -56,8 +56,8 @@
     {
       "id": "empire",
       "ok": true,
-      "parsed": 2,
-      "kept": 2,
+      "parsed": 1,
+      "kept": 1,
       "error": null,
       "notes": [
         "Uses schema.org Event data when present, otherwise the what's-on cards."
@@ -104,101 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e136dfa900058ddf",
-      "kind": "event",
-      "title": "The Society for Tactical Regrets and Perilous Renewal",
-      "start": "2026-12-09T15:30:00+10:00",
-      "end": "2026-12-09T17:30:00+10:00",
-      "allDay": false,
-      "venue": "158 Margaret St",
-      "suburb": "Toowoomba City",
-      "address": "158 Margaret St, 158 Margaret Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "young-adults",
-        "adults"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/the-society-for-tactical-regrets-and-perilous-renewal-tickets-1982486447331",
-      "summary": "An ongoing series of one-shot D&D games for teenagers and young adult players of all skill levels."
-    },
-    {
-      "id": "a25288dc0006814d",
-      "kind": "event",
-      "title": "🎲 Wednesday Dungeons and Dragons",
-      "start": "2026-12-09T17:30:00+10:00",
-      "end": "2026-12-09T21:30:00+10:00",
-      "allDay": false,
-      "venue": "T Block, University of Southern Queensland",
-      "suburb": "Darling Heights",
-      "address": "UniSQ Toowoomba, 487-535 West St, Darling Heights QLD 4350, Australia",
-      "price": "Free",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/wednesday-night-dungeons-and-dragons"
-    },
-    {
-      "id": "95aa3dab00029220",
-      "kind": "event",
-      "title": "INTRO TO GROOV3: Toowoomba",
-      "start": "2026-12-09T18:30:00+10:00",
-      "end": "2026-12-09T19:30:00+10:00",
-      "allDay": false,
-      "venue": "Belong Church",
-      "suburb": "South Toowoomba",
-      "address": "Belong Church, 1 Fitzgibbon Street, South Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "arts"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/intro-to-groov3-toowoomba-tickets-2005230075134",
-      "summary": "Come have a dance with us at our fabulous location in Toowoomba!"
-    },
-    {
-      "id": "c7795e95000283f7",
-      "kind": "event",
-      "title": "The Australian Army Band",
-      "start": "2026-12-10T00:00:00+10:00",
-      "end": null,
-      "allDay": true,
-      "venue": "The Empire",
-      "suburb": "Toowoomba",
-      "address": "The Empire, Toowoomba",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "music"
-      ],
-      "source": "empire",
-      "sourceUrl": "https://empiretheatre.com.au/whats-on/the-australian-army-band-2026",
-      "summary": "One of the finest military bands in the country makes their return to The Empire for a Christmas special!"
-    },
     {
       "id": "4595cdc900068037",
       "kind": "event",
