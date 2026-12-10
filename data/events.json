@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:25:57.486Z",
+  "generatedAt": "2026-12-10T08:50:30.767Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,20 +27,20 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 32,
+      "kept": 30,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 32 earlier listing(s) from this source."
+        "Kept 30 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": false,
       "parsed": 0,
-      "kept": 56,
+      "kept": 55,
       "error": "Humanitix page had no event data",
       "notes": [
-        "Kept 56 earlier listing(s) from this source."
+        "Kept 55 earlier listing(s) from this source."
       ]
     },
     {
@@ -104,73 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "4595cdc900068037",
-      "kind": "event",
-      "title": "Taste of Home - Bring a Plate, Recipe Swap & Carer Gathering",
-      "start": "2026-12-10T10:30:00+10:00",
-      "end": "2026-12-10T12:30:00+10:00",
-      "allDay": false,
-      "venue": "15-17 Kitchener St",
-      "suburb": "East Toowoomba",
-      "address": "15-17 Kitchener St, 15-17 Kitchener Street, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/taste-of-home-bring-a-plate-recipe-swap-carer-gathering-tickets-2005003433242",
-      "summary": "Share a Plate of Food: Cultural, Festive or Favourite and celebrate food, culture, and connection with other carers."
-    },
-    {
-      "id": "c4653a4c0004411a",
-      "kind": "event",
-      "title": "🧵 The Creative Studios: Sew & Sing | Toowoomba",
-      "start": "2026-12-10T12:00:00+10:00",
-      "end": "2026-12-10T16:00:00+10:00",
-      "allDay": false,
-      "venue": "376 Ruthven St",
-      "suburb": "Toowoomba City",
-      "address": "376 Ruthven St, Toowoomba City QLD 4350, Australia",
-      "price": "Free",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
-    },
-    {
-      "id": "5aa133b800037f3c",
-      "kind": "event",
-      "title": "The Write Time: Writers group",
-      "start": "2026-12-10T15:30:00+10:00",
-      "end": "2026-12-10T17:00:00+10:00",
-      "allDay": false,
-      "venue": "New Leaf Social Work",
-      "suburb": "Toowoomba City",
-      "address": "New Leaf Social Work, 158 Margaret St, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/the-write-time-writers-group-tickets-2001998411140",
-      "summary": "A low demand place to write something, lay on the floor, or do both!"
-    },
     {
       "id": "4dd066230007baba",
       "kind": "event",
