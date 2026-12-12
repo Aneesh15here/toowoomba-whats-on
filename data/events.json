@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:29:30.568Z",
+  "generatedAt": "2026-12-12T10:31:03.407Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,23 +25,22 @@
     },
     {
       "id": "eventbrite",
-      "ok": true,
-      "parsed": 80,
-      "kept": 65,
-      "error": null,
+      "ok": false,
+      "parsed": 0,
+      "kept": 62,
+      "error": "Eventbrite HTTP 405",
       "notes": [
-        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
-        "Stopped after at most 4 public result pages."
+        "Kept 62 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": false,
       "parsed": 0,
-      "kept": 54,
+      "kept": 52,
       "error": "Humanitix page had no event data",
       "notes": [
-        "Kept 54 earlier listing(s) from this source."
+        "Kept 52 earlier listing(s) from this source."
       ]
     },
     {
@@ -125,83 +124,6 @@
       "categories": [],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/intimo"
-    },
-    {
-      "id": "39de1905000584f9",
-      "kind": "event",
-      "title": "Turkish Mosaic Lamp Workshop - Toowoomba",
-      "start": "2026-12-12T10:00:00+10:00",
-      "end": "2026-12-12T12:00:00+10:00",
-      "allDay": false,
-      "venue": "Middle Ridge Uniting Church",
-      "suburb": "Centenary Heights",
-      "address": "Middle Ridge Uniting Church, 264 Stenner Street, Centenary Heights, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "arts",
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/turkish-mosaic-lamp-workshop-toowoomba-tickets-2006374891310",
-      "summary": "Make your own Turkish mosaic lamp from glass tiles and beads. All materials included, no experience needed. Take your lamp home."
-    },
-    {
-      "id": "cecb8ba500021108",
-      "kind": "event",
-      "title": "Dance your way to Peace",
-      "start": "2026-12-12T12:00:00+10:00",
-      "end": "2026-12-12T13:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba",
-      "suburb": "Toowoomba",
-      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/dance-your-way-to-peace-tickets-2005513274190",
-      "summary": "Conscious dancing in person, with a casual, fun path to deep relaxation."
-    },
-    {
-      "id": "f9cb6d2a000690a7",
-      "kind": "event",
-      "title": "Matcha & Ceramic Painting Workshop - Toowoomba",
-      "start": "2026-12-12T12:00:00+10:00",
-      "end": "2026-12-12T14:00:00+10:00",
-      "allDay": false,
-      "venue": "Middle Ridge Uniting Church",
-      "suburb": "Centenary Heights",
-      "address": "Middle Ridge Uniting Church, 264 Stenner Street, Centenary Heights, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "arts",
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/matcha-ceramic-painting-workshop-toowoomba-tickets-2005059282288",
-      "summary": "Learn to make your own matcha latte, then paint a ceramic matcha bowl or mug to take home. A relaxed, creative experience.",
-      "alsoFrom": [
-        "humanitix"
-      ]
     },
     {
       "id": "57b6acda000a9543",
