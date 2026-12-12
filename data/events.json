@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:14:27.611Z",
+  "generatedAt": "2026-12-12T01:29:30.568Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,12 +25,13 @@
     },
     {
       "id": "eventbrite",
-      "ok": false,
-      "parsed": 0,
-      "kept": 27,
-      "error": "Eventbrite HTTP 405",
+      "ok": true,
+      "parsed": 80,
+      "kept": 65,
+      "error": null,
       "notes": [
-        "Kept 27 earlier listing(s) from this source."
+        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
+        "Stopped after at most 4 public result pages."
       ]
     },
     {
@@ -94,7 +95,7 @@
     {
       "id": "garage",
       "ok": true,
-      "parsed": 1,
+      "parsed": 0,
       "kept": 0,
       "error": null,
       "notes": [
@@ -126,11 +127,11 @@
       "sourceUrl": "https://events.humanitix.com/intimo"
     },
     {
-      "id": "bfa9ec3e0007b598",
+      "id": "39de1905000584f9",
       "kind": "event",
-      "title": "Turkish Coffee & Ceramic Painting Workshop - Toowoomba",
-      "start": "2026-12-12T09:00:00+10:00",
-      "end": "2026-12-12T11:00:00+10:00",
+      "title": "Turkish Mosaic Lamp Workshop - Toowoomba",
+      "start": "2026-12-12T10:00:00+10:00",
+      "end": "2026-12-12T12:00:00+10:00",
       "allDay": false,
       "venue": "Middle Ridge Uniting Church",
       "suburb": "Centenary Heights",
@@ -148,23 +149,42 @@
         "education"
       ],
       "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/turkish-coffee-ceramic-painting-workshop-toowoomba-tickets-2003757037238",
-      "summary": "Brew Turkish coffee in hot sand, enjoy Turkish delight & baklava and a fun fortune reading. Add mug painting to take home.",
-      "alsoFrom": [
-        "humanitix"
-      ]
+      "sourceUrl": "https://www.eventbrite.com.au/e/turkish-mosaic-lamp-workshop-toowoomba-tickets-2006374891310",
+      "summary": "Make your own Turkish mosaic lamp from glass tiles and beads. All materials included, no experience needed. Take your lamp home."
+    },
+    {
+      "id": "cecb8ba500021108",
+      "kind": "event",
+      "title": "Dance your way to Peace",
+      "start": "2026-12-12T12:00:00+10:00",
+      "end": "2026-12-12T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/dance-your-way-to-peace-tickets-2005513274190",
+      "summary": "Conscious dancing in person, with a casual, fun path to deep relaxation."
     },
     {
       "id": "f9cb6d2a000690a7",
       "kind": "event",
-      "title": "Matcha and Ceramic Painting Workshop (Toowoomba)",
+      "title": "Matcha & Ceramic Painting Workshop - Toowoomba",
       "start": "2026-12-12T12:00:00+10:00",
       "end": "2026-12-12T14:00:00+10:00",
       "allDay": false,
       "venue": "Middle Ridge Uniting Church",
       "suburb": "Centenary Heights",
-      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
-      "price": "$99",
+      "address": "Middle Ridge Uniting Church, 264 Stenner Street, Centenary Heights, QLD, 4350",
+      "price": "Paid",
       "ageGroups": [
         "families"
       ],
@@ -176,19 +196,23 @@
         "arts",
         "education"
       ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/matcha-ceramic-painting-workshop-toowoomba-tickets-2005059282288",
+      "summary": "Learn to make your own matcha latte, then paint a ceramic matcha bowl or mug to take home. A relaxed, creative experience.",
+      "alsoFrom": [
+        "humanitix"
+      ]
     },
     {
-      "id": "aa91c0d700022269",
+      "id": "57b6acda000a9543",
       "kind": "event",
-      "title": "Love Your Cycle",
-      "start": "2026-12-12T14:00:00+10:00",
-      "end": "2026-12-12T15:30:00+10:00",
+      "title": "De-stress & Rejuvenate with Heartfulness meditation @Toowoomba city library",
+      "start": "2026-12-13T10:00:00+10:00",
+      "end": "2026-12-13T11:00:00+10:00",
       "allDay": false,
-      "venue": "Healing Elizabeth",
-      "suburb": "Toowoomba",
-      "address": "Healing Elizabeth, Suite 9 Level 1 353 ruthven street Toowoomba City, Toowoomba, QLD, 4350",
+      "venue": "Toowoomba City Library",
+      "suburb": "Toowoomba City",
+      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
       "price": "Paid",
       "ageGroups": [
         "families"
@@ -200,8 +224,8 @@
         "education"
       ],
       "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com/e/love-your-cycle-tickets-1998995447194",
-      "summary": "The Cycle Sessions\nMonthly workshops for women’s cycle health & Education. Cycle Health 101 with Liz and Kendal."
+      "sourceUrl": "https://www.eventbrite.com.au/e/de-stress-rejuvenate-with-heartfulness-meditation-toowoomba-city-library-tickets-849276257147",
+      "summary": "[Toowoomba] Heartfulness Relaxation & Meditation sessions"
     },
     {
       "id": "873240cf00069fdb",
@@ -250,31 +274,6 @@
       "sourceUrl": "https://events.humanitix.com/mantra-rhythm-toowoomba"
     },
     {
-      "id": "13e109c50007689f",
-      "kind": "event",
-      "title": "How to Achieve the Life You Want: A 2-Day Money Workshop for Youth",
-      "start": "2026-12-14T09:00:00+10:00",
-      "end": "2026-12-15T15:00:00+10:00",
-      "allDay": false,
-      "venue": "WOTSO Toowoomba",
-      "suburb": "Toowoomba City",
-      "address": "WOTSO Toowoomba, 123 Margaret Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "teens",
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com/e/how-to-achieve-the-life-you-want-a-2-day-money-workshop-for-youth-tickets-2000082315045",
-      "summary": "Two days. $19.50. You leave with a written plan for your dream goal, and what it will cost. Lunch, morning tea, and refreshments included."
-    },
-    {
       "id": "44aa901c000585f6",
       "kind": "event",
       "title": "Gallery Gremlins: School Holiday Sessions",
@@ -300,6 +299,74 @@
       "summary": "For the mini makers & tiny art creators. Craft workshops for little hands, big imaginations, and wonderfully messy creations."
     },
     {
+      "id": "a45048220003f48e",
+      "kind": "event",
+      "title": "Life After Caring Group (Toowoomba)",
+      "start": "2026-12-14T12:30:00+10:00",
+      "end": "2026-12-14T14:00:00+10:00",
+      "allDay": false,
+      "venue": "Wellways Toowoomba",
+      "suburb": "East Toowoomba",
+      "address": "Wellways Toowoomba, 17 Kitchener Street, East Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/life-after-caring-group-toowoomba-tickets-2003754694230",
+      "summary": "A safe space to connect with other Carers and share stories and support each other after the caring journey changes"
+    },
+    {
+      "id": "14387a420003e52b",
+      "kind": "event",
+      "title": "Book club, Board Games & Connect",
+      "start": "2026-12-14T14:00:00+10:00",
+      "end": "2026-12-14T15:00:00+10:00",
+      "allDay": false,
+      "venue": "Wellways Toowoomba",
+      "suburb": "East Toowoomba",
+      "address": "Wellways Toowoomba, 15-17 Kitchen St, East Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/book-club-board-games-connect-tickets-2004099279895",
+      "summary": "Enjoy books, board games and great conversation while building connections with other carers."
+    },
+    {
+      "id": "030078a50006e562",
+      "kind": "event",
+      "title": "Tabletop Tuesday: NDIS Supported Community Activity",
+      "start": "2026-12-15T10:00:00+10:00",
+      "end": "2026-12-15T14:00:00+10:00",
+      "allDay": false,
+      "venue": "The Milk House Collective",
+      "suburb": "North Toowoomba",
+      "address": "The Milk House Collective, 36/57 Brook Street, North Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "arts"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/tabletop-tuesday-ndis-supported-community-activity-tickets-2004000960820",
+      "summary": "Your weekly gathering to paint, play, and build. Whether you're crawling dungeons, or making mini's, pop into The Milk House for company."
+    },
+    {
       "id": "582ca8e30002fe95",
       "kind": "event",
       "title": "Read + Play — Yarraman Library",
@@ -323,6 +390,171 @@
       "source": "library",
       "sourceUrl": "https://www.tr.qld.gov.au/Places-and-activities/Libraries/Library-programs-and-events/First-5-Forever-and-0-5-year-sessions",
       "summary": "First 5 Forever and 0-5 year sessions. Read + Play. Yarraman Library: Tuesday 20 October, 17 November, 15 December, 19 January, 10.15 - 10.45am"
+    },
+    {
+      "id": "bcd7ea17000396cc",
+      "kind": "event",
+      "title": "DROP IN | Festive Yarn Ornaments",
+      "start": "2026-12-15T14:30:00+10:00",
+      "end": "2026-12-15T15:30:00+10:00",
+      "allDay": false,
+      "venue": "Highfields Library",
+      "suburb": "Highfields",
+      "address": "Highfields Library, 32 Obrien Road, Highfields, QLD, 4352",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/drop-in-festive-yarn-ornaments-tickets-2004629215948",
+      "summary": "Get crafty and transform colourful yarn into handmade holiday decorations to take home!"
+    },
+    {
+      "id": "b77110d80003bbc7",
+      "kind": "event",
+      "title": "Coffee and Connect - The Weekly Pause",
+      "start": "2026-12-16T09:30:00+10:00",
+      "end": "2026-12-16T10:30:00+10:00",
+      "allDay": false,
+      "venue": "15-17 Kitchener St",
+      "suburb": "East Toowoomba",
+      "address": "15-17 Kitchener St, 15-17 Kitchener Street, East Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/coffee-and-connect-the-weekly-pause-tickets-2004101790404",
+      "summary": "Take a break, grab a coffee, and chill with other carers to reset for your week."
+    },
+    {
+      "id": "b4072a090005d260",
+      "kind": "event",
+      "title": "DROP IN | Talk, Read, Sing & Play @ Highfields Library",
+      "start": "2026-12-16T09:30:00+10:00",
+      "end": "2026-12-16T10:00:00+10:00",
+      "allDay": false,
+      "venue": "Highfields Library",
+      "suburb": "Highfields",
+      "address": "Highfields Library, 32 Obrien Road, Highfields, QLD, 4352",
+      "price": "Paid",
+      "ageGroups": [
+        "kids",
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/drop-in-talk-read-sing-play-highfields-library-tickets-2004871458502",
+      "summary": "Children learn through play! Join us at the Highfields Library these school holidays to Talk, Read, Sing and Play."
+    },
+    {
+      "id": "941d831e0004ed68",
+      "kind": "event",
+      "title": "Hot chocolate (or Coffee) and Pamper Session",
+      "start": "2026-12-16T09:30:00+10:00",
+      "end": "2026-12-16T11:00:00+10:00",
+      "allDay": false,
+      "venue": "Wellways Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Wellways Toowoomba, 15-17 Kitchener street, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/hot-chocolate-or-coffee-and-pamper-session-tickets-2005840379571",
+      "summary": "Pamper session with a soak, self-massage and BYO hand cream"
+    },
+    {
+      "id": "6d897f290003781a",
+      "kind": "event",
+      "title": "Macrame Christmas Decoration",
+      "start": "2026-12-16T10:00:00+10:00",
+      "end": "2026-12-16T11:00:00+10:00",
+      "allDay": false,
+      "venue": "Pittsworth Library",
+      "suburb": "Pittsworth",
+      "address": "Pittsworth Library, 104 Yandilla Street, Pittsworth, QLD, 4356",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/macrame-christmas-decoration-tickets-2004801547396",
+      "summary": "Create your own macrame ornament!"
+    },
+    {
+      "id": "2d13809e00037d59",
+      "kind": "event",
+      "title": "Oh Christmas Tree, Oh Christmas Tree!",
+      "start": "2026-12-16T10:00:00+10:00",
+      "end": "2026-12-16T11:00:00+10:00",
+      "allDay": false,
+      "venue": "Oakey Library",
+      "suburb": "Oakey",
+      "address": "Oakey Library, 64 Campbell Street, Oakey, QLD, 4401",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "arts",
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/oh-christmas-tree-oh-christmas-tree-tickets-2004753514729",
+      "summary": "It's all about Christmas trees for us in this craft session."
+    },
+    {
+      "id": "18175bb500058d52",
+      "kind": "event",
+      "title": "The Society for Tactical Regrets and Perilous Renewal",
+      "start": "2026-12-16T15:30:00+10:00",
+      "end": "2026-12-16T17:30:00+10:00",
+      "allDay": false,
+      "venue": "158 Margaret St",
+      "suburb": "Toowoomba City",
+      "address": "158 Margaret St, 158 Margaret Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "young-adults",
+        "adults"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/the-society-for-tactical-regrets-and-perilous-renewal-tickets-1982486448334",
+      "summary": "An ongoing series of one-shot D&D games for teenagers and young adult players of all skill levels."
     },
     {
       "id": "0de84040000680ee",
@@ -370,30 +602,6 @@
       "summary": "Unlock the power of word-of-mouth marketing and get hundreds of quality referrals flowing into your business"
     },
     {
-      "id": "3ffd7c10000272b1",
-      "kind": "event",
-      "title": "Build a Bot 2 Day Workshop",
-      "start": "2026-12-17T09:00:00+10:00",
-      "end": "2026-12-18T15:00:00+10:00",
-      "allDay": false,
-      "venue": "USQ Library",
-      "suburb": "Darling Heights",
-      "address": "USQ Library, Room R104, Darling Heights, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/build-a-bot-2-day-workshop-tickets-1988886014609",
-      "summary": "Learn to create your own robot with a personality in this hands-on, two day workshop."
-    },
-    {
       "id": "1d81d35900063fa1",
       "kind": "event",
       "title": "• QLD 2 Carers; The Mindful Stitching Project (Toowoomba)",
@@ -414,6 +622,30 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/qld-2-carers-the-mindful-stitching-project-toowoomba-tickets-2002980898787",
       "summary": "Create your own stitching square and help form a collaborative piece celebrating our caring community"
+    },
+    {
+      "id": "265ad40e00022da2",
+      "kind": "event",
+      "title": "Christmas in a Jar",
+      "start": "2026-12-17T10:00:00+10:00",
+      "end": "2026-12-17T11:00:00+10:00",
+      "allDay": false,
+      "venue": "Clifton Library",
+      "suburb": "Clifton",
+      "address": "Clifton Library, 8 Meara Place, Clifton, QLD, 4361",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/christmas-in-a-jar-tickets-2004569315785",
+      "summary": "Create your own amazing Christmas scene in a mason jar."
     },
     {
       "id": "f10722fb0002cb78",
@@ -464,6 +696,101 @@
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
     },
     {
+      "id": "4fa87e930001bc4d",
+      "kind": "event",
+      "title": "Bon-bons",
+      "start": "2026-12-17T14:30:00+10:00",
+      "end": "2026-12-17T15:30:00+10:00",
+      "allDay": false,
+      "venue": "Highfields Library",
+      "suburb": "Highfields",
+      "address": "Highfields Library, 32 Obrien Road, Highfields, QLD, 4352",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/bon-bons-tickets-2004629462686",
+      "summary": "Get into the holiday spirit and create your own bon-bon!"
+    },
+    {
+      "id": "c4bd741b0003695d",
+      "kind": "event",
+      "title": "Peg People Holiday Ornaments",
+      "start": "2026-12-17T14:30:00+10:00",
+      "end": "2026-12-17T15:30:00+10:00",
+      "allDay": false,
+      "venue": "Goombungee Library",
+      "suburb": "Goombungee",
+      "address": "Goombungee Library, 89 Mocatta Street, Goombungee, QLD, 4354",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/peg-people-holiday-ornaments-tickets-2004628173831",
+      "summary": "Celebrate the holidays at the Goombungee Library!"
+    },
+    {
+      "id": "edb36e97000780a7",
+      "kind": "event",
+      "title": "Christmas Tree Decorations and Vibrant Scratch Art Centrepiece",
+      "start": "2026-12-18T10:00:00+10:00",
+      "end": "2026-12-18T11:00:00+10:00",
+      "allDay": false,
+      "venue": "Crows Nest Library",
+      "suburb": "Crows Nest",
+      "address": "Crows Nest Library, William Street, Crows Nest, QLD, 4355",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "arts",
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/christmas-tree-decorations-and-vibrant-scratch-art-centrepiece-tickets-2004623421617",
+      "summary": "Deck the halls and tree this Christmas!"
+    },
+    {
+      "id": "014baf8e0004ce6d",
+      "kind": "event",
+      "title": "Christmas Trivia & Games Social Catchup",
+      "start": "2026-12-18T13:00:00+10:00",
+      "end": "2026-12-18T15:00:00+10:00",
+      "allDay": false,
+      "venue": "Wellways Toowoomba",
+      "suburb": "East Toowoomba",
+      "address": "Wellways Toowoomba, 15-17 Kitchener Street, East Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/christmas-trivia-games-social-catchup-tickets-2004565940690",
+      "summary": "Test your knowledge, enjoy festive games and connect with other carers."
+    },
+    {
       "id": "2dc27d7200054936",
       "kind": "event",
       "title": "Pool Party- Holidays Edition!",
@@ -510,6 +837,28 @@
       "summary": "Summer Fest"
     },
     {
+      "id": "2c312f8e0003cc44",
+      "kind": "event",
+      "title": "Christmas Meditation for Calm and Kindness",
+      "start": "2026-12-19T12:00:00+10:00",
+      "end": "2026-12-19T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/christmas-meditation-for-calm-and-kindness-tickets-2005513324340",
+      "summary": "A quiet guided meditation on kindness and calm during the Christmas season. Not a religious service — just an hour of stillness."
+    },
+    {
       "id": "c3b6b3f3000491be",
       "kind": "event",
       "title": "Holiday Sing Along & Social Gathering",
@@ -532,6 +881,52 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/holiday-sing-along-social-gathering-tickets-2004561441232",
       "summary": "Celebrate the season with music, connection and festive cheer."
+    },
+    {
+      "id": "320e5cf50003801c",
+      "kind": "event",
+      "title": "The Write Time: Writers group",
+      "start": "2026-12-24T15:30:00+10:00",
+      "end": "2026-12-24T17:00:00+10:00",
+      "allDay": false,
+      "venue": "New Leaf Social Work",
+      "suburb": "Toowoomba City",
+      "address": "New Leaf Social Work, 158 Margaret St, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/the-write-time-writers-group-tickets-2001998412143",
+      "summary": "A low demand place to write something, lay on the floor, or do both!"
+    },
+    {
+      "id": "b64c79cc00042bee",
+      "kind": "event",
+      "title": "☕ Coffee, Art & Creative Connections!",
+      "start": "2026-12-30T09:30:00+10:00",
+      "end": "2026-12-30T11:00:00+10:00",
+      "allDay": false,
+      "venue": "Wellways Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Wellways Toowoomba, 15-17 Kitchener street, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "arts"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/coffee-art-creative-connections-tickets-2006050444882",
+      "summary": "Kick back with some coffee, meet cool people, and get your creative juices flowing with art, gardening and creative fun!"
     },
     {
       "id": "2729400500055bd9",
@@ -696,6 +1091,28 @@
       "sourceUrl": "https://events.humanitix.com/toowoomba-inclusive-community-connections"
     },
     {
+      "id": "bf5019250002c937",
+      "kind": "event",
+      "title": "New Year Celebration Meditation",
+      "start": "2027-01-09T12:00:00+10:00",
+      "end": "2027-01-09T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/new-year-celebration-meditation-tickets-2005513581108",
+      "summary": "Celebrate the New Year in person with slow, conscious dance movements that lead into deep relaxation meditation."
+    },
+    {
       "id": "d20144fc0003e123",
       "kind": "event",
       "title": "The Pinch Pottery Workshop",
@@ -745,6 +1162,31 @@
       "summary": "Make a personalised bowl for your fur baby in this guided 2 hour pottery workshop. Materials, glazing, firing and (human) treats included!"
     },
     {
+      "id": "21622e3d00076758",
+      "kind": "event",
+      "title": "How to Achieve the Life You Want: A 2-Day Money Workshop for Youth",
+      "start": "2027-01-11T09:00:00+10:00",
+      "end": "2027-01-12T11:00:00+10:00",
+      "allDay": false,
+      "venue": "WOTSO Toowoomba",
+      "suburb": "Toowoomba City",
+      "address": "WOTSO Toowoomba, 123 Margaret Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "teens",
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com/e/how-to-achieve-the-life-you-want-a-2-day-money-workshop-for-youth-tickets-2000082315045",
+      "summary": "Two days. $19.50. You leave with a written plan for your dream goal, and what it will cost. Lunch, morning tea, and refreshments included."
+    },
+    {
       "id": "7a5ef0980003b5f4",
       "kind": "event",
       "title": "Group Art Therapy Program",
@@ -790,6 +1232,55 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/toowoomba-acotar-7-early-store-openings-at-qbd-books"
+    },
+    {
+      "id": "c4a1e8f300069fa0",
+      "kind": "event",
+      "title": "QLD Toowoomba Stepping Forward Stages of Change",
+      "start": "2027-01-12T18:00:00+10:00",
+      "end": "2027-01-12T20:00:00+10:00",
+      "allDay": false,
+      "venue": "Middle Ridge Uniting Church",
+      "suburb": "Centenary Heights",
+      "address": "Middle Ridge Uniting Church, 264 Stenner Street, Centenary Heights, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/qld-toowoomba-stepping-forward-stages-of-change-tickets-1982258113378",
+      "summary": "FREE education session for families and friends, delivering information to those supporting someone using alcohol and drugs."
+    },
+    {
+      "id": "f208626f0008c11a",
+      "kind": "event",
+      "title": "Puppets, Play & Imagination with Marianne Buchanan @ Highfields Library",
+      "start": "2027-01-13T10:00:00+10:00",
+      "end": "2027-01-13T11:00:00+10:00",
+      "allDay": false,
+      "venue": "Highfields Library",
+      "suburb": "Highfields",
+      "address": "Highfields Library, 32 Obrien Road, Highfields, QLD, 4352",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/puppets-play-imagination-with-marianne-buchanan-highfields-library-tickets-2003901779165",
+      "summary": "Step into a world of colourful characters, playful storytelling and creative adventure!"
     },
     {
       "id": "f7d9d338000402b1",
@@ -908,6 +1399,54 @@
       "summary": "Get ready for a fun night of TRIVIA for SINGLES ONLY at the Falvey's Stock Hotel in Toowoomba with men moving tables every round!"
     },
     {
+      "id": "170fc91d00053f9d",
+      "kind": "event",
+      "title": "Free Breathwork Meditation for the Toowoomba Community",
+      "start": "2027-01-16T12:00:00+10:00",
+      "end": "2027-01-16T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/free-breathwork-meditation-for-the-toowoomba-community-tickets-2005513678399",
+      "summary": "Join Harshit Walia at Toowoomba City Library for a free, beginner-friendly hour of breathwork and quiet sitting."
+    },
+    {
+      "id": "da5b9d5c00082efa",
+      "kind": "event",
+      "title": "Strikes Spares and New Friends: Ten Pin Bowling for Over 40s, Toowoomba",
+      "start": "2027-01-16T17:30:00+10:00",
+      "end": "2027-01-16T19:30:00+10:00",
+      "allDay": false,
+      "venue": "Sunset Superbowl",
+      "suburb": "Toowoomba",
+      "address": "Sunset Superbowl, 527 South Street, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "sport"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/strikes-spares-and-new-friends-ten-pin-bowling-for-over-40s-toowoomba-tickets-2006063237144",
+      "summary": "Cool off at Sunset Super Bowl with a relaxed round of bowling, easy chats and new friends. Come solo, teams sorted on arrival."
+    },
+    {
       "id": "873a58b400044205",
       "kind": "event",
       "title": "🧵 The Creative Studios: Sew & Sing | Toowoomba",
@@ -929,6 +1468,31 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
+    },
+    {
+      "id": "cf3f7a530006286d",
+      "kind": "event",
+      "title": "DROP IN | Knit, Hook & Sew @ Toowoomba City Library",
+      "start": "2027-01-18T10:30:00+10:00",
+      "end": "2027-01-18T12:30:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba City Library",
+      "suburb": "Toowoomba City",
+      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "arts",
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/drop-in-knit-hook-sew-toowoomba-city-library-tickets-2006052052691",
+      "summary": "Bring your yarn, hooks, and needles for a morning of knitting, crocheting, and sewing with fellow craft lovers."
     },
     {
       "id": "2e5473a3000a4050",
@@ -978,6 +1542,30 @@
       "source": "library",
       "sourceUrl": "https://www.tr.qld.gov.au/Places-and-activities/Libraries/Library-programs-and-events/First-5-Forever-and-0-5-year-sessions",
       "summary": "First 5 Forever and 0-5 year sessions. Read + Play. Yarraman Library: Tuesday 20 October, 17 November, 15 December, 19 January, 10.15 - 10.45am"
+    },
+    {
+      "id": "cc5dadf1000a2651",
+      "kind": "event",
+      "title": "Puppets, Play & Imagination with Marianne Buchanan @ Toowoomba City Library",
+      "start": "2027-01-20T10:00:00+10:00",
+      "end": "2027-01-20T11:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba City Library",
+      "suburb": "Toowoomba City",
+      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/puppets-play-imagination-with-marianne-buchanan-toowoomba-city-library-tickets-2004876377214",
+      "summary": "Step into a world of colourful characters, playful storytelling and creative adventure!"
     },
     {
       "id": "ea9b7f3600040242",
@@ -1120,6 +1708,72 @@
       "summary": "Art Masterclass is a premier, boutique art Studio, offering a mix of traditional craft pop-up classes in Toowoomba."
     },
     {
+      "id": "7a1c86b200028f30",
+      "kind": "event",
+      "title": "Crash Out Club EOI",
+      "start": "2027-01-23T09:30:00+10:00",
+      "end": "2027-01-23T12:00:00+10:00",
+      "allDay": false,
+      "venue": "New Leaf Social Work",
+      "suburb": "Toowoomba City",
+      "address": "New Leaf Social Work, 158 Margaret St, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/crash-out-club-eoi-tickets-2006236083131",
+      "summary": "An 8 week group focused on supporting each other to crash out less through skills, peer support, and action-based practice."
+    },
+    {
+      "id": "2b218b1c00025aca",
+      "kind": "event",
+      "title": "Dancing Meditation Program",
+      "start": "2027-01-23T12:00:00+10:00",
+      "end": "2027-01-23T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/dancing-meditation-program-tickets-2005513880002",
+      "summary": "Join the local community for free, guided slow dancing that leads into deep relaxation meditation."
+    },
+    {
+      "id": "8db46bbc0001f63a",
+      "kind": "event",
+      "title": "Haus of Lyss Turns 1!",
+      "start": "2027-01-23T18:00:00+10:00",
+      "end": "2027-01-23T21:00:00+10:00",
+      "allDay": false,
+      "venue": "Royal Hotel",
+      "suburb": "North Toowoomba",
+      "address": "Royal Hotel, 189 Ruthven Street, North Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/haus-of-lyss-turns-1-tickets-2006237099170",
+      "summary": "Celebrate 1 year of Haus of Lyss! Join us 23 January 2027 from 6pm at The Royal Hotel. Food provided, raffles & prizes!"
+    },
+    {
       "id": "445f2a6a00030ec3",
       "kind": "event",
       "title": "Australian citizenship ceremony — Date",
@@ -1232,6 +1886,30 @@
       "sourceUrl": "https://events.humanitix.com/lgbtqia-sb-lac-in-community-toowoomba"
     },
     {
+      "id": "54e5fe9a000595a2",
+      "kind": "event",
+      "title": "Stronger Together: NDIS Roundtable – Toowoomba",
+      "start": "2027-01-28T10:00:00+10:00",
+      "end": "2027-01-28T12:30:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba City Library",
+      "suburb": "Toowoomba City",
+      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/stronger-together-ndis-roundtable-toowoomba-tickets-2003181553952",
+      "summary": "An ongoing series created for NDIS stakeholders, Aruma is collaborating with NDIS providers to give industry and organisational updates."
+    },
+    {
       "id": "5bed49de000403fa",
       "kind": "event",
       "title": "Toowoomba Inclusive Social Connections",
@@ -1327,11 +2005,11 @@
       "sourceUrl": "https://events.humanitix.com/matcha-and-ceramic-painting-workshop-toowoomba"
     },
     {
-      "id": "ed12cae80005884a",
+      "id": "caee2fc90007b550",
       "kind": "event",
-      "title": "Turkish Mosaic Lamp Workshop - Toowoomba",
-      "start": "2027-01-29T18:00:00+10:00",
-      "end": "2027-01-29T20:00:00+10:00",
+      "title": "Turkish Coffee & Ceramic Painting Workshop - Toowoomba",
+      "start": "2027-01-30T09:00:00+10:00",
+      "end": "2027-01-30T11:00:00+10:00",
       "allDay": false,
       "venue": "Middle Ridge Uniting Church",
       "suburb": "Centenary Heights",
@@ -1349,36 +2027,11 @@
         "education"
       ],
       "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/turkish-mosaic-lamp-workshop-toowoomba-tickets-2005434875698",
-      "summary": "Make your own Turkish mosaic lamp from glass tiles and beads. All materials included, no experience needed. Take your lamp home.",
+      "sourceUrl": "https://www.eventbrite.com.au/e/turkish-coffee-ceramic-painting-workshop-toowoomba-tickets-2004937823000",
+      "summary": "Brew Turkish coffee in hot sand, enjoy Turkish delight & baklava and a fun fortune reading, then paint a ceramic mug to take home.",
       "alsoFrom": [
         "humanitix"
       ]
-    },
-    {
-      "id": "caee2fc90007b550",
-      "kind": "event",
-      "title": "Turkish Coffee & Ceramic Painting Workshop (Toowoomba)",
-      "start": "2027-01-30T09:00:00+10:00",
-      "end": "2027-01-30T11:00:00+10:00",
-      "allDay": false,
-      "venue": "Middle Ridge Uniting Church",
-      "suburb": "Centenary Heights",
-      "address": "264 Stenner St, Centenary Heights QLD 4350, Australia",
-      "price": "$99–$179",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith",
-        "arts",
-        "education"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/turkish-coffee-ceramic-painting-workshop-toowoomba"
     },
     {
       "id": "7023401200069025",
@@ -1524,6 +2177,28 @@
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
     },
     {
+      "id": "c6cf3420000756ea",
+      "kind": "event",
+      "title": "DMFS & TDFSA Darling Downs Welcome and Information Expo 2027",
+      "start": "2027-02-05T16:00:00+10:00",
+      "end": "2027-02-05T18:00:00+10:00",
+      "allDay": false,
+      "venue": "Milne Bay Cadet Hall",
+      "suburb": "Toowoomba",
+      "address": "Milne Bay Cadet Hall, O'Quinn Street, Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/dmfs-tdfsa-darling-downs-welcome-and-information-expo-2027-tickets-2004923654622",
+      "summary": "Come along and see what is available to you when living in the Darling Downs"
+    },
+    {
       "id": "27bddf9d00075dc3",
       "kind": "event",
       "title": "Your Local Wedding Guide Toowoomba Expo - 7th February 2027",
@@ -1566,6 +2241,28 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/toowoomba-speed-dating-tickets-2004759704242",
       "summary": "Meet local singles in person, spark a real connection, and see where the day takes you at Sober Socials Speed Dating!"
+    },
+    {
+      "id": "8491b2720004bc64",
+      "kind": "event",
+      "title": "The Valentine’s Eve Social for Over 40's Toowoomba",
+      "start": "2027-02-13T18:00:00+10:00",
+      "end": "2027-02-13T21:30:00+10:00",
+      "allDay": false,
+      "venue": "Royal Hotel",
+      "suburb": "North Toowoomba",
+      "address": "Royal Hotel, 189 Ruthven Street, North Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/the-valentines-eve-social-for-over-40s-toowoomba-tickets-2006018911565",
+      "summary": "Valentine's Eve looks good around a dinner table. Join us at The Royal for good food, easy conversation and new friends."
     },
     {
       "id": "b6dbad9f0006da9a",
@@ -1613,6 +2310,31 @@
       "summary": "Watch Super Bowl LXI from exclusive seats by the giant screen at Tatts. Your $89 VIP ticket includes a 4-hour food and beverage package."
     },
     {
+      "id": "7b15d8290007bef3",
+      "kind": "event",
+      "title": "Keeping Your Cool Community Seminar - Toowoomba (Wilsonton)",
+      "start": "2027-02-17T18:30:00+10:00",
+      "end": "2027-02-17T20:00:00+10:00",
+      "allDay": false,
+      "venue": "Wesleyan Methodist Church",
+      "suburb": "Toowoomba City",
+      "address": "Wesleyan Methodist Church, 267 North Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/keeping-your-cool-community-seminar-toowoomba-wilsonton-tickets-2005109629879",
+      "summary": "Practical tools & strategies you can use straight away to control your temper, resolve conflict, for new levels of peace & intimacy at home."
+    },
+    {
       "id": "f1d200d200064b14",
       "kind": "event",
       "title": "Toowoomba Resin Art Class | with OzArtz - The Home of Resin",
@@ -1635,7 +2357,7 @@
       ],
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/toowoomba-resin-art-class-with-ozartz-the-home-of-resin-tickets-2005584008759",
-      "summary": "Hands-on resin art workshop in Toowoomba QLD. Choose a Lazy Susan, Resin Lamp or our new Resin River  Table Top."
+      "summary": "Hands-on resin art workshop in Toowoomba QLD. Choose a Lazy Susan, Resin Lamp, Resin River Board or Resin River Table Top."
     },
     {
       "id": "6145a9200006d3ce",
@@ -1726,6 +2448,28 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/acorn-qld-regional-education-day-toowoomba"
+    },
+    {
+      "id": "c57336d00007cb24",
+      "kind": "event",
+      "title": "Sunday Strolls in Good Company: Free Park Walk for Over 40s, Toowoomba",
+      "start": "2027-02-28T08:30:00+10:00",
+      "end": "2027-02-28T10:30:00+10:00",
+      "allDay": false,
+      "venue": "Laurel Bank Park",
+      "suburb": "Toowoomba City",
+      "address": "Laurel Bank Park, 50 Hill Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/sunday-strolls-in-good-company-free-park-walk-for-over-40s-toowoomba-tickets-2006237923636",
+      "summary": "A relaxed Sunday morning walk around Laurel Bank Park, then coffee and chats at Urban Ground. Free, friendly and all welcome."
     },
     {
       "id": "ef201f9c00062016",
@@ -1984,6 +2728,30 @@
       "sourceUrl": "https://events.humanitix.com/connect-and-learn-preserving-produce-zucchinis-10-ways-njdk3klp"
     },
     {
+      "id": "597785de00044e89",
+      "kind": "event",
+      "title": "VAC Workshop Toowoomba  16th March",
+      "start": "2027-03-16T09:00:00+10:00",
+      "end": "2027-03-16T13:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba City Library",
+      "suburb": "Toowoomba City",
+      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/vac-workshop-toowoomba-16th-march-tickets-2005741719476",
+      "summary": "V.A.C.® Therapy Skills Training\nFull Day, 4 CPD points"
+    },
+    {
       "id": "bd7a11640008b582",
       "kind": "event",
       "title": "Introduction to Integrated Management System Workshop - Toowoomba",
@@ -2077,6 +2845,52 @@
       "sourceUrl": "https://events.humanitix.com/toowoomba-qld-starts-at-60-meetup"
     },
     {
+      "id": "b8ad17680009ad29",
+      "kind": "event",
+      "title": "Barefoot and Bowled Over: Barefoot Bowls for Over 40s, Toowoomba",
+      "start": "2027-04-10T17:30:00+10:00",
+      "end": "2027-04-10T20:00:00+10:00",
+      "allDay": false,
+      "venue": "Rink 46 home of Drayton Bowls Club",
+      "suburb": "Drayton",
+      "address": "Rink 46 home of Drayton Bowls Club, 46 Gipps Street, Drayton, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "sport"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/barefoot-and-bowled-over-barefoot-bowls-for-over-40s-toowoomba-tickets-2006094087418",
+      "summary": "One of our biggest hits of 2026 is back. Kick off your shoes for barefoot bowls, then dinner with new friends at Rink 46."
+    },
+    {
+      "id": "7b484fc900071710",
+      "kind": "event",
+      "title": "Sunday Strolls in Good Company: Free Park Walk for Over 40s, Toowoomba",
+      "start": "2027-04-18T08:30:00+10:00",
+      "end": "2027-04-18T10:30:00+10:00",
+      "allDay": false,
+      "venue": "Queens Park",
+      "suburb": "East Toowoomba",
+      "address": "Queens Park, Margaret St, East Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/sunday-strolls-in-good-company-free-park-walk-for-over-40s-toowoomba-tickets-2006239704964",
+      "summary": "A relaxed Sunday morning walk around Queens Park, then coffee and chats at Park House. Free, friendly and all welcome."
+    },
+    {
       "id": "3196246f00029136",
       "kind": "event",
       "title": "Open Heavens - Rich in Life!",
@@ -2122,6 +2936,30 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/toowoomba-qld-starts-at-60-meetup"
+    },
+    {
+      "id": "c96b309600072c9f",
+      "kind": "event",
+      "title": "Tee, Talk and Good Company: Simulator Golf for Over 40s, Toowoomba",
+      "start": "2027-05-08T17:00:00+10:00",
+      "end": "2027-05-08T19:00:00+10:00",
+      "allDay": false,
+      "venue": "X-Golf Toowoomba",
+      "suburb": "Toowoomba City",
+      "address": "X-Golf Toowoomba, 3 Keefe Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "sport"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/tee-talk-and-good-company-simulator-golf-for-over-40s-toowoomba-tickets-2006236119239",
+      "summary": "Swing, laugh and meet new people at X Golf Toowoomba. Simulator golf, club hire and food included. No golf experience needed."
     },
     {
       "id": "9be0c3580005afa1",
