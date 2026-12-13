@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:31:03.407Z",
+  "generatedAt": "2026-12-13T00:04:23.635Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -37,10 +37,10 @@
       "id": "humanitix",
       "ok": false,
       "parsed": 0,
-      "kept": 52,
+      "kept": 51,
       "error": "Humanitix page had no event data",
       "notes": [
-        "Kept 52 earlier listing(s) from this source."
+        "Kept 51 earlier listing(s) from this source."
       ]
     },
     {
@@ -104,27 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "60eca832000144f9",
-      "kind": "event",
-      "title": "INTIMO",
-      "start": "2026-12-11T20:00:00+10:00",
-      "end": "2026-12-13T03:00:00+10:00",
-      "allDay": false,
-      "venue": "The Cube Hotel",
-      "suburb": "Toowoomba City",
-      "address": "169 Margaret St, Toowoomba City QLD 4350, Australia",
-      "price": "$20",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/intimo"
-    },
     {
       "id": "57b6acda000a9543",
       "kind": "event",
