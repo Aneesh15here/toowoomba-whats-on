@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:04:23.635Z",
+  "generatedAt": "2026-12-13T08:34:27.943Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,20 +27,20 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 62,
+      "kept": 61,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 62 earlier listing(s) from this source."
+        "Kept 61 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": false,
       "parsed": 0,
-      "kept": 51,
+      "kept": 49,
       "error": "Humanitix page had no event data",
       "notes": [
-        "Kept 51 earlier listing(s) from this source."
+        "Kept 49 earlier listing(s) from this source."
       ]
     },
     {
@@ -104,76 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "57b6acda000a9543",
-      "kind": "event",
-      "title": "De-stress & Rejuvenate with Heartfulness meditation @Toowoomba city library",
-      "start": "2026-12-13T10:00:00+10:00",
-      "end": "2026-12-13T11:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba City Library",
-      "suburb": "Toowoomba City",
-      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/de-stress-rejuvenate-with-heartfulness-meditation-toowoomba-city-library-tickets-849276257147",
-      "summary": "[Toowoomba] Heartfulness Relaxation & Meditation sessions"
-    },
-    {
-      "id": "873240cf00069fdb",
-      "kind": "event",
-      "title": "Christmas of Remembrance Service - Toowoomba",
-      "start": "2026-12-13T14:00:00+10:00",
-      "end": "2026-12-13T16:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba Garden of Remembrance",
-      "suburb": "Kearneys Spring",
-      "address": "1001 Ruthven St, Kearneys Spring QLD 4350, Australia",
-      "price": "Free",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/christmas-of-remembrance-2026-tw"
-    },
-    {
-      "id": "7d317ad900048fc4",
-      "kind": "event",
-      "title": "Mantra Rhythm - Toowoomba",
-      "start": "2026-12-13T16:00:00+10:00",
-      "end": "2026-12-13T17:30:00+10:00",
-      "allDay": false,
-      "venue": "Clive Berghofer Recreation Centre ",
-      "suburb": "Darling Heights",
-      "address": "20 Baker St, Darling Heights QLD 4350, Australia",
-      "price": "Free",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/mantra-rhythm-toowoomba"
-    },
     {
       "id": "44aa901c000585f6",
       "kind": "event",
