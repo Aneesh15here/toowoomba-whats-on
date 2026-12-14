@@ -279,6 +279,208 @@ test("generateSite writes pages and drops stale event folders", async () => {
   assert.equal(occurrences.events[0].pagePath, "/things-to-do/toowoomba-parkrun/");
 });
 
+test("404 page is themed, noindex, and counts the requested path", () => {
+  const page = build().files.get("404.html");
+  const sitemap = build().files.get("sitemap.xml");
+  assert.match(page, /class="topbar"/);
+  assert.match(page, /class="nav"/);
+  assert.match(page, /aria-label="Sections"/);
+  assert.match(page, /href="\/css\/styles\.css"/);
+  assert.match(page, /href="\/css\/seo\.css"/);
+  assert.match(page, /noindex,follow/);
+  assert.match(page, /This weekend/);
+  assert.match(page, /href="\/this-weekend\/"/);
+  assert.match(page, /href="\/search\/"/);
+  assert.match(page, /Toowoomba calendar/);
+  assert.doesNotMatch(page, /rel="canonical"/);
+  assert.doesNotMatch(page, /property="og:url"/);
+  assert.doesNotMatch(page, /404\.html/);
+  assert.match(page, /window\.goatcounter = \{ path: function \(\) \{ return location\.pathname \+ location\.search \|\| '\/'; \} \};/);
+  assert.ok(page.indexOf("window.goatcounter") < page.indexOf("data-goatcounter"));
+  assert.doesNotMatch(sitemap, /404\.html/);
+});
+
+test("event pages carry a forecast hook, and far dates wait", () => {
+  const geo = sampleEvent({
+    id: "geo1",
+    title: "Range lookout picnic",
+    latitude: -27.55,
+    longitude: 151.96,
+  });
+  const picnic = sampleEvent({
+    id: "pic1",
+    title: "Picnic Point stroll",
+    venue: "Picnic Point",
+    suburb: "Rangeville",
+    address: "162-202 Tourist Road, Rangeville QLD 4350",
+  });
+  const far = sampleEvent({
+    id: "far1",
+    title: "Fleetwood Mac tribute",
+    start: "2027-04-17T19:00:00+10:00",
+    end: "2027-04-17T22:00:00+10:00",
+    venue: "Empire Theatre",
+    suburb: "Toowoomba City",
+  });
+  const built = build([sampleEvent(), geo, picnic, far]);
+  const near = built.files.get("events/abc123/index.html");
+  assert.match(near, /class="panel weather"/);
+  assert.match(near, /data-weather/);
+  assert.match(near, /data-lat="-27\.56"/);
+  assert.match(near, /data-lng="151\.95"/);
+  assert.match(near, /data-date="2026-10-24"/);
+  assert.match(near, /src="\/js\/weather\.js"/);
+  const placed = built.files.get("events/geo1/index.html");
+  assert.match(placed, /data-lat="-27\.55"/);
+  assert.match(placed, /data-lng="151\.96"/);
+  assert.match(placed, /data-date="2026-10-24"/);
+  const atPlace = built.files.get("events/pic1/index.html");
+  assert.match(atPlace, /data-lat="-27\.57862"/);
+  assert.match(atPlace, /data-lng="151\.98786"/);
+  const later = built.files.get("events/far1/index.html");
+  assert.match(later, /Forecast available closer to the date/);
+  assert.match(later, /class="panel weather"/);
+  assert.doesNotMatch(later, /data-weather/);
+  assert.doesNotMatch(later, /weather\.js/);
+});
+
+test("legacy html paths redirect to the canonical route", () => {
+  const built = build();
+  const cases = [
+    ["this-weekend.html", "https://whatsontoowoomba.au/this-weekend/", "/this-weekend/"],
+    ["garage-sales.html", "https://whatsontoowoomba.au/garage-sales/", "/garage-sales/"],
+    ["search.html", "https://whatsontoowoomba.au/search/", "/search/"],
+    ["this-week.html", "https://whatsontoowoomba.au/this-week/", "/this-week/"],
+    ["feedback.html", "https://whatsontoowoomba.au/feedback/", "/feedback/"],
+    ["share/index.html", "https://whatsontoowoomba.au/share.html", "/share.html"],
+  ];
+  for (const [rel, canonical, target] of cases) {
+    const html = built.files.get(rel);
+    assert.match(html, new RegExp(`rel="canonical" href="${canonical.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`));
+    assert.match(html, new RegExp(`http-equiv="refresh" content="0; url=${target.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`));
+  }
+  const sitemap = built.files.get("sitemap.xml");
+  assert.doesNotMatch(sitemap, /this-weekend\.html/);
+  assert.doesNotMatch(sitemap, /<loc>https:\/\/whatsontoowoomba\.au\/share\/<\/loc>/);
+});
+
+const THINGS_HTML = `<!DOCTYPE html><html lang="en-AU"><head><!-- seo:head --><!-- /seo:head --></head><body><div id="thing-groups"><!-- seo:places --><!-- /seo:places --></div></body></html>`;
+
+async function writeFixtureSite(root, events) {
+  await mkdir(path.join(root, "data"), { recursive: true });
+  await writeFile(path.join(root, "index.html"), INDEX);
+  await writeFile(path.join(root, "things-to-do.html"), THINGS_HTML);
+  await writeFile(path.join(root, "data", "events.json"), JSON.stringify({
+    generatedAt: "2026-12-01T00:00:00.000Z",
+    events,
+  }));
+  await writeFile(path.join(root, "data", "submissions.json"), JSON.stringify({ items: [] }));
+  await writeFile(path.join(root, "data", "things-to-do.json"), JSON.stringify({ places: PLACES }));
+}
+
+async function plantEventPage(root, id, html) {
+  const dir = path.join(root, "events", id);
+  await mkdir(dir, { recursive: true });
+  await writeFile(path.join(dir, "index.html"), html);
+}
+
+test("generateSite keeps a dropped future page and a finished stub", async () => {
+  const root = await mkdtemp(path.join(tmpdir(), "wot-keep-"));
+  const now = new Date("2026-12-01T01:00:00Z");
+  const finished = sampleEvent({
+    id: "bec9ce9a00056238",
+    title: "DownsSteam Christmas Lights Train Trip",
+    start: "2026-11-28T19:00:00+10:00",
+    end: "2026-11-28T21:00:00+10:00",
+    venue: "Toowoomba railway station",
+    suburb: "Toowoomba City",
+    address: "Railway St, Toowoomba City QLD 4350",
+  });
+  const next = sampleEvent({
+    id: "09ea5530000560ec",
+    title: "DownsSteam Christmas Lights Train Trip",
+    start: "2026-12-12T19:00:00+10:00",
+    end: "2026-12-12T21:00:00+10:00",
+    venue: "Toowoomba railway station",
+    suburb: "Toowoomba City",
+  });
+  const dropped = sampleEvent({
+    id: "f08a90cd0007a63b",
+    title: "Fleetwood Mac tribute",
+    start: "2027-04-17T19:00:00+10:00",
+    end: "2027-04-17T22:00:00+10:00",
+    venue: "Empire Theatre",
+    suburb: "Toowoomba City",
+  });
+  const ancient = sampleEvent({
+    id: "ancient1",
+    title: "Spring fair",
+    start: "2026-09-01T10:00:00+10:00",
+    end: "2026-09-01T12:00:00+10:00",
+    venue: "Queens Park",
+    suburb: "East Toowoomba",
+  });
+  const prior = buildSite({
+    events: [finished, dropped],
+    submissions: { items: [] },
+    places: PLACES,
+    now: new Date("2026-11-01T00:00:00Z"),
+    generatedAt: "2026-11-01T00:00:00.000Z",
+    indexHtml: INDEX,
+  });
+  const oldAncient = buildSite({
+    events: [ancient],
+    submissions: { items: [] },
+    places: PLACES,
+    now: new Date("2026-08-15T00:00:00Z"),
+    generatedAt: "2026-08-15T00:00:00.000Z",
+    indexHtml: INDEX,
+  });
+  await writeFixtureSite(root, [next]);
+  await plantEventPage(root, finished.id, prior.files.get(`events/${finished.id}/index.html`));
+  await plantEventPage(root, dropped.id, prior.files.get(`events/${dropped.id}/index.html`));
+  await plantEventPage(root, ancient.id, oldAncient.files.get(`events/${ancient.id}/index.html`));
+  await mkdir(path.join(root, "events", "stale"), { recursive: true });
+  await writeFile(path.join(root, "events", "stale", "index.html"), "old");
+
+  await generateSite({ root, now });
+  const finishedPage = await readFile(path.join(root, "events", finished.id, "index.html"), "utf8");
+  assert.match(finishedPage, /This event has finished/);
+  assert.match(finishedPage, /class="topbar"/);
+  assert.match(finishedPage, /class="nav"/);
+  assert.match(finishedPage, /href="\/css\/styles\.css"/);
+  assert.match(finishedPage, /Toowoomba railway station/);
+  assert.match(finishedPage, /28 Nov 2026/);
+  assert.match(finishedPage, /href="\/this-weekend\/"/);
+  assert.match(finishedPage, /href="\/search\/"/);
+  assert.match(finishedPage, /Toowoomba calendar/);
+  assert.match(finishedPage, /href="\/events\/09ea5530000560ec\/"/);
+  assert.match(finishedPage, /12 Dec 2026/);
+  assert.match(finishedPage, /noindex,follow/);
+  assert.doesNotMatch(finishedPage, /data-weather/);
+  assert.doesNotMatch(finishedPage, /class="weather"/);
+  assert.doesNotMatch(finishedPage, /weather\.js/);
+
+  const kept = await readFile(path.join(root, "events", dropped.id, "index.html"), "utf8");
+  assert.equal(kept, prior.files.get(`events/${dropped.id}/index.html`));
+  assert.doesNotMatch(kept, /This event has finished/);
+  await assert.rejects(readFile(path.join(root, "events", ancient.id, "index.html"), "utf8"));
+  await assert.rejects(readFile(path.join(root, "events", "stale", "index.html"), "utf8"));
+
+  const sitemap = await readFile(path.join(root, "sitemap.xml"), "utf8");
+  assert.match(sitemap, /\/events\/f08a90cd0007a63b\//);
+  assert.match(sitemap, /\/events\/09ea5530000560ec\//);
+  assert.doesNotMatch(sitemap, /\/events\/bec9ce9a00056238\//);
+  assert.doesNotMatch(sitemap, /404\.html/);
+
+  await generateSite({ root, now });
+  assert.equal(await readFile(path.join(root, "events", finished.id, "index.html"), "utf8"), finishedPage);
+  assert.equal(await readFile(path.join(root, "events", dropped.id, "index.html"), "utf8"), kept);
+  const sitemapAgain = await readFile(path.join(root, "sitemap.xml"), "utf8");
+  assert.match(sitemapAgain, /\/events\/f08a90cd0007a63b\//);
+  assert.doesNotMatch(sitemapAgain, /\/events\/bec9ce9a00056238\//);
+});
+
 test("committed listings all receive a valid event page", async () => {
   const payload = JSON.parse(await readFile(new URL("../data/events.json", import.meta.url), "utf8"));
   const places = JSON.parse(await readFile(new URL("../data/things-to-do.json", import.meta.url), "utf8"));

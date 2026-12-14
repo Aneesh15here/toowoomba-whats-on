@@ -17,6 +17,7 @@ import {
   dedupeListings,
   formatWhen,
   isPast,
+  normaliseTitle,
   pad,
 } from "./pure.mjs";
 
@@ -649,18 +650,20 @@ function eventPageTitle(event) {
   return `${String(event.title).slice(0, room).trim()}…${suffix}`;
 }
 
-function headBlock({ title, description, path, graph, robots = "index,follow", verification = false }) {
-  const canonical = absolute(path);
+function headBlock({ title, description, path, graph, robots = "index,follow", verification = false, canonical = true }) {
+  const canonicalUrl = canonical && path ? absolute(path) : "";
   const lines = [
     `<title>${escapeHtml(title)}</title>`,
     `<meta name="description" content="${escapeHtml(description)}">`,
-    `<link rel="canonical" href="${escapeHtml(canonical)}">`,
+  ];
+  if (canonicalUrl) lines.push(`<link rel="canonical" href="${escapeHtml(canonicalUrl)}">`);
+  lines.push(
     `<meta name="robots" content="${robots}">`,
     `<meta name="geo.region" content="AU-QLD">`,
     `<meta name="geo.placename" content="Toowoomba">`,
     `<meta name="geo.position" content="${GEO_LAT};${GEO_LNG}">`,
     `<meta name="ICBM" content="${GEO_LAT}, ${GEO_LNG}">`,
-  ];
+  );
   if (verification) {
     lines.push(
       "<!-- Google Search Console: replace the token, or add a DNS TXT record at whatsontoowoomba.au with google-site-verification=TOKEN. Bing Webmaster: replace the token, or add the TXT record Bing shows. -->",
@@ -674,7 +677,9 @@ function headBlock({ title, description, path, graph, robots = "index,follow", v
     `<meta property="og:locale" content="en_AU">`,
     `<meta property="og:title" content="${escapeHtml(title)}">`,
     `<meta property="og:description" content="${escapeHtml(description)}">`,
-    `<meta property="og:url" content="${escapeHtml(canonical)}">`,
+  );
+  if (canonicalUrl) lines.push(`<meta property="og:url" content="${escapeHtml(canonicalUrl)}">`);
+  lines.push(
     `<meta property="og:image" content="${OG_IMAGE}">`,
     `<meta property="og:image:width" content="1200">`,
     `<meta property="og:image:height" content="630">`,
@@ -716,7 +721,7 @@ function renderDocument(options) {
 ${options.body}
   <script type="module" src="/js/theme.js"></script>
   <script type="module" src="/js/analytics.js"></script>
-  ${countSnippet()}
+  ${options.beforeCount ? `${options.beforeCount}\n  ` : ""}${countSnippet()}
 </body>
 </html>
 `;
@@ -1192,30 +1197,198 @@ function ics(events, generatedAt) {
   ].filter((part) => part !== "").join("\r\n");
 }
 
+const FORECAST_DAYS = 14;
+const DEFAULT_LAT = -27.56;
+const DEFAULT_LNG = 151.95;
+const NOT_FOUND_COUNT = `<script>window.goatcounter = { path: function () { return location.pathname + location.search || '/'; } };</script>`;
+
+const REDIRECTS = [
+  ["this-weekend.html", "/this-weekend/"],
+  ["garage-sales.html", "/garage-sales/"],
+  ["search.html", "/search/"],
+  ["this-week.html", "/this-week/"],
+  ["feedback.html", "/feedback/"],
+  ["share/index.html", "/share.html"],
+];
+
+function formatCoord(value) {
+  const number = Number(value);
+  if (!Number.isFinite(number)) return "";
+  return String(Math.round(number * 1e6) / 1e6);
+}
+
+function weatherPoint(event, places) {
+  const lat = Number(event?.latitude);
+  const lng = Number(event?.longitude);
+  if (Number.isFinite(lat) && Number.isFinite(lng)) return { lat, lng };
+  const venue = String(event?.venue || "").trim().toLowerCase();
+  if (venue) {
+    for (const place of places || []) {
+      const names = [place?.name, place?.venue].map((value) => String(value || "").trim().toLowerCase());
+      const placeLat = Number(place?.latitude);
+      const placeLng = Number(place?.longitude);
+      if (names.includes(venue) && Number.isFinite(placeLat) && Number.isFinite(placeLng)) {
+        return { lat: placeLat, lng: placeLng };
+      }
+    }
+  }
+  return { lat: DEFAULT_LAT, lng: DEFAULT_LNG };
+}
+
+function weatherBlock(event, now, places) {
+  const startDay = brisbaneYmd(new Date(event.start));
+  const today = brisbaneYmd(now);
+  const horizon = addDays(today, FORECAST_DAYS);
+  if (startDay > horizon) {
+    return {
+      html: `<section class="panel weather" aria-labelledby="weather-heading">
+      <h2 id="weather-heading">Weather</h2>
+      <p>Forecast available closer to the date</p>
+    </section>`,
+      script: "",
+    };
+  }
+  const day = startDay < today ? today : startDay;
+  const point = weatherPoint(event, places);
+  return {
+    html: `<section class="panel weather" data-weather data-lat="${formatCoord(point.lat)}" data-lng="${formatCoord(point.lng)}" data-date="${day}" aria-labelledby="weather-heading">
+      <h2 id="weather-heading">Weather</h2>
+      <p data-weather-status>Checking the forecast…</p>
+    </section>`,
+    script: `\n  <script src="/js/weather.js"></script>`,
+  };
+}
+
+export function eventRecordFromHtml(html, id) {
+  const graph = extractGraph(html);
+  const node = findNode(graph, "Event");
+  if (!node?.name || !node.startDate) return null;
+  const start = String(node.startDate);
+  const end = node.endDate ? String(node.endDate) : "";
+  const location = node.location && node.location["@type"] === "Place" ? node.location : null;
+  return {
+    id,
+    kind: "event",
+    title: String(node.name),
+    start,
+    end,
+    allDay: /T00:00:00/.test(start) && !end,
+    venue: location?.name || "",
+    suburb: location?.address?.addressLocality || "",
+    address: location?.address?.streetAddress || "",
+  };
+}
+
+export function nextSameTitle(event, listings) {
+  const key = normaliseTitle(event?.title);
+  if (!key) return null;
+  let best = null;
+  for (const item of listings || []) {
+    if (!item || item.id === event.id) continue;
+    if (normaliseTitle(item.title) !== key) continue;
+    if (String(item.start) <= String(event.start)) continue;
+    if (!best || String(item.start) < String(best.start)) best = item;
+  }
+  return best;
+}
+
+export function finishedEventPage(event, next) {
+  const when = formatWhen(event.start, event.end || null, Boolean(event.allDay));
+  const where = [event.venue, event.suburb].filter(Boolean).filter((part, index, list) => list.indexOf(part) === index);
+  const crumbs = [
+    { name: "Home", path: "/" },
+    { name: "What's on", path: "/" },
+    { name: event.title, path: listingPath(event) },
+  ];
+  const nextWhen = next ? formatWhen(next.start, next.hideEnd ? null : next.end, next.allDay) : "";
+  const nextBlock = next
+    ? `<p>A later date with the same name is on the calendar: <a href="${listingPath(next)}">${escapeHtml(next.title)}</a>, ${escapeHtml(nextWhen)}.</p>`
+    : "";
+  const body = layout({
+    current: "",
+    crumbs,
+    heading: event.title,
+    lede: "<p>This event has finished. The date and venue are here, and the links below go to what is still on.</p>",
+    main: `<article class="panel">
+      <p>This event has finished.</p>
+      <p class="meta">${escapeHtml(when)}</p>
+      ${where.length ? `<p class="meta">${escapeHtml(where.join(" · "))}</p>` : ""}
+      ${nextBlock}
+    </article>
+    ${linkGrid([
+      { href: "/", label: "Toowoomba calendar" },
+      { href: "/this-weekend/", label: "This weekend" },
+      { href: "/search/", label: "Search events" },
+    ], "Find something on")}`,
+  });
+  return renderDocument({
+    title: pageTitle(`${event.title} has finished`),
+    description: clip(`${event.title} has finished. ${when}${where.length ? ` at ${where.join(", ")}` : ""}. See the Toowoomba calendar, this weekend, or search.`, 155),
+    path: listingPath(event),
+    robots: "noindex,follow",
+    graph: pageGraph(crumbs, [eventNode({ ...event, price: "" })]),
+    body,
+  });
+}
+
+export function includeInSitemap(xml, paths, lastmod) {
+  const extras = [];
+  const source = String(xml || "");
+  for (const loc of paths) {
+    const abs = escapeXml(absolute(loc));
+    if (source.includes(`<loc>${abs}</loc>`)) continue;
+    extras.push(`  <url><loc>${abs}</loc><lastmod>${lastmod}</lastmod></url>`);
+  }
+  if (!extras.length) return source;
+  return source.replace("</urlset>", `${extras.join("\n")}\n</urlset>`);
+}
+
+function redirectPage(target) {
+  const href = absolute(target);
+  return `<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirect to ${escapeHtml(target)}</title>
+  <link rel="canonical" href="${escapeHtml(href)}">
+  <meta http-equiv="refresh" content="0; url=${escapeHtml(target)}">
+  <meta name="robots" content="noindex,follow">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <p><a href="${escapeHtml(target)}">Continue</a></p>
+</body>
+</html>
+`;
+}
+
 function notFoundPage() {
   const crumbs = [
     { name: "Home", path: "/" },
-    { name: "Page not found", path: "/404.html" },
+    { name: "Page not found", path: "/" },
   ];
   const body = layout({
     current: "",
     crumbs,
     heading: "Page not found",
-    lede: "<p>That address is not on What's On Toowoomba. The calendar, this weekend, garage sales, and things to do are linked below.</p>",
+    lede: "<p>That page is not on What's On Toowoomba. The calendar, this weekend, and search are the quickest way back to what is on.</p>",
     main: linkGrid([
-      { href: "/", label: "What's on in Toowoomba" },
-      { href: "/this-weekend/", label: "Toowoomba events this weekend" },
-      { href: "/garage-sales/", label: "Toowoomba garage sales" },
-      { href: "/things-to-do.html", label: "Things to do in Toowoomba" },
+      { href: "/", label: "Toowoomba calendar" },
+      { href: "/this-weekend/", label: "This weekend" },
       { href: "/search/", label: "Search events" },
-    ], "Popular pages"),
+      { href: "/garage-sales/", label: "Garage sales" },
+      { href: "/things-to-do.html", label: "Things to do" },
+    ], "Find something on"),
   });
   return renderDocument({
     title: pageTitle("Page not found"),
-    description: "This page is not on What's On Toowoomba. Browse events, garage sales, and things to do in Toowoomba, Queensland.",
-    path: "/404.html",
+    description: "This page is not on What's On Toowoomba. Browse the calendar, this weekend, and search for events in Toowoomba, Queensland.",
+    path: "/",
+    canonical: false,
     robots: "noindex,follow",
     graph: [organizationNode()],
+    beforeCount: NOT_FOUND_COUNT,
     body,
   });
 }
@@ -1324,7 +1497,8 @@ export function buildSite({ events, submissions, places, now, generatedAt, index
     const relatedPool = all.filter((other) => other.id !== event.id && ((other.suburb && other.suburb === event.suburb) || (primary && (other.categories || []).includes(primary))));
     const related = relatedPool.slice(0, 5);
     const suburbHref = event.suburb && suburbs.includes(event.suburb) ? `/suburb/${slugify(event.suburb)}/` : "";
-    const body = layout({
+    const forecast = weatherBlock(event, now, readyPlaces);
+    const body = `${layout({
       current: "",
       crumbs,
       heading: event.title,
@@ -1337,10 +1511,11 @@ export function buildSite({ events, submissions, places, now, generatedAt, index
       ${event.items ? `<p>${escapeHtml(event.items)}</p>` : ""}
       <p class="stack-links">${event.sourceUrl ? sourceAnchor(event.sourceUrl, `View the ${sourceLabel} listing`, true) : ""}</p>
     </article>
+    ${forecast.html}
     ${suburbHref ? `<p><a href="${suburbHref}">More events in ${escapeHtml(event.suburb)}</a></p>` : ""}
     ${primary ? `<p><a href="${primary === "garage" ? "/garage-sales/" : `/category/${primary}/`}">${escapeHtml(categoryCopy(primary).heading)}</a></p>` : ""}
     ${related.length ? `<section><h2>More in Toowoomba</h2>${relatedList(related)}</section>` : ""}`,
-    });
+    })}${forecast.script}`;
     files.set(`events/${event.id}/index.html`, renderDocument({
       title: eventPageTitle(event),
       description: clip(eventDescription(event), 155),
@@ -1535,6 +1710,7 @@ export function buildSite({ events, submissions, places, now, generatedAt, index
   files.set("search/index.html", searchPage(all));
   files.set("feedback/index.html", feedbackPage());
   files.set("404.html", notFoundPage());
+  for (const [rel, target] of REDIRECTS) files.set(rel, redirectPage(target));
   files.set("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
   const urls = [
     "/",

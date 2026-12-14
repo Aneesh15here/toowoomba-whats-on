@@ -111,6 +111,16 @@ summary,
 
 .stack-links a { margin-right: 0.8rem; }
 
+.weather h2 { margin-bottom: 0.35rem; }
+
+.weather p { margin: 0.2rem 0; }
+
+.weather-temp {
+  font-family: var(--display);
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
 summary {
   display: flex;
   align-items: center;
