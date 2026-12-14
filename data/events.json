@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:34:27.943Z",
+  "generatedAt": "2026-12-14T08:58:40.686Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,10 +27,10 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 61,
+      "kept": 58,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 61 earlier listing(s) from this source."
+        "Kept 58 earlier listing(s) from this source."
       ]
     },
     {
@@ -99,80 +99,11 @@
       "error": null,
       "notes": [
         "Facebook and Instagram are not fetched. List those sales through the share form.",
-        "Gumtree HTTP 403; not parsed."
+        "Gumtree not used: robots.txt for https://www.gumtree.com.au returned HTTP 403"
       ]
     }
   ],
   "events": [
-    {
-      "id": "44aa901c000585f6",
-      "kind": "event",
-      "title": "Gallery Gremlins: School Holiday Sessions",
-      "start": "2026-12-14T10:00:00+10:00",
-      "end": "2026-12-14T12:00:00+10:00",
-      "allDay": false,
-      "venue": "The Milk House Collective",
-      "suburb": "North Toowoomba",
-      "address": "The Milk House Collective, 57 Brook Street, North Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "arts",
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/gallery-gremlins-school-holiday-sessions-tickets-2003816409823",
-      "summary": "For the mini makers & tiny art creators. Craft workshops for little hands, big imaginations, and wonderfully messy creations."
-    },
-    {
-      "id": "a45048220003f48e",
-      "kind": "event",
-      "title": "Life After Caring Group (Toowoomba)",
-      "start": "2026-12-14T12:30:00+10:00",
-      "end": "2026-12-14T14:00:00+10:00",
-      "allDay": false,
-      "venue": "Wellways Toowoomba",
-      "suburb": "East Toowoomba",
-      "address": "Wellways Toowoomba, 17 Kitchener Street, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/life-after-caring-group-toowoomba-tickets-2003754694230",
-      "summary": "A safe space to connect with other Carers and share stories and support each other after the caring journey changes"
-    },
-    {
-      "id": "14387a420003e52b",
-      "kind": "event",
-      "title": "Book club, Board Games & Connect",
-      "start": "2026-12-14T14:00:00+10:00",
-      "end": "2026-12-14T15:00:00+10:00",
-      "allDay": false,
-      "venue": "Wellways Toowoomba",
-      "suburb": "East Toowoomba",
-      "address": "Wellways Toowoomba, 15-17 Kitchen St, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/book-club-board-games-connect-tickets-2004099279895",
-      "summary": "Enjoy books, board games and great conversation while building connections with other carers."
-    },
     {
       "id": "030078a50006e562",
       "kind": "event",
