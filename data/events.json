@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:58:40.686Z",
+  "generatedAt": "2026-12-15T05:02:14.708Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -17,7 +17,7 @@
       "id": "library",
       "ok": true,
       "parsed": 23,
-      "kept": 4,
+      "kept": 3,
       "error": null,
       "notes": [
         "The Spydus library catalogue disallows robots, so session dates are read from council program pages."
@@ -27,10 +27,10 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 58,
+      "kept": 57,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 58 earlier listing(s) from this source."
+        "Kept 57 earlier listing(s) from this source."
       ]
     },
     {
@@ -99,60 +99,11 @@
       "error": null,
       "notes": [
         "Facebook and Instagram are not fetched. List those sales through the share form.",
-        "Gumtree not used: robots.txt for https://www.gumtree.com.au returned HTTP 403"
+        "Gumtree HTTP 403; not parsed."
       ]
     }
   ],
   "events": [
-    {
-      "id": "030078a50006e562",
-      "kind": "event",
-      "title": "Tabletop Tuesday: NDIS Supported Community Activity",
-      "start": "2026-12-15T10:00:00+10:00",
-      "end": "2026-12-15T14:00:00+10:00",
-      "allDay": false,
-      "venue": "The Milk House Collective",
-      "suburb": "North Toowoomba",
-      "address": "The Milk House Collective, 36/57 Brook Street, North Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "arts"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/tabletop-tuesday-ndis-supported-community-activity-tickets-2004000960820",
-      "summary": "Your weekly gathering to paint, play, and build. Whether you're crawling dungeons, or making mini's, pop into The Milk House for company."
-    },
-    {
-      "id": "582ca8e30002fe95",
-      "kind": "event",
-      "title": "Read + Play — Yarraman Library",
-      "start": "2026-12-15T10:15:00+10:00",
-      "end": "2026-12-15T10:45:00+10:00",
-      "allDay": false,
-      "venue": "Yarraman Library",
-      "suburb": "",
-      "address": "Yarraman Library",
-      "price": "See listing",
-      "ageGroups": [
-        "kids",
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "library",
-      "sourceUrl": "https://www.tr.qld.gov.au/Places-and-activities/Libraries/Library-programs-and-events/First-5-Forever-and-0-5-year-sessions",
-      "summary": "First 5 Forever and 0-5 year sessions. Read + Play. Yarraman Library: Tuesday 20 October, 17 November, 15 December, 19 January, 10.15 - 10.45am"
-    },
     {
       "id": "bcd7ea17000396cc",
       "kind": "event",
