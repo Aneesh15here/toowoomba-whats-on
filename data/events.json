@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:42:51.901Z",
+  "generatedAt": "2026-12-16T09:11:37.578Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,23 +25,22 @@
     },
     {
       "id": "eventbrite",
-      "ok": true,
-      "parsed": 80,
-      "kept": 65,
-      "error": null,
+      "ok": false,
+      "parsed": 0,
+      "kept": 64,
+      "error": "Eventbrite HTTP 405",
       "notes": [
-        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
-        "Stopped after at most 4 public result pages."
+        "Kept 64 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": false,
       "parsed": 0,
-      "kept": 49,
+      "kept": 48,
       "error": "Humanitix page had no event data",
       "notes": [
-        "Kept 49 earlier listing(s) from this source."
+        "Kept 48 earlier listing(s) from this source."
       ]
     },
     {
@@ -105,29 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "18175bb500058d52",
-      "kind": "event",
-      "title": "The Society for Tactical Regrets and Perilous Renewal",
-      "start": "2026-12-16T15:30:00+10:00",
-      "end": "2026-12-16T17:30:00+10:00",
-      "allDay": false,
-      "venue": "158 Margaret St",
-      "suburb": "Toowoomba City",
-      "address": "158 Margaret St, 158 Margaret Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "young-adults",
-        "adults"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/the-society-for-tactical-regrets-and-perilous-renewal-tickets-1982486448334",
-      "summary": "An ongoing series of one-shot D&D games for teenagers and young adult players of all skill levels."
-    },
     {
       "id": "0de84040000680ee",
       "kind": "event",
