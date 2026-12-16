@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:11:37.578Z",
+  "generatedAt": "2026-12-16T18:55:36.990Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -37,10 +37,10 @@
       "id": "humanitix",
       "ok": false,
       "parsed": 0,
-      "kept": 48,
+      "kept": 47,
       "error": "Humanitix page had no event data",
       "notes": [
-        "Kept 48 earlier listing(s) from this source."
+        "Kept 47 earlier listing(s) from this source."
       ]
     },
     {
@@ -104,29 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "0de84040000680ee",
-      "kind": "event",
-      "title": "🎲 Wednesday Dungeons and Dragons",
-      "start": "2026-12-16T17:30:00+10:00",
-      "end": "2026-12-16T21:30:00+10:00",
-      "allDay": false,
-      "venue": "T Block, University of Southern Queensland",
-      "suburb": "Darling Heights",
-      "address": "UniSQ Toowoomba, 487-535 West St, Darling Heights QLD 4350, Australia",
-      "price": "Free",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/wednesday-night-dungeons-and-dragons"
-    },
     {
       "id": "f9d9bb460001e751",
       "kind": "event",
