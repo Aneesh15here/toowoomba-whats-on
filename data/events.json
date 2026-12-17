@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:03:14.985Z",
+  "generatedAt": "2026-12-17T23:37:46.573Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,13 +25,12 @@
     },
     {
       "id": "eventbrite",
-      "ok": true,
-      "parsed": 80,
+      "ok": false,
+      "parsed": 0,
       "kept": 67,
-      "error": null,
+      "error": "Eventbrite HTTP 405",
       "notes": [
-        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
-        "Stopped after at most 4 public result pages."
+        "Kept 67 earlier listing(s) from this source."
       ]
     },
     {
