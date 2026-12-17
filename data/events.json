@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:24:42.832Z",
+  "generatedAt": "2026-12-17T15:03:14.985Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,22 +25,23 @@
     },
     {
       "id": "eventbrite",
-      "ok": false,
-      "parsed": 0,
-      "kept": 61,
-      "error": "Eventbrite HTTP 405",
+      "ok": true,
+      "parsed": 80,
+      "kept": 67,
+      "error": null,
       "notes": [
-        "Kept 61 earlier listing(s) from this source."
+        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
+        "Stopped after at most 4 public result pages."
       ]
     },
     {
       "id": "humanitix",
       "ok": false,
       "parsed": 0,
-      "kept": 47,
+      "kept": 46,
       "error": "Humanitix page had no event data",
       "notes": [
-        "Kept 47 earlier listing(s) from this source."
+        "Kept 46 earlier listing(s) from this source."
       ]
     },
     {
@@ -104,99 +105,6 @@
     }
   ],
   "events": [
-    {
-      "id": "1d81d35900063fa1",
-      "kind": "event",
-      "title": "• QLD 2 Carers; The Mindful Stitching Project (Toowoomba)",
-      "start": "2026-12-17T09:30:00+10:00",
-      "end": "2026-12-17T11:30:00+10:00",
-      "allDay": false,
-      "venue": "Wellways Toowoomba",
-      "suburb": "East Toowoomba",
-      "address": "Wellways Toowoomba, 15-17 Kitchen St, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/qld-2-carers-the-mindful-stitching-project-toowoomba-tickets-2002980898787",
-      "summary": "Create your own stitching square and help form a collaborative piece celebrating our caring community"
-    },
-    {
-      "id": "9d9a7e53000442be",
-      "kind": "event",
-      "title": "🧵 The Creative Studios: Sew & Sing | Toowoomba",
-      "start": "2026-12-17T12:00:00+10:00",
-      "end": "2026-12-17T16:00:00+10:00",
-      "allDay": false,
-      "venue": "376 Ruthven St",
-      "suburb": "Toowoomba City",
-      "address": "376 Ruthven St, Toowoomba City QLD 4350, Australia",
-      "price": "Free",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "free"
-      ],
-      "source": "humanitix",
-      "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
-    },
-    {
-      "id": "4fa87e930001bc4d",
-      "kind": "event",
-      "title": "Bon-bons",
-      "start": "2026-12-17T14:30:00+10:00",
-      "end": "2026-12-17T15:30:00+10:00",
-      "allDay": false,
-      "venue": "Highfields Library",
-      "suburb": "Highfields",
-      "address": "Highfields Library, 32 Obrien Road, Highfields, QLD, 4352",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/bon-bons-tickets-2004629462686",
-      "summary": "Get into the holiday spirit and create your own bon-bon!"
-    },
-    {
-      "id": "c4bd741b0003695d",
-      "kind": "event",
-      "title": "Peg People Holiday Ornaments",
-      "start": "2026-12-17T14:30:00+10:00",
-      "end": "2026-12-17T15:30:00+10:00",
-      "allDay": false,
-      "venue": "Goombungee Library",
-      "suburb": "Goombungee",
-      "address": "Goombungee Library, 89 Mocatta Street, Goombungee, QLD, 4354",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/peg-people-holiday-ornaments-tickets-2004628173831",
-      "summary": "Celebrate the holidays at the Goombungee Library!"
-    },
     {
       "id": "edb36e97000780a7",
       "kind": "event",
@@ -365,6 +273,28 @@
       "summary": "A quiet guided meditation on kindness and calm during the Christmas season. Not a religious service — just an hour of stillness."
     },
     {
+      "id": "3a31ce1000026b27",
+      "kind": "event",
+      "title": "DIY Pamper Products",
+      "start": "2026-12-19T17:00:00+10:00",
+      "end": "2026-12-19T19:00:00+10:00",
+      "allDay": false,
+      "venue": "The Crowded Table",
+      "suburb": "Highfields",
+      "address": "The Crowded Table, 10498 New England Highway, Highfields, QLD, 4352",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com/e/diy-pamper-products-tickets-2006906645802",
+      "summary": "Create a selection of pamper products perfect for a self-care and a little relaxation."
+    },
+    {
       "id": "e488050800058583",
       "kind": "event",
       "title": "Gallery Gremlins: School Holiday Sessions",
@@ -432,6 +362,29 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/coffee-and-connect-the-weekly-pause-tickets-2004101791407",
       "summary": "Take a break, grab a coffee, and chill with other carers to reset for your week."
+    },
+    {
+      "id": "1f4bee3900058cc5",
+      "kind": "event",
+      "title": "The Society for Tactical Regrets and Perilous Renewal",
+      "start": "2026-12-23T15:30:00+10:00",
+      "end": "2026-12-23T17:30:00+10:00",
+      "allDay": false,
+      "venue": "158 Margaret St",
+      "suburb": "Toowoomba City",
+      "address": "158 Margaret St, 158 Margaret Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "young-adults",
+        "adults"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/the-society-for-tactical-regrets-and-perilous-renewal-tickets-1982486449337",
+      "summary": "An ongoing series of one-shot D&D games for teenagers and young adult players of all skill levels."
     },
     {
       "id": "c3b6b3f3000491be",
@@ -620,6 +573,28 @@
       "sourceUrl": "https://events.humanitix.com/toowoomba-qld-starts-at-60-meetup"
     },
     {
+      "id": "ac57434b00035fd8",
+      "kind": "event",
+      "title": "Trivia & Treats at the Hub!",
+      "start": "2027-01-05T11:00:00+10:00",
+      "end": "2027-01-05T12:00:00+10:00",
+      "allDay": false,
+      "venue": "Wellways Toowoomba",
+      "suburb": "East Toowoomba",
+      "address": "Wellways Toowoomba, 17 Kitchener Street, East Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/trivia-treats-at-the-hub-tickets-2006909640760",
+      "summary": "Put your knowledge to the test, enjoy some treats and have a laugh with fellow carers!"
+    },
+    {
       "id": "bd8dcbbe00024510",
       "kind": "event",
       "title": "BNI The Range",
@@ -687,6 +662,28 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/de-stress-rejuvenate-with-heartfulness-meditation-toowoomba-city-library-tickets-849274722557",
       "summary": "[Toowoomba] Heartfulness Relaxation & Meditation sessions"
+    },
+    {
+      "id": "459d26880001e71b",
+      "kind": "event",
+      "title": "BNI Fortune",
+      "start": "2027-01-07T06:45:00+10:00",
+      "end": "2027-01-07T08:30:00+10:00",
+      "allDay": false,
+      "venue": "Urban Grounds Cafe",
+      "suburb": "Toowoomba City",
+      "address": "Urban Grounds Cafe, 210 Herries Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "adults"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/bni-fortune-tickets-2006685135258",
+      "summary": "Free Thursday breakfast networking in Toowoomba. Meet local business owners and discover how BNI Fortune grows business through referrals."
     },
     {
       "id": "0c6567800002af6c",
@@ -924,6 +921,28 @@
       "sourceUrl": "https://events.humanitix.com/toowoomba-inclusive-community-connections"
     },
     {
+      "id": "ef5e213f00087f2f",
+      "kind": "event",
+      "title": "BxNetworking Highfields - Business Networking Reimagined in Queensland",
+      "start": "2027-01-14T08:00:00+10:00",
+      "end": "2027-01-14T10:00:00+10:00",
+      "allDay": false,
+      "venue": "Savour This Eatery",
+      "suburb": "Highfields",
+      "address": "Savour This Eatery, 10522 New England Highway, Highfields, QLD, 4352",
+      "price": "Paid",
+      "ageGroups": [
+        "adults"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/bxnetworking-highfields-business-networking-reimagined-in-queensland-tickets-2006471281616",
+      "summary": "Unlock the power of word-of-mouth marketing and get hundreds of quality referrals flowing into your business"
+    },
+    {
       "id": "c0d3c6710002cad1",
       "kind": "event",
       "title": "Read + Play — Clifton Library",
@@ -993,6 +1012,28 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
+    },
+    {
+      "id": "1a9bdc9300063cdd",
+      "kind": "event",
+      "title": "• QLD 2 Carers; The Mindful Stitching Project (Toowoomba)",
+      "start": "2027-01-14T12:30:00+10:00",
+      "end": "2027-01-14T14:30:00+10:00",
+      "allDay": false,
+      "venue": "Wellways Toowoomba",
+      "suburb": "East Toowoomba",
+      "address": "Wellways Toowoomba, 15-17 Kitchen St, East Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/qld-2-carers-the-mindful-stitching-project-toowoomba-tickets-2005232374010",
+      "summary": "Create your own stitching square and help form a collaborative piece celebrating our caring community"
     },
     {
       "id": "752f09210008ce03",
@@ -1667,10 +1708,7 @@
       ],
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/matcha-ceramic-painting-workshop-toowoomba-tickets-2005059305357",
-      "summary": "Learn to make your own matcha latte, then paint a ceramic matcha bowl or mug to take home. A relaxed, creative experience.",
-      "alsoFrom": [
-        "humanitix"
-      ]
+      "summary": "Learn to make your own matcha latte, then paint a ceramic matcha bowl or mug to take home. A relaxed, creative experience."
     },
     {
       "id": "ed12cae80005884a",
@@ -2416,6 +2454,28 @@
       "sourceUrl": "https://events.humanitix.com/copy-of-homecoming-or-yin-and-cacao-tour-or-toowoomba"
     },
     {
+      "id": "ef8a6aa300048b55",
+      "kind": "event",
+      "title": "Pure Elevated: Strategic Foiling - QLD",
+      "start": "2027-03-08T09:30:00+10:00",
+      "end": "2027-03-08T16:30:00+10:00",
+      "allDay": false,
+      "venue": "Studio CA Hairdressing",
+      "suburb": "Toowoomba City",
+      "address": "Studio CA Hairdressing, 12 Prescott Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/pure-elevated-strategic-foiling-qld-tickets-2006362310681",
+      "summary": "Maximise Impact. Minimise Effort. Master Modern Dimensional Foiling."
+    },
+    {
       "id": "4d672f7d000a6d46",
       "kind": "event",
       "title": "Connect and Learn - Preserving Produce: Zucchinis 10 Ways",
@@ -2786,6 +2846,28 @@
       "sourceUrl": "https://events.humanitix.com/kirsty-webeck-count-me-in-toowoomba"
     },
     {
+      "id": "96a8cf0800050882",
+      "kind": "event",
+      "title": "Pure Expert: Blonde Expert - QLD (Toowoomba)",
+      "start": "2027-06-14T09:30:00+10:00",
+      "end": "2027-06-14T16:30:00+10:00",
+      "allDay": false,
+      "venue": "Studio CA Hairdressing",
+      "suburb": "Toowoomba City",
+      "address": "Studio CA Hairdressing, 12 Prescott Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/pure-expert-blonde-expert-qld-toowoomba-tickets-2007045389789",
+      "summary": "For Colourists Who Want to Be The Go-To Blonde Specialist"
+    },
+    {
       "id": "901bd5a1000266a8",
       "kind": "event",
       "title": "Jesus Christ Superstar",
@@ -2871,6 +2953,28 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/rrr-women-conference-2027-many-voices-one-table"
+    },
+    {
+      "id": "f303bada0005899c",
+      "kind": "event",
+      "title": "Pure Expert: Correction Expert - QLD (Toowoomba)",
+      "start": "2027-10-11T09:30:00+10:00",
+      "end": "2027-10-11T16:00:00+10:00",
+      "allDay": false,
+      "venue": "Studio CA Hairdressing",
+      "suburb": "Toowoomba City",
+      "address": "Studio CA Hairdressing, 12 Prescott Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/pure-expert-correction-expert-qld-toowoomba-tickets-2007048330585",
+      "summary": "Turn Challenges into Mastery — Become the Salon Correction Specialist"
     }
   ]
 }
