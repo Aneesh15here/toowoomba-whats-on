@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:55:36.990Z",
+  "generatedAt": "2026-12-17T01:24:42.832Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -17,7 +17,7 @@
       "id": "library",
       "ok": true,
       "parsed": 23,
-      "kept": 3,
+      "kept": 2,
       "error": null,
       "notes": [
         "The Spydus library catalogue disallows robots, so session dates are read from council program pages."
@@ -27,10 +27,10 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 64,
+      "kept": 61,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 64 earlier listing(s) from this source."
+        "Kept 61 earlier listing(s) from this source."
       ]
     },
     {
@@ -105,50 +105,6 @@
   ],
   "events": [
     {
-      "id": "f9d9bb460001e751",
-      "kind": "event",
-      "title": "BNI Fortune",
-      "start": "2026-12-17T06:45:00+10:00",
-      "end": "2026-12-17T08:30:00+10:00",
-      "allDay": false,
-      "venue": "Urban Grounds Cafe",
-      "suburb": "Toowoomba City",
-      "address": "Urban Grounds Cafe, 210 Herries Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "adults"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/bni-fortune-tickets-2006685132249",
-      "summary": "Free Thursday breakfast networking in Toowoomba. Meet local business owners and discover how BNI Fortune grows business through referrals."
-    },
-    {
-      "id": "cc4f82e100088082",
-      "kind": "event",
-      "title": "BxNetworking Highfields - Business Networking Reimagined in Queensland",
-      "start": "2026-12-17T08:00:00+10:00",
-      "end": "2026-12-17T10:00:00+10:00",
-      "allDay": false,
-      "venue": "Savour This Eatery",
-      "suburb": "Highfields",
-      "address": "Savour This Eatery, 10522 New England Highway, Highfields, QLD, 4352",
-      "price": "Paid",
-      "ageGroups": [
-        "adults"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/bxnetworking-highfields-business-networking-reimagined-in-queensland-tickets-1984605502482",
-      "summary": "Unlock the power of word-of-mouth marketing and get hundreds of quality referrals flowing into your business"
-    },
-    {
       "id": "1d81d35900063fa1",
       "kind": "event",
       "title": "• QLD 2 Carers; The Mindful Stitching Project (Toowoomba)",
@@ -169,55 +125,6 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/qld-2-carers-the-mindful-stitching-project-toowoomba-tickets-2002980898787",
       "summary": "Create your own stitching square and help form a collaborative piece celebrating our caring community"
-    },
-    {
-      "id": "265ad40e00022da2",
-      "kind": "event",
-      "title": "Christmas in a Jar",
-      "start": "2026-12-17T10:00:00+10:00",
-      "end": "2026-12-17T11:00:00+10:00",
-      "allDay": false,
-      "venue": "Clifton Library",
-      "suburb": "Clifton",
-      "address": "Clifton Library, 8 Meara Place, Clifton, QLD, 4361",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/christmas-in-a-jar-tickets-2004569315785",
-      "summary": "Create your own amazing Christmas scene in a mason jar."
-    },
-    {
-      "id": "f10722fb0002cb78",
-      "kind": "event",
-      "title": "Read + Play — Clifton Library",
-      "start": "2026-12-17T10:00:00+10:00",
-      "end": "2026-12-17T10:30:00+10:00",
-      "allDay": false,
-      "venue": "Clifton Library",
-      "suburb": "",
-      "address": "Clifton Library",
-      "price": "See listing",
-      "ageGroups": [
-        "kids",
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "library",
-      "sourceUrl": "https://www.tr.qld.gov.au/Places-and-activities/Libraries/Library-programs-and-events/First-5-Forever-and-0-5-year-sessions",
-      "summary": "First 5 Forever and 0-5 year sessions. Read + Play. Clifton Library: Thursday 22 October, 5 November, 19 November, 3 December, 17 December, and 14 January, 10am – 10.30am"
     },
     {
       "id": "9d9a7e53000442be",
