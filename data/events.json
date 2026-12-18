@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:37:46.573Z",
+  "generatedAt": "2026-12-18T14:59:17.458Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,10 +27,10 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 67,
+      "kept": 64,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 67 earlier listing(s) from this source."
+        "Kept 64 earlier listing(s) from this source."
       ]
     },
     {
@@ -104,77 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "edb36e97000780a7",
-      "kind": "event",
-      "title": "Christmas Tree Decorations and Vibrant Scratch Art Centrepiece",
-      "start": "2026-12-18T10:00:00+10:00",
-      "end": "2026-12-18T11:00:00+10:00",
-      "allDay": false,
-      "venue": "Crows Nest Library",
-      "suburb": "Crows Nest",
-      "address": "Crows Nest Library, William Street, Crows Nest, QLD, 4355",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "arts",
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/christmas-tree-decorations-and-vibrant-scratch-art-centrepiece-tickets-2004623421617",
-      "summary": "Deck the halls and tree this Christmas!"
-    },
-    {
-      "id": "014baf8e0004ce6d",
-      "kind": "event",
-      "title": "Christmas Trivia & Games Social Catchup",
-      "start": "2026-12-18T13:00:00+10:00",
-      "end": "2026-12-18T15:00:00+10:00",
-      "allDay": false,
-      "venue": "Wellways Toowoomba",
-      "suburb": "East Toowoomba",
-      "address": "Wellways Toowoomba, 15-17 Kitchener Street, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/christmas-trivia-games-social-catchup-tickets-2004565940690",
-      "summary": "Test your knowledge, enjoy festive games and connect with other carers."
-    },
-    {
-      "id": "2dc27d7200054936",
-      "kind": "event",
-      "title": "Pool Party- Holidays Edition!",
-      "start": "2026-12-18T16:00:00+10:00",
-      "end": "2026-12-18T18:00:00+10:00",
-      "allDay": false,
-      "venue": "Milne Bay Aquatic & Fitness Centre",
-      "suburb": "Toowoomba City",
-      "address": "Milne Bay Aquatic & Fitness Centre, 43-49 Victoria Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "sport"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/pool-party-holidays-edition-tickets-2004991875673",
-      "summary": "New Leaf Social Work's Christmas Pool Party! Water you waiting for?"
-    },
     {
       "id": "5f4d99ef000360de",
       "kind": "event",
