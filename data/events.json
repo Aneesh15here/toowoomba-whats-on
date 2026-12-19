@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:59:17.458Z",
+  "generatedAt": "2026-12-19T14:07:22.958Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,12 +25,13 @@
     },
     {
       "id": "eventbrite",
-      "ok": false,
-      "parsed": 0,
-      "kept": 64,
-      "error": "Eventbrite HTTP 405",
+      "ok": true,
+      "parsed": 80,
+      "kept": 68,
+      "error": null,
       "notes": [
-        "Kept 64 earlier listing(s) from this source."
+        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
+        "Stopped after at most 4 public result pages."
       ]
     },
     {
@@ -87,7 +88,7 @@
       "id": "multicultural",
       "ok": true,
       "parsed": 8,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "notes": []
     },
@@ -95,7 +96,7 @@
       "id": "garage",
       "ok": true,
       "parsed": 1,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "notes": [
         "Facebook and Instagram are not fetched. List those sales through the share form.",
@@ -104,124 +105,6 @@
     }
   ],
   "events": [
-    {
-      "id": "5f4d99ef000360de",
-      "kind": "event",
-      "title": "Summer Fest",
-      "start": "2026-12-19T00:00:00+10:00",
-      "end": null,
-      "allDay": true,
-      "venue": "Toowoomba Malayali Association",
-      "suburb": "Middle Ridge",
-      "address": "1 Scullin St, Middle Ridge, Toowoomba QLD 4350",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "indian"
-      ],
-      "categories": [],
-      "source": "multicultural",
-      "sourceUrl": "https://toowoombamalayali.org/events",
-      "summary": "Summer Fest"
-    },
-    {
-      "id": "b485fb4e0002479a",
-      "kind": "garage",
-      "title": "YARD SALE",
-      "start": "2026-12-19T10:00:00+10:00",
-      "end": "2026-12-19T14:00:00+10:00",
-      "allDay": false,
-      "venue": "Holistic Community Care",
-      "suburb": "Torrington",
-      "address": "Holistic Community Care",
-      "price": "See listing",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "arts",
-        "education",
-        "garage"
-      ],
-      "source": "garage",
-      "sourceUrl": "https://www.buysearchsell.com.au/buy-sell/garage-sales/yard-sale/6389758/",
-      "summary": "TORRINGTON\n 612 Bridge Street\nHolistic Community Care will be holding a Yard Sale at 612 Bridge Street, Torrington on Saturday 19th December between 10am and 2pm. There will be items for sale that our participants have made throughout the y",
-      "items": "TORRINGTON\n 612 Bridge Street\nHolistic Community Care will be holding a Yard Sale at 612 Bridge Street, Torrington on Saturday 19th December between 10am and 2pm. There will be items for sale that our participants have made throughout the year in our many workshops including, craft, wood work, art, …"
-    },
-    {
-      "id": "ea4d1f400005d0f8",
-      "kind": "event",
-      "title": "DROP IN | Talk, Read, Sing & Play @ Highfields Library",
-      "start": "2026-12-19T10:30:00+10:00",
-      "end": "2026-12-19T11:00:00+10:00",
-      "allDay": false,
-      "venue": "Highfields Library",
-      "suburb": "Highfields",
-      "address": "Highfields Library, 32 Obrien Road, Highfields, QLD, 4352",
-      "price": "Paid",
-      "ageGroups": [
-        "kids",
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/drop-in-talk-read-sing-play-highfields-library-tickets-2004871469535",
-      "summary": "Children learn through play! Join us at the Highfields Library these school holidays to Talk, Read, Sing and Play."
-    },
-    {
-      "id": "2c312f8e0003cc44",
-      "kind": "event",
-      "title": "Christmas Meditation for Calm and Kindness",
-      "start": "2026-12-19T12:00:00+10:00",
-      "end": "2026-12-19T13:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba",
-      "suburb": "Toowoomba",
-      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/christmas-meditation-for-calm-and-kindness-tickets-2005513324340",
-      "summary": "A quiet guided meditation on kindness and calm during the Christmas season. Not a religious service — just an hour of stillness."
-    },
-    {
-      "id": "3a31ce1000026b27",
-      "kind": "event",
-      "title": "DIY Pamper Products",
-      "start": "2026-12-19T17:00:00+10:00",
-      "end": "2026-12-19T19:00:00+10:00",
-      "allDay": false,
-      "venue": "The Crowded Table",
-      "suburb": "Highfields",
-      "address": "The Crowded Table, 10498 New England Highway, Highfields, QLD, 4352",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com/e/diy-pamper-products-tickets-2006906645802",
-      "summary": "Create a selection of pamper products perfect for a self-care and a little relaxation."
-    },
     {
       "id": "e488050800058583",
       "kind": "event",
@@ -478,6 +361,31 @@
       "summary": "A safe space to connect with other Carers and share stories and support each other after the caring journey changes"
     },
     {
+      "id": "6ee540cc0005d199",
+      "kind": "event",
+      "title": "DROP IN | Talk, Read, Sing & Play @ Highfields Library",
+      "start": "2027-01-05T09:30:00+10:00",
+      "end": "2027-01-05T10:00:00+10:00",
+      "allDay": false,
+      "venue": "Highfields Library",
+      "suburb": "Highfields",
+      "address": "Highfields Library, 32 Obrien Road, Highfields, QLD, 4352",
+      "price": "Paid",
+      "ageGroups": [
+        "kids",
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/drop-in-talk-read-sing-play-highfields-library-tickets-2004871474550",
+      "summary": "Children learn through play! Join us at the Highfields Library these school holidays to Talk, Read, Sing and Play."
+    },
+    {
       "id": "cbd952be000330fb",
       "kind": "event",
       "title": "Toowoomba, QLD - Starts at 60 Meetup",
@@ -657,28 +565,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/toowoomba-inclusive-community-connections"
-    },
-    {
-      "id": "bf5019250002c937",
-      "kind": "event",
-      "title": "New Year Celebration Meditation",
-      "start": "2027-01-09T12:00:00+10:00",
-      "end": "2027-01-09T13:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba",
-      "suburb": "Toowoomba",
-      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/new-year-celebration-meditation-tickets-2005513581108",
-      "summary": "Celebrate the New Year in person with slow, conscious dance movements that lead into deep relaxation meditation."
     },
     {
       "id": "d20144fc0003e123",
@@ -871,6 +757,28 @@
       "summary": "Unlock the power of word-of-mouth marketing and get hundreds of quality referrals flowing into your business"
     },
     {
+      "id": "8a5e021000033402",
+      "kind": "event",
+      "title": "Carer Gateway Hub Open Day",
+      "start": "2027-01-14T10:00:00+10:00",
+      "end": "2027-01-14T12:00:00+10:00",
+      "allDay": false,
+      "venue": "Wellways  Toowoomba",
+      "suburb": "East Toowoomba",
+      "address": "Wellways  Toowoomba, 15-17 Kitchener St, East Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/carer-gateway-hub-open-day-tickets-2006910264626",
+      "summary": "Drop in, meet the team and discover what your local Carer Gateway Hub has to offer!"
+    },
+    {
       "id": "c0d3c6710002cad1",
       "kind": "event",
       "title": "Read + Play — Clifton Library",
@@ -1008,6 +916,30 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/sparks-fly-singles-only-trivia-toowoomba-tickets-2005826983503",
       "summary": "Get ready for a fun night of TRIVIA for SINGLES ONLY at the Falvey's Stock Hotel in Toowoomba with men moving tables every round!"
+    },
+    {
+      "id": "882e91a400063ec0",
+      "kind": "event",
+      "title": "Team Veteran at parkrun - Queen's Park Toowoomba, QLD",
+      "start": "2027-01-16T07:00:00+10:00",
+      "end": "2027-01-16T09:00:00+10:00",
+      "allDay": false,
+      "venue": "Queens Park Toowoomba",
+      "suburb": "East Toowoomba",
+      "address": "Queens Park Toowoomba, 43-73 Lindsay Street, East Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "sport"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/team-veteran-at-parkrun-queens-park-toowoomba-qld-tickets-2006048913301",
+      "summary": "Join Team Veteran at parkrun and receive your very own FREE Team Veteran shirt! Come along, get active and connect with your community."
     },
     {
       "id": "170fc91d00053f9d",
@@ -1363,28 +1295,6 @@
       "summary": "An 8 week group focused on supporting each other to crash out less through skills, peer support, and action-based practice."
     },
     {
-      "id": "2b218b1c00025aca",
-      "kind": "event",
-      "title": "Dancing Meditation Program",
-      "start": "2027-01-23T12:00:00+10:00",
-      "end": "2027-01-23T13:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba",
-      "suburb": "Toowoomba",
-      "address": "Toowoomba, Toowoomba City Library Level 3, Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/dancing-meditation-program-tickets-2005513880002",
-      "summary": "Join the local community for free, guided slow dancing that leads into deep relaxation meditation."
-    },
-    {
       "id": "8db46bbc0001f63a",
       "kind": "event",
       "title": "Haus of Lyss Turns 1!",
@@ -1589,6 +1499,30 @@
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
     },
     {
+      "id": "5ab617960006766f",
+      "kind": "event",
+      "title": "DROP IN | Make-it Space: Mystery Bag STEM Design Challenge",
+      "start": "2027-01-28T15:30:00+10:00",
+      "end": "2027-01-28T16:30:00+10:00",
+      "allDay": false,
+      "venue": "Highfields Library",
+      "suburb": "Highfields",
+      "address": "Highfields Library, 32 Obrien Road, Highfields, QLD, 4352",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/drop-in-make-it-space-mystery-bag-stem-design-challenge-tickets-2005350508353",
+      "summary": "Grab a mystery bag with challenge cards. Get creative!"
+    },
+    {
       "id": "1e9ee27e000c8b1a",
       "kind": "event",
       "title": "Toowoomba - Ready for the road: Guiding your learner from L to P",
@@ -1786,6 +1720,30 @@
       "sourceUrl": "https://events.humanitix.com/toowoomba-qld-starts-at-60-meetup"
     },
     {
+      "id": "1220de2d00047d82",
+      "kind": "event",
+      "title": "Liven Carabella Information Session",
+      "start": "2027-02-02T11:00:00+10:00",
+      "end": "2027-02-02T12:30:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba Sports Club",
+      "suburb": "Toowoomba City",
+      "address": "Toowoomba Sports Club, 360 Ruthven Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "markets"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/liven-carabella-information-session-tickets-2006229747180",
+      "summary": "Join us for a morning of local market insights, expert perspectives and the latest from Liven Carabella."
+    },
+    {
       "id": "13af8b51000a1d3d",
       "kind": "event",
       "title": "Navigating Grants and Incentives: Unlocking Manufacturing Growth, Toowoomba",
@@ -1832,6 +1790,30 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
+    },
+    {
+      "id": "a41b68010002d50b",
+      "kind": "event",
+      "title": "Meet the Author: Robin Bailey",
+      "start": "2027-02-04T14:30:00+10:00",
+      "end": "2027-02-04T15:30:00+10:00",
+      "allDay": false,
+      "venue": "Oakey Library",
+      "suburb": "Oakey",
+      "address": "Oakey Library, 62 Campbell Street, Oakey, QLD, 4401",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/meet-the-author-robin-bailey-tickets-2006044221267",
+      "summary": "Join Australian radio and television personality and author of the memoir Flamingos Aren't Born Pink: A Moving and Uplifting Memoir on Heart"
     },
     {
       "id": "f9ed72c9000401aa",
@@ -1900,6 +1882,78 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/your-local-wedding-guide-toowoomba-expo-7th-february-2027-tickets-1998337399957",
       "summary": "Find your dream team, win prizes, plus get inspo & advice at Your Local Wedding Guide Toowoomba Expo - All You Need to Plan Your Wedding."
+    },
+    {
+      "id": "0abf004500033e0b",
+      "kind": "event",
+      "title": "Meet the Author: Renae Black",
+      "start": "2027-02-10T14:00:00+10:00",
+      "end": "2027-02-10T15:30:00+10:00",
+      "allDay": false,
+      "venue": "Highfields Library",
+      "suburb": "Highfields",
+      "address": "Highfields Library, 32 Obrien Road, Highfields, QLD, 4352",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/meet-the-author-renae-black-tickets-2006674424221",
+      "summary": "Join Australian rural romance author Renae Black to celebrate the launch of her new book The Two Sides of Windale Mountain."
+    },
+    {
+      "id": "358eec060003ae71",
+      "kind": "event",
+      "title": "Meet the Author: Renae Black",
+      "start": "2027-02-12T10:00:00+10:00",
+      "end": "2027-02-12T11:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba City Library",
+      "suburb": "Toowoomba City",
+      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/meet-the-author-renae-black-tickets-2006677335930",
+      "summary": "Join Australian rural romance author Renae Black to celebrate the launch of her new book The Two Sides of Windale Mountain."
+    },
+    {
+      "id": "2aabea9b0002b91b",
+      "kind": "event",
+      "title": "Meet the Author: Renae Black",
+      "start": "2027-02-12T14:00:00+10:00",
+      "end": "2027-02-12T15:00:00+10:00",
+      "allDay": false,
+      "venue": "Oakey Library",
+      "suburb": "Oakey",
+      "address": "Oakey Library, 64 Campbell Street, Oakey, QLD, 4401",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/meet-the-author-renae-black-tickets-2006676068138",
+      "summary": "Join Australian rural romance author Renae Black to celebrate the launch of her new book The Two Sides of Windale Mountain."
     },
     {
       "id": "6494d2f80006194a",
@@ -2169,6 +2223,30 @@
       "categories": [],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/the-athlete-and-the-alchemist-breathwork-journey-or-toowoomba"
+    },
+    {
+      "id": "226457f70003cdc1",
+      "kind": "event",
+      "title": "Meet the Author: Robin Bailey",
+      "start": "2027-03-01T14:00:00+10:00",
+      "end": "2027-03-01T15:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba City Library",
+      "suburb": "Toowoomba City",
+      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/meet-the-author-robin-bailey-tickets-2006046509110",
+      "summary": "Join Australian radio and television personality and author of the memoir Flamingos Aren't Born Pink: A Moving and Uplifting Memoir on Heart"
     },
     {
       "id": "4f4fe9f9000330c3",
@@ -2682,30 +2760,6 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/toowoomba-qld-starts-at-60-meetup"
-    },
-    {
-      "id": "c96b309600072c9f",
-      "kind": "event",
-      "title": "Tee, Talk and Good Company: Simulator Golf for Over 40s, Toowoomba",
-      "start": "2027-05-08T17:00:00+10:00",
-      "end": "2027-05-08T19:00:00+10:00",
-      "allDay": false,
-      "venue": "X-Golf Toowoomba",
-      "suburb": "Toowoomba City",
-      "address": "X-Golf Toowoomba, 3 Keefe Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "sport"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/tee-talk-and-good-company-simulator-golf-for-over-40s-toowoomba-tickets-2006236119239",
-      "summary": "Swing, laugh and meet new people at X Golf Toowoomba. Simulator golf, club hire and food included. No golf experience needed."
     },
     {
       "id": "9be0c3580005afa1",
