@@ -15,35 +15,6 @@ TZNAME:AEST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fda7d12d0003ac5b@whatsontoowoomba.au
-DTSTAMP:20261219T230022Z
-SUMMARY:Christmas Family Fun Day at City Golf
-DESCRIPTION:Christmas Family Fun Day at City Golf is listed for Sun\, 20 De
- c 2026\, 4:00 pm – 6:00 pm at City Golf Club\, Toowoomba. Sunday 20 Dece
- mber\, 4:00 pm–6:00 pm at City Golf Club\, 254 South St\, Toowoomba. Chr
- istmas family fun day. Free entry. Organised by City Golf Club Toowoomba.
- …
-URL:https://whatsontoowoomba.au/events/fda7d12d0003ac5b/
-LOCATION:City Golf Club\, 254 South St\, Toowoomba
-STATUS:CONFIRMED
-DTSTART;TZID=Australia/Brisbane:20261220T160000
-DTEND;TZID=Australia/Brisbane:20261220T180000
-END:VEVENT
-BEGIN:VEVENT
-UID:5bda5da400041641@whatsontoowoomba.au
-DTSTAMP:20261219T230022Z
-SUMMARY:Community Christmas Carols
-DESCRIPTION:Community Christmas Carols is listed for Sun\, 20 Dec 2026\, 4:
- 00 pm at Highfields Cultural Centre\, Highfields. Organised by Community (
- Facebook). No end time was published. Whether it is free or paid was not p
- ublished. Price: See listing.
-URL:https://whatsontoowoomba.au/events/5bda5da400041641/
-LOCATION:Highfields Cultural Centre\, Highfields Cultural Centre\, Sean McC
- arthy Way\, Highfields\, QLD\, 4352
-STATUS:CONFIRMED
-DTSTART;TZID=Australia/Brisbane:20261220T160000
-END:VEVENT
-BEGIN:VEVENT
 UID:e488050800058583@whatsontoowoomba.au
 DTSTAMP:20261219T230022Z
 SUMMARY:Gallery Gremlins: School Holiday Sessions
