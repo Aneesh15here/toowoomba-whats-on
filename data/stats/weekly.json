@@ -1,119 +1,79 @@
 {
-  "updated": "2026-12-14T19:18:58.030Z",
+  "updated": "2026-12-21T10:37:36.931Z",
   "site": "whatsontoowoomba",
   "status": "ok",
   "period": {
-    "start": "2026-12-07T19:00:00.000Z",
-    "end": "2026-12-14T19:00:00.000Z",
-    "previousStart": "2026-11-30T19:00:00.000Z",
-    "previousEnd": "2026-12-07T19:00:00.000Z"
+    "start": "2026-12-14T10:00:00.000Z",
+    "end": "2026-12-21T10:00:00.000Z",
+    "previousStart": "2026-12-07T10:00:00.000Z",
+    "previousEnd": "2026-12-14T10:00:00.000Z"
   },
   "totals": {
     "week": {
-      "visits": 422,
-      "events": 52,
-      "pages": 370
+      "visits": 126,
+      "events": 12,
+      "pages": 114
     },
     "previousWeek": {
-      "visits": 153,
-      "events": 19,
-      "pages": 134
+      "visits": 428,
+      "events": 53,
+      "pages": 375
     },
     "change": {
-      "visits": 269,
-      "events": 33,
-      "pages": 236
+      "visits": -302,
+      "events": -41,
+      "pages": -261
     }
   },
   "pages": [
     {
-      "path": "/events/fbe39bd6000518e7",
-      "title": "Mayoral Carols by Candlelight (Triple M) · 13 Dec 2026, 6:00 pm · What's On Toowoomba",
-      "count": 204
+      "path": "/",
+      "title": "What's on in Toowoomba",
+      "count": 42
     },
     {
       "path": "/404.html",
       "title": "Page not found · What's On Toowoomba",
-      "count": 49
-    },
-    {
-      "path": "/",
-      "title": "What's on in Toowoomba",
-      "count": 21
-    },
-    {
-      "path": "/events/360bdaa800072ee7",
-      "title": "Christmas Twilight Market at Toowoomba Farmers Market · 11 Dec 2026, 4:00 pm · What's On Toowoomba",
       "count": 15
-    },
-    {
-      "path": "/things-to-do.html",
-      "title": "Things to do around Toowoomba · What's On Toowoomba",
-      "count": 9
     },
     {
       "path": "/events/5bda5da400041641",
       "title": "Community Christmas Carols · 20 Dec 2026, 4:00 pm · What's On Toowoomba",
-      "count": 8
-    },
-    {
-      "path": "/events/09ea5530000560ec",
-      "title": "DownsSteam Christmas Lights Train Trip · 12 Dec 2026, 7:00 pm · What's On Toowoomba",
-      "count": 7
-    },
-    {
-      "path": "/garage-sales",
-      "title": "Toowoomba garage sales · What's On Toowoomba",
-      "count": 7
-    },
-    {
-      "path": "/this-week",
-      "title": "Toowoomba events this week · What's On Toowoomba",
-      "count": 6
-    },
-    {
-      "path": "/events/d89324e60004b80d",
-      "title": "Sunday Soirée – A Cracking Christmas · 13 Dec 2026, 3:30 pm · What's On Toowoomba",
-      "count": 4
-    },
-    {
-      "path": "/share.html",
-      "title": "Share something · What's On Toowoomba",
-      "count": 4
-    },
-    {
-      "path": "/this-weekend",
-      "title": "Toowoomba events this weekend · What's On Toowoomba",
-      "count": 4
-    },
-    {
-      "path": "/events/7d317ad900048fc4",
-      "title": "Mantra Rhythm - Toowoomba · 13 Dec 2026, 4:00 pm · What's On Toowoomba",
-      "count": 3
+      "count": 15
     },
     {
       "path": "/events/fda7d12d0003ac5b",
       "title": "Christmas Family Fun Day at City Golf · 20 Dec 2026, 4:00 pm · What's On Toowoomba",
-      "count": 3
+      "count": 6
     },
     {
-      "path": "/category/free",
-      "title": "Free events in Toowoomba · What's On Toowoomba",
+      "path": "/garage-sales",
+      "title": "Toowoomba garage sales · What's On Toowoomba",
+      "count": 5
+    },
+    {
+      "path": "/events/a17412d90002a28d",
+      "title": "McGregor School 2027 · 22 Jan 2027 · What's On Toowoomba",
+      "count": 4
+    },
+    {
+      "path": "/search",
+      "title": "Search events · What's On Toowoomba",
+      "count": 4
+    },
+    {
+      "path": "/events/5f4d99ef000360de",
+      "title": "Summer Fest · 19 Dec 2026 · What's On Toowoomba",
       "count": 2
     },
     {
-      "path": "/category/music",
-      "title": "Live music in Toowoomba · What's On Toowoomba",
+      "path": "/events/9a2b80d00002a085",
+      "title": "The Greatest Gift - Christmas · 18 Dec 2026, 5:30 pm · What's On Toowoomba",
       "count": 2
     },
     {
-      "path": "/events/9d9a7e53000442be",
-      "title": "🧵 The Creative Studios: Sew & Sing | Toowoomba · 17 Dec 2026, 12:00 pm · What's On Toowoomba",
-      "count": 2
-    },
-    {
-      "path": "/events/f7d9d338000402b1",
-      "title": "Toowoomba Inclusive Social Connections · 13 Jan 2027, 10:00 am · What's On Toowoomba",
+      "path": "/share.html",
+      "title": "Share something · What's On Toowoomba",
       "count": 2
     },
     {
@@ -122,116 +82,147 @@
       "count": 2
     },
     {
-      "path": "/category/education",
-      "title": "Classes and library events in Toowoomba · What's On Toowoomba",
+      "path": "/things-to-do.html",
+      "title": "Things to do around Toowoomba · What's On Toowoomba",
+      "count": 2
+    },
+    {
+      "path": "/category/free",
+      "title": "Free events in Toowoomba · What's On Toowoomba",
+      "count": 1
+    },
+    {
+      "path": "/events/3af93e460003faa9",
+      "title": "Jondaryan Christmas Markets · 19 Dec 2026, 9:00 am · What's On Toowoomba",
+      "count": 1
+    },
+    {
+      "path": "/events/4386ad2100040c23",
+      "title": "Vapiano Grand Central Pizza Kids! · 4 Jan 2027, 10:00 am · What's On Toowoomba",
+      "count": 1
+    },
+    {
+      "path": "/events/87251c0a00054a5c",
+      "title": "Neil Diamond musical 'A Beautiful Noise' day trip · 15 Apr 2027, 10:00 am · What's On Toowoomba",
+      "count": 1
+    },
+    {
+      "path": "/events/941d831e0004ed68",
+      "title": "Hot chocolate (or Coffee) and Pamper Session · 16 Dec 2026, 9:30 am · What's On Toowoomba",
+      "count": 1
+    },
+    {
+      "path": "/events/b37f6f1600040320",
+      "title": "Toowoomba Inclusive Social Connections · 6 Jan 2027, 10:00 am · What's On Toowoomba",
+      "count": 1
+    },
+    {
+      "path": "/events/cf3f7a530006286d",
+      "title": "DROP IN | Knit, Hook & Sew @ Toowoomba City Library · 18 Jan 2027, 10:30 am · What's On Toowoomba",
+      "count": 1
+    },
+    {
+      "path": "/events/d52e6df70008217c",
+      "title": "Bx Networking Toowoomba - Business Networking in Brisbane · 20 Jan 2027, 8:00 am · What's On Toowoomba",
       "count": 1
     }
   ],
   "referrers": [
     {
       "name": "Google",
-      "count": 295,
+      "count": 71,
       "scheme": "g",
       "kind": "search"
     },
     {
       "name": "(direct)",
-      "count": 46,
+      "count": 20,
       "scheme": "o",
       "kind": "direct"
     },
     {
-      "name": "www.bing.com",
-      "count": 14,
-      "scheme": "h",
-      "kind": "search"
-    },
-    {
       "name": "chatgpt.com",
-      "count": 10,
+      "count": 7,
       "scheme": "c",
       "kind": "other"
     },
     {
       "name": "duckduckgo.com",
-      "count": 3,
+      "count": 6,
       "scheme": "h",
       "kind": "search"
     },
     {
+      "name": "www.bing.com",
+      "count": 5,
+      "scheme": "h",
+      "kind": "search"
+    },
+    {
+      "name": "bing.com",
+      "count": 1,
+      "scheme": "h",
+      "kind": "search"
+    },
+    {
+      "name": "chatgpt.com",
+      "count": 1,
+      "scheme": "h",
+      "kind": "other"
+    },
+    {
       "name": "l.instagram.com",
-      "count": 2,
+      "count": 1,
       "scheme": "h",
       "kind": "other"
     },
     {
       "name": "www.ecosia.org",
-      "count": 2,
+      "count": 1,
       "scheme": "h",
       "kind": "search"
     },
     {
-      "name": "Yahoo",
-      "count": 2,
-      "scheme": "g",
-      "kind": "search"
-    },
-    {
-      "name": "www.facebook.com",
+      "name": "www.reddit.com",
       "count": 1,
       "scheme": "h",
       "kind": "other"
     }
   ],
   "traffic": {
-    "search": 316,
-    "direct": 46,
-    "other": 13
+    "search": 84,
+    "direct": 20,
+    "other": 10
   },
   "events": [
     {
-      "path": "outbound-facebook.com",
+      "path": "outbound-eventbrite.com.au",
       "title": "Outbound event link",
-      "count": 41
+      "count": 4
     },
     {
-      "path": "outbound-eventbrite.com.au",
+      "path": "outbound-toowoombamalayali.org",
       "title": "Outbound event link",
       "count": 3
     },
     {
-      "path": "outbound-events.humanitix.com",
+      "path": "outbound-facebook.com",
       "title": "Outbound event link",
       "count": 2
     },
     {
-      "path": "things-filter-drives",
-      "title": "Things to do filter drives",
+      "path": "outbound-events.humanitix.com",
+      "title": "Outbound event link",
       "count": 1
     },
     {
-      "path": "things-filter-family",
-      "title": "Things to do filter family",
+      "path": "outbound-unisq.edu.au",
+      "title": "Outbound event link",
       "count": 1
     },
     {
-      "path": "things-filter-lookouts",
-      "title": "Things to do filter lookouts",
-      "count": 1
-    },
-    {
-      "path": "things-filter-parkruns",
-      "title": "Things to do filter parkruns",
-      "count": 1
-    },
-    {
-      "path": "things-filter-parks",
-      "title": "Things to do filter parks",
-      "count": 1
-    },
-    {
-      "path": "things-filter-walks",
-      "title": "Things to do filter walks",
+      "path": "share-submit",
+      "title": "Share form",
       "count": 1
     }
   ]
