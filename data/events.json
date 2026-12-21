@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:00:22.506Z",
+  "generatedAt": "2026-12-21T17:53:47.030Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,10 +27,10 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 68,
+      "kept": 66,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 68 earlier listing(s) from this source."
+        "Kept 66 earlier listing(s) from this source."
       ]
     },
     {
@@ -46,8 +46,8 @@
     {
       "id": "meetup",
       "ok": true,
-      "parsed": 3,
-      "kept": 0,
+      "parsed": 5,
+      "kept": 1,
       "error": null,
       "notes": [
         "Reads the public find page for au--toowoomba. Disallowed query strings are not used."
@@ -76,8 +76,8 @@
     {
       "id": "unisq",
       "ok": true,
-      "parsed": 3,
-      "kept": 3,
+      "parsed": 4,
+      "kept": 4,
       "error": null,
       "notes": [
         "Reads unisq.edu.au/events and keeps rows whose location includes Toowoomba."
@@ -104,53 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e488050800058583",
-      "kind": "event",
-      "title": "Gallery Gremlins: School Holiday Sessions",
-      "start": "2026-12-21T10:00:00+10:00",
-      "end": "2026-12-21T12:00:00+10:00",
-      "allDay": false,
-      "venue": "The Milk House Collective",
-      "suburb": "North Toowoomba",
-      "address": "The Milk House Collective, 57 Brook Street, North Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "arts",
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/gallery-gremlins-school-holiday-sessions-tickets-2003816434898",
-      "summary": "For the mini makers & tiny art creators. Craft workshops for little hands, big imaginations, and wonderfully messy creations."
-    },
-    {
-      "id": "f209e3f60003e4c6",
-      "kind": "event",
-      "title": "Book club, Board Games & Connect",
-      "start": "2026-12-21T14:00:00+10:00",
-      "end": "2026-12-21T15:00:00+10:00",
-      "allDay": false,
-      "venue": "Wellways Toowoomba",
-      "suburb": "East Toowoomba",
-      "address": "Wellways Toowoomba, 15-17 Kitchen St, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/book-club-board-games-connect-tickets-2004099280898",
-      "summary": "Enjoy books, board games and great conversation while building connections with other carers."
-    },
     {
       "id": "1d408c080003bb5e",
       "kind": "event",
@@ -613,6 +566,28 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/pottery-for-paws-workshop-tickets-2005500424757",
       "summary": "Make a personalised bowl for your fur baby in this guided 2 hour pottery workshop. Materials, glazing, firing and (human) treats included!"
+    },
+    {
+      "id": "661560190006355e",
+      "kind": "event",
+      "title": "Online Speed Dating for Singles in Toowoomba and Surrounds",
+      "start": "2027-01-10T19:00:00+10:00",
+      "end": "2027-01-10T20:00:00+10:00",
+      "allDay": false,
+      "venue": "141 Hume Street",
+      "suburb": "Toowoomba City",
+      "address": "Flexi School, 141 Hume St, Toowoomba City QLD 4350, Australia, Toowoomba City, au",
+      "price": "See listing",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "meetup",
+      "sourceUrl": "https://www.meetup.com/tuesday-trivia-mates/events/317899988/",
+      "summary": "Tuesday Trivia Mates"
     },
     {
       "id": "7a5ef0980003b5f4",
@@ -2847,6 +2822,27 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/pure-expert-blonde-expert-qld-toowoomba-tickets-2007045389789",
       "summary": "For Colourists Who Want to Be The Go-To Blonde Specialist"
+    },
+    {
+      "id": "42019ff80003f6b8",
+      "kind": "event",
+      "title": "Year 10 – 12 Experience UniSQ Toowoomba",
+      "start": "2027-06-17T09:00:00+10:00",
+      "end": "2027-06-17T14:30:00+10:00",
+      "allDay": false,
+      "venue": "UniSQ Toowoomba",
+      "suburb": "Toowoomba",
+      "address": "UniSQ Toowoomba",
+      "price": "See listing",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "unisq",
+      "sourceUrl": "https://www.unisq.edu.au/events/2027/06/experience-unisq/experience-twb"
     },
     {
       "id": "901bd5a1000266a8",
