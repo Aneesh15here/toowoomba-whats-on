@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1d408c080003bb5e@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Coffee and Connect - The Weekly Pause
 DESCRIPTION:Coffee and Connect - The Weekly Pause is listed for Wed\, 23 De
  c 2026\, 9:30 am – 10:30 am at 15-17 Kitchener St\, East Toowoomba. Take
@@ -31,7 +31,7 @@ DTEND;TZID=Australia/Brisbane:20261223T103000
 END:VEVENT
 BEGIN:VEVENT
 UID:1f4bee3900058cc5@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:The Society for Tactical Regrets and Perilous Renewal
 DESCRIPTION:The Society for Tactical Regrets and Perilous Renewal is listed
   for Wed\, 23 Dec 2026\, 3:30 pm – 5:30 pm at 158 Margaret St\, Toowoomb
@@ -46,7 +46,7 @@ DTEND;TZID=Australia/Brisbane:20261223T173000
 END:VEVENT
 BEGIN:VEVENT
 UID:c3b6b3f3000491be@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Holiday Sing Along & Social Gathering
 DESCRIPTION:Holiday Sing Along & Social Gathering is listed for Thu\, 24 De
  c 2026\, 10:00 am – 11:00 am at Wellways Toowoomba\, East Toowoomba. Cel
@@ -60,7 +60,7 @@ DTEND;TZID=Australia/Brisbane:20261224T110000
 END:VEVENT
 BEGIN:VEVENT
 UID:highfields-parkrun-20261226@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Highfields parkrun
 DESCRIPTION:Highfields parkrun is listed for Sat\, 26 Dec 2026\, 7:00 am at
   Highfields Sports and Recreation Park\, Highfields. A free Saturday 5 km 
@@ -73,7 +73,7 @@ DTSTART;TZID=Australia/Brisbane:20261226T070000
 END:VEVENT
 BEGIN:VEVENT
 UID:toowoomba-parkrun-20261226@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba parkrun
 DESCRIPTION:Toowoomba parkrun is listed for Sat\, 26 Dec 2026\, 7:00 am at 
  Queens Park\, East Toowoomba. A free 5 km every Saturday morning on the pa
@@ -85,8 +85,23 @@ STATUS:CONFIRMED
 DTSTART;TZID=Australia/Brisbane:20261226T070000
 END:VEVENT
 BEGIN:VEVENT
+UID:7d0163170003e624@whatsontoowoomba.au
+DTSTAMP:20261222T155136Z
+SUMMARY:Book club\, Board Games & Connect
+DESCRIPTION:Book club\, Board Games & Connect is listed for Mon\, 28 Dec 20
+ 26\, 2:00 pm – 3:00 pm at Wellways Toowoomba\, East Toowoomba. Enjoy boo
+ ks\, board games and great conversation while building connections with ot
+ her carers. Price: Paid.
+URL:https://whatsontoowoomba.au/events/7d0163170003e624/
+LOCATION:Wellways Toowoomba\, Wellways Toowoomba\, 15-17 Kitchen St\, East 
+ Toowoomba\, QLD\, 4350
+STATUS:CONFIRMED
+DTSTART;TZID=Australia/Brisbane:20261228T140000
+DTEND;TZID=Australia/Brisbane:20261228T150000
+END:VEVENT
+BEGIN:VEVENT
 UID:b64c79cc00042bee@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:☕ Coffee\, Art & Creative Connections!
 DESCRIPTION:☕ Coffee\, Art & Creative Connections! is listed for Wed\, 30
   Dec 2026\, 9:30 am – 11:00 am at Wellways Toowoomba\, Toowoomba. Kick b
@@ -101,7 +116,7 @@ DTEND;TZID=Australia/Brisbane:20261230T110000
 END:VEVENT
 BEGIN:VEVENT
 UID:a3136fd10003ab56@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Values\, Vibes & Vision Boards
 DESCRIPTION:Values\, Vibes & Vision Boards is listed for Wed\, 30 Dec 2026\
  , 2:00 pm – 5:00 pm at New Leaf Social Work\, Toowoomba City. Join Cody 
@@ -116,7 +131,7 @@ DTEND;TZID=Australia/Brisbane:20261230T170000
 END:VEVENT
 BEGIN:VEVENT
 UID:2729400500055bd9@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:WorshipHIM NYE 2026 (Toowoomba)
 DESCRIPTION:WorshipHIM NYE 2026 (Toowoomba) is listed for Wed\, 30 Dec 2026
  \, 6:00 pm – Fri\, 1 Jan\, 10:00 am at Toowoomba Showgrounds Caravan Par
@@ -131,7 +146,7 @@ DTEND;TZID=Australia/Brisbane:20270101T100000
 END:VEVENT
 BEGIN:VEVENT
 UID:40c8497200040421@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Sparks Fly Singles Only NYE 80's Party - Toowoomba
 DESCRIPTION:Sparks Fly Singles Only NYE 80's Party - Toowoomba is listed fo
  r Thu\, 31 Dec 2026\, 6:00 pm – 8:30 pm at Flipp'd\, Toowoomba City. Get
@@ -144,8 +159,23 @@ DTSTART;TZID=Australia/Brisbane:20261231T180000
 DTEND;TZID=Australia/Brisbane:20261231T203000
 END:VEVENT
 BEGIN:VEVENT
+UID:9f8ae63e00058586@whatsontoowoomba.au
+DTSTAMP:20261222T155136Z
+SUMMARY:Gallery Gremlins: School Holiday Sessions
+DESCRIPTION:Gallery Gremlins: School Holiday Sessions is listed for Mon\, 4
+  Jan 2027\, 10:00 am – 12:00 pm at The Milk House Collective\, North Too
+ woomba. For the mini makers & tiny art creators. Craft workshops for littl
+ e hands\, big imaginations\, and wonderfully messy creations. Price: Paid.
+URL:https://whatsontoowoomba.au/events/9f8ae63e00058586/
+LOCATION:The Milk House Collective\, The Milk House Collective\, 57 Brook S
+ treet\, North Toowoomba\, QLD\, 4350
+STATUS:CONFIRMED
+DTSTART;TZID=Australia/Brisbane:20270104T100000
+DTEND;TZID=Australia/Brisbane:20270104T120000
+END:VEVENT
+BEGIN:VEVENT
 UID:4386ad2100040c23@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Vapiano Grand Central Pizza Kids!
 DESCRIPTION:Vapiano Grand Central Pizza Kids! is listed for Mon\, 4 Jan 202
  7\, 10:00 am – 11:00 am at Vapiano Grand Central\, Toowoomba City. Vapia
@@ -160,7 +190,7 @@ DTEND;TZID=Australia/Brisbane:20270104T110000
 END:VEVENT
 BEGIN:VEVENT
 UID:590614040003f42c@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Life After Caring Group (Toowoomba)
 DESCRIPTION:Life After Caring Group (Toowoomba) is listed for Mon\, 4 Jan 2
  027\, 12:30 pm – 2:00 pm at Wellways Toowoomba\, East Toowoomba. A safe 
@@ -175,7 +205,7 @@ DTEND;TZID=Australia/Brisbane:20270104T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:6ee540cc0005d199@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:DROP IN | Talk\, Read\, Sing & Play @ Highfields Library
 DESCRIPTION:DROP IN | Talk\, Read\, Sing & Play @ Highfields Library is lis
  ted for Tue\, 5 Jan 2027\, 9:30 am – 10:00 am at Highfields Library\, Hi
@@ -190,7 +220,7 @@ DTEND;TZID=Australia/Brisbane:20270105T100000
 END:VEVENT
 BEGIN:VEVENT
 UID:cbd952be000330fb@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba\, QLD - Starts at 60 Meetup
 DESCRIPTION:Toowoomba\, QLD - Starts at 60 Meetup is listed for Tue\, 5 Jan
   2027\, 10:00 am – 12:00 pm at Federal Hotel\, Toowoomba City. Price: Fr
@@ -203,7 +233,7 @@ DTEND;TZID=Australia/Brisbane:20270105T120000
 END:VEVENT
 BEGIN:VEVENT
 UID:ac57434b00035fd8@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Trivia & Treats at the Hub!
 DESCRIPTION:Trivia & Treats at the Hub! is listed for Tue\, 5 Jan 2027\, 11
  :00 am – 12:00 pm at Wellways Toowoomba\, East Toowoomba. Put your knowl
@@ -218,7 +248,7 @@ DTEND;TZID=Australia/Brisbane:20270105T120000
 END:VEVENT
 BEGIN:VEVENT
 UID:bd8dcbbe00024510@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:BNI The Range
 DESCRIPTION:BNI The Range is listed for Wed\, 6 Jan 2027\, 6:45 am – 8:30
   am at Burke & Wills Hotel\, Toowoomba City. Toowoomba's Wednesday morning
@@ -233,7 +263,7 @@ DTEND;TZID=Australia/Brisbane:20270106T083000
 END:VEVENT
 BEGIN:VEVENT
 UID:b37f6f1600040320@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba Inclusive Social Connections
 DESCRIPTION:Toowoomba Inclusive Social Connections is listed for Wed\, 6 Ja
  n 2027\, 10:00 am – 2:00 pm at Groom Park Hall\, South Toowoomba. Price:
@@ -247,7 +277,7 @@ DTEND;TZID=Australia/Brisbane:20270106T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:24615ba1000a9bb9@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:De-stress & Rejuvenate with Heartfulness meditation @Toowoomba city
   library
 DESCRIPTION:De-stress & Rejuvenate with Heartfulness meditation @Toowoomba 
@@ -263,7 +293,7 @@ DTEND;TZID=Australia/Brisbane:20270106T184500
 END:VEVENT
 BEGIN:VEVENT
 UID:459d26880001e71b@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:BNI Fortune
 DESCRIPTION:BNI Fortune is listed for Thu\, 7 Jan 2027\, 6:45 am – 8:30 a
  m at Urban Grounds Cafe\, Toowoomba City. Free Thursday breakfast networki
@@ -278,7 +308,7 @@ DTEND;TZID=Australia/Brisbane:20270107T083000
 END:VEVENT
 BEGIN:VEVENT
 UID:0c6567800002af6c@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:New Year Recipe Swap
 DESCRIPTION:New Year Recipe Swap is listed for Thu\, 7 Jan 2027\, 10:00 am 
  – 11:00 am at Wellways Toowoomba\, East Toowoomba. Start the year with g
@@ -292,7 +322,7 @@ DTEND;TZID=Australia/Brisbane:20270107T110000
 END:VEVENT
 BEGIN:VEVENT
 UID:485ae8f100040357@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba Inclusive Social Connections
 DESCRIPTION:Toowoomba Inclusive Social Connections is listed for Thu\, 7 Ja
  n 2027\, 10:00 am – 2:00 pm at Groom Park Hall\, South Toowoomba. Price:
@@ -306,7 +336,7 @@ DTEND;TZID=Australia/Brisbane:20270107T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:d20144fc0003e123@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:The Pinch Pottery Workshop
 DESCRIPTION:The Pinch Pottery Workshop is listed for Sat\, 9 Jan 2027\, 2:0
  0 pm – 4:00 pm at Toowoomba Choral Society\, North Toowoomba. Learn pinc
@@ -321,7 +351,7 @@ DTEND;TZID=Australia/Brisbane:20270109T160000
 END:VEVENT
 BEGIN:VEVENT
 UID:11ec97650003c55a@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Pottery for Paws Workshop
 DESCRIPTION:Pottery for Paws Workshop is listed for Sat\, 9 Jan 2027\, 6:00
   pm – 8:00 pm at Toowoomba Choral Society\, North Toowoomba. Make a pers
@@ -336,7 +366,7 @@ DTEND;TZID=Australia/Brisbane:20270109T200000
 END:VEVENT
 BEGIN:VEVENT
 UID:661560190006355e@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Online Speed Dating for Singles in Toowoomba and Surrounds
 DESCRIPTION:Online Speed Dating for Singles in Toowoomba and Surrounds is l
  isted for Sun\, 10 Jan 2027\, 7:00 pm – 8:00 pm at 141 Hume Street\, Too
@@ -350,7 +380,7 @@ DTEND;TZID=Australia/Brisbane:20270110T200000
 END:VEVENT
 BEGIN:VEVENT
 UID:7a5ef0980003b5f4@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Group Art Therapy Program
 DESCRIPTION:Group Art Therapy Program is listed for Mon\, 11 Jan 2027\, 10:
  00 am – 11:30 am at Multicultural Australia\, Toowoomba City. Price: Fre
@@ -364,7 +394,7 @@ DTEND;TZID=Australia/Brisbane:20270111T113000
 END:VEVENT
 BEGIN:VEVENT
 UID:6bfd3f63000623a4@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba: ACOTAR 7 Early Store Openings at QBD Books
 DESCRIPTION:Toowoomba: ACOTAR 7 Early Store Openings at QBD Books is listed
   for Tue\, 12 Jan 2027\, 8:15 am – 9:30 am at QBD Books Toowoomba\, Toow
@@ -378,7 +408,7 @@ DTEND;TZID=Australia/Brisbane:20270112T093000
 END:VEVENT
 BEGIN:VEVENT
 UID:c4a1e8f300069fa0@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:QLD Toowoomba Stepping Forward Stages of Change
 DESCRIPTION:QLD Toowoomba Stepping Forward Stages of Change is listed for T
  ue\, 12 Jan 2027\, 6:00 pm – 8:00 pm at Middle Ridge Uniting Church\, Ce
@@ -393,7 +423,7 @@ DTEND;TZID=Australia/Brisbane:20270112T200000
 END:VEVENT
 BEGIN:VEVENT
 UID:f208626f0008c11a@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Puppets\, Play & Imagination with Marianne Buchanan @ Highfields Li
  brary
 DESCRIPTION:Puppets\, Play & Imagination with Marianne Buchanan @ Highfield
@@ -409,7 +439,7 @@ DTEND;TZID=Australia/Brisbane:20270113T110000
 END:VEVENT
 BEGIN:VEVENT
 UID:f7d9d338000402b1@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba Inclusive Social Connections
 DESCRIPTION:Toowoomba Inclusive Social Connections is listed for Wed\, 13 J
  an 2027\, 10:00 am – 2:00 pm at Groom Park Hall\, South Toowoomba. Price
@@ -423,7 +453,7 @@ DTEND;TZID=Australia/Brisbane:20270113T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:ef5e213f00087f2f@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:BxNetworking Highfields - Business Networking Reimagined in Queensl
  and
 DESCRIPTION:BxNetworking Highfields - Business Networking Reimagined in Que
@@ -439,7 +469,7 @@ DTEND;TZID=Australia/Brisbane:20270114T100000
 END:VEVENT
 BEGIN:VEVENT
 UID:8a5e021000033402@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Carer Gateway Hub Open Day
 DESCRIPTION:Carer Gateway Hub Open Day is listed for Thu\, 14 Jan 2027\, 10
  :00 am – 12:00 pm at Wellways Toowoomba\, East Toowoomba. Drop in\, meet
@@ -454,7 +484,7 @@ DTEND;TZID=Australia/Brisbane:20270114T120000
 END:VEVENT
 BEGIN:VEVENT
 UID:c0d3c6710002cad1@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Read + Play — Clifton Library
 DESCRIPTION:Read + Play — Clifton Library is listed for Thu\, 14 Jan 2027
  \, 10:00 am – 10:30 am at Clifton Library\, Clifton. First 5 Forever and
@@ -469,7 +499,7 @@ DTEND;TZID=Australia/Brisbane:20270114T103000
 END:VEVENT
 BEGIN:VEVENT
 UID:853c27c1000402e8@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba Inclusive Social Connections
 DESCRIPTION:Toowoomba Inclusive Social Connections is listed for Thu\, 14 J
  an 2027\, 10:00 am – 2:00 pm at Groom Park Hall\, South Toowoomba. Price
@@ -483,7 +513,7 @@ DTEND;TZID=Australia/Brisbane:20270114T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:64fee8e9000441cf@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:🧵 The Creative Studios: Sew & Sing | Toowoomba
 DESCRIPTION:🧵 The Creative Studios: Sew & Sing | Toowoomba is listed for
   Thu\, 14 Jan 2027\, 12:00 pm – 4:00 pm at 376 Ruthven St\, Toowoomba Ci
@@ -497,7 +527,7 @@ DTEND;TZID=Australia/Brisbane:20270114T160000
 END:VEVENT
 BEGIN:VEVENT
 UID:1a9bdc9300063cdd@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:• QLD 2 Carers\; The Mindful Stitching Project (Toowoomba)
 DESCRIPTION:• QLD 2 Carers\; The Mindful Stitching Project (Toowoomba) is
   listed for Thu\, 14 Jan 2027\, 12:30 pm – 2:30 pm at Wellways Toowoomba
@@ -512,7 +542,7 @@ DTEND;TZID=Australia/Brisbane:20270114T143000
 END:VEVENT
 BEGIN:VEVENT
 UID:752f09210008ce03@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Puppets\, Play & Imagination with Marianne Buchanan @ Goombungee Li
  brary
 DESCRIPTION:Puppets\, Play & Imagination with Marianne Buchanan @ Goombunge
@@ -528,7 +558,7 @@ DTEND;TZID=Australia/Brisbane:20270114T153000
 END:VEVENT
 BEGIN:VEVENT
 UID:cdd6d7590004d50c@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Sparks Fly Singles Only Trivia - Toowoomba
 DESCRIPTION:Sparks Fly Singles Only Trivia - Toowoomba is listed for Fri\, 
  15 Jan 2027\, 6:30 pm – 9:30 pm at Falvey's Stock Hotel\, Harristown. Ge
@@ -543,7 +573,7 @@ DTEND;TZID=Australia/Brisbane:20270115T213000
 END:VEVENT
 BEGIN:VEVENT
 UID:882e91a400063ec0@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Team Veteran at parkrun - Queen's Park Toowoomba\, QLD
 DESCRIPTION:Team Veteran at parkrun - Queen's Park Toowoomba\, QLD is liste
  d for Sat\, 16 Jan 2027\, 7:00 am – 9:00 am at Queens Park Toowoomba\, E
@@ -558,7 +588,7 @@ DTEND;TZID=Australia/Brisbane:20270116T090000
 END:VEVENT
 BEGIN:VEVENT
 UID:170fc91d00053f9d@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Free Breathwork Meditation for the Toowoomba Community
 DESCRIPTION:Free Breathwork Meditation for the Toowoomba Community is liste
  d for Sat\, 16 Jan 2027\, 12:00 pm – 1:00 pm at Toowoomba\, Toowoomba. J
@@ -573,7 +603,7 @@ DTEND;TZID=Australia/Brisbane:20270116T130000
 END:VEVENT
 BEGIN:VEVENT
 UID:da5b9d5c00082efa@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Strikes Spares and New Friends: Ten Pin Bowling for Over 40s\, Toow
  oomba
 DESCRIPTION:Strikes Spares and New Friends: Ten Pin Bowling for Over 40s\, 
@@ -589,7 +619,7 @@ DTEND;TZID=Australia/Brisbane:20270116T193000
 END:VEVENT
 BEGIN:VEVENT
 UID:873a58b400044205@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:🧵 The Creative Studios: Sew & Sing | Toowoomba
 DESCRIPTION:🧵 The Creative Studios: Sew & Sing | Toowoomba is listed for
   Sun\, 17 Jan 2027\, 10:00 am – 2:00 pm at 376 Ruthven St\, Toowoomba Ci
@@ -603,7 +633,7 @@ DTEND;TZID=Australia/Brisbane:20270117T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:660ca9f30002d152@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:The Empire\nHistorical Tours
 DESCRIPTION:The Empire Historical Tours is listed for Mon\, 18 Jan 2027 at 
  The Empire\, Toowoomba. Take a peek behind the scenes of the country’s l
@@ -616,7 +646,7 @@ DTEND;VALUE=DATE:20270119
 END:VEVENT
 BEGIN:VEVENT
 UID:cf3f7a530006286d@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:DROP IN | Knit\, Hook & Sew @ Toowoomba City Library
 DESCRIPTION:DROP IN | Knit\, Hook & Sew @ Toowoomba City Library is listed 
  for Mon\, 18 Jan 2027\, 10:30 am – 12:30 pm at Toowoomba City Library\, 
@@ -631,7 +661,7 @@ DTEND;TZID=Australia/Brisbane:20270118T123000
 END:VEVENT
 BEGIN:VEVENT
 UID:2e5473a3000a4050@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Connect and Learn - Tool Sharpening for Garden & Home
 DESCRIPTION:Connect and Learn - Tool Sharpening for Garden & Home is listed
   for Mon\, 18 Jan 2027\, 6:30 pm – 8:30 pm at Level 3 Meeting Rooms\, To
@@ -645,7 +675,7 @@ DTEND;TZID=Australia/Brisbane:20270118T203000
 END:VEVENT
 BEGIN:VEVENT
 UID:72be527e0002ff17@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Read + Play — Yarraman Library
 DESCRIPTION:Read + Play — Yarraman Library is listed for Tue\, 19 Jan 202
  7\, 10:15 am – 10:45 am at Yarraman Library\, Yarraman. First 5 Forever 
@@ -660,7 +690,7 @@ DTEND;TZID=Australia/Brisbane:20270119T104500
 END:VEVENT
 BEGIN:VEVENT
 UID:d52e6df70008217c@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Bx Networking Toowoomba - Business Networking in Brisbane
 DESCRIPTION:Bx Networking Toowoomba - Business Networking in Brisbane is li
  sted for Wed\, 20 Jan 2027\, 8:00 am – 10:00 am at The Southern Hotel To
@@ -675,7 +705,7 @@ DTEND;TZID=Australia/Brisbane:20270120T100000
 END:VEVENT
 BEGIN:VEVENT
 UID:cc5dadf1000a2651@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Puppets\, Play & Imagination with Marianne Buchanan @ Toowoomba Cit
  y Library
 DESCRIPTION:Puppets\, Play & Imagination with Marianne Buchanan @ Toowoomba
@@ -691,7 +721,7 @@ DTEND;TZID=Australia/Brisbane:20270120T110000
 END:VEVENT
 BEGIN:VEVENT
 UID:ea9b7f3600040242@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba Inclusive Social Connections
 DESCRIPTION:Toowoomba Inclusive Social Connections is listed for Wed\, 20 J
  an 2027\, 10:00 am – 2:00 pm at Groom Park Hall\, South Toowoomba. Price
@@ -705,7 +735,7 @@ DTEND;TZID=Australia/Brisbane:20270120T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:5767789100040279@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba Inclusive Social Connections
 DESCRIPTION:Toowoomba Inclusive Social Connections is listed for Thu\, 21 J
  an 2027\, 10:00 am – 2:00 pm at Groom Park Hall\, South Toowoomba. Price
@@ -719,7 +749,7 @@ DTEND;TZID=Australia/Brisbane:20270121T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:89efae0d00044156@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:🧵 The Creative Studios: Sew & Sing | Toowoomba
 DESCRIPTION:🧵 The Creative Studios: Sew & Sing | Toowoomba is listed for
   Thu\, 21 Jan 2027\, 12:00 pm – 4:00 pm at 376 Ruthven St\, Toowoomba Ci
@@ -732,20 +762,8 @@ DTSTART;TZID=Australia/Brisbane:20270121T120000
 DTEND;TZID=Australia/Brisbane:20270121T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:a17412d90002a28d@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
-SUMMARY:McGregor School 2027
-DESCRIPTION:McGregor School 2027 is listed for Fri\, 22 Jan 2027 at UniSQ T
- oowoomba\, Toowoomba. Price: See listing.
-URL:https://whatsontoowoomba.au/events/a17412d90002a28d/
-LOCATION:UniSQ Toowoomba\, UniSQ Toowoomba
-STATUS:CONFIRMED
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-END:VEVENT
-BEGIN:VEVENT
 UID:4c5445c600055e01@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Mosaic Art Classes Toowoomba: Turkish Lamp Workshop
 DESCRIPTION:Mosaic Art Classes Toowoomba: Turkish Lamp Workshop is listed f
  or Fri\, 22 Jan 2027\, 6:00 pm – 8:30 pm at Club Toowoomba\, South Toowo
@@ -760,7 +778,7 @@ DTEND;TZID=Australia/Brisbane:20270122T203000
 END:VEVENT
 BEGIN:VEVENT
 UID:ed5227c1000569bf@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Painting Classes Toowoomba:  Ceramic Plates and Bowls
 DESCRIPTION:Painting Classes Toowoomba: Ceramic Plates and Bowls is listed 
  for Fri\, 22 Jan 2027\, 6:00 pm – 8:30 pm at Club Toowoomba\, South Toow
@@ -775,7 +793,7 @@ DTEND;TZID=Australia/Brisbane:20270122T203000
 END:VEVENT
 BEGIN:VEVENT
 UID:7a1c86b200028f30@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Crash Out Club EOI
 DESCRIPTION:Crash Out Club EOI is listed for Sat\, 23 Jan 2027\, 9:30 am 
  – 12:00 pm at New Leaf Social Work\, Toowoomba City. An 8 week group foc
@@ -790,7 +808,7 @@ DTEND;TZID=Australia/Brisbane:20270123T120000
 END:VEVENT
 BEGIN:VEVENT
 UID:8db46bbc0001f63a@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Haus of Lyss Turns 1!
 DESCRIPTION:Haus of Lyss Turns 1! is listed for Sat\, 23 Jan 2027\, 6:00 pm
   – 9:00 pm at Royal Hotel\, North Toowoomba. Celebrate 1 year of Haus of
@@ -805,7 +823,7 @@ DTEND;TZID=Australia/Brisbane:20270123T210000
 END:VEVENT
 BEGIN:VEVENT
 UID:445f2a6a00030ec3@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Australian citizenship ceremony — Date
 DESCRIPTION:Australian citizenship ceremony — Date is listed for Mon\, 25
   Jan 2027 at Date. Australian citizenship ceremony. Australian citizenship
@@ -818,7 +836,7 @@ DTEND;VALUE=DATE:20270126
 END:VEVENT
 BEGIN:VEVENT
 UID:27ac8d5000060a32@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Australian citizenship ceremony
 DESCRIPTION:Australian citizenship ceremony is listed for Mon\, 25 Jan 2027
  \, 10:00 am at The Annex\, 541 Ruthven Street\, Toowoomba\, Toowoomba. Aus
@@ -832,7 +850,7 @@ DTSTART;TZID=Australia/Brisbane:20270125T100000
 END:VEVENT
 BEGIN:VEVENT
 UID:39e98b1400060afe@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Australian citizenship ceremony
 DESCRIPTION:Australian citizenship ceremony is listed for Mon\, 25 Jan 2027
  \, 2:00 pm at The Annex\, 541 Ruthven Street\, Toowoomba\, Toowoomba. Aust
@@ -846,7 +864,7 @@ DTSTART;TZID=Australia/Brisbane:20270125T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:0219b48b000403c3@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba Inclusive Social Connections
 DESCRIPTION:Toowoomba Inclusive Social Connections is listed for Wed\, 27 J
  an 2027\, 10:00 am – 2:00 pm at Groom Park Hall\, South Toowoomba. Price
@@ -860,7 +878,7 @@ DTEND;TZID=Australia/Brisbane:20270127T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:2be66ead00039ede@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:LGBTQIA+SB LAC in Community Toowoomba
 DESCRIPTION:LGBTQIA+SB LAC in Community Toowoomba is listed for Thu\, 28 Ja
  n 2027\, 9:00 am – 4:00 pm at Wattle House\, Toowoomba. Price: Free.
@@ -873,7 +891,7 @@ DTEND;TZID=Australia/Brisbane:20270128T160000
 END:VEVENT
 BEGIN:VEVENT
 UID:54e5fe9a000595a2@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Stronger Together: NDIS Roundtable – Toowoomba
 DESCRIPTION:Stronger Together: NDIS Roundtable – Toowoomba is listed for 
  Thu\, 28 Jan 2027\, 10:00 am – 12:30 pm at Toowoomba City Library\, Toow
@@ -889,7 +907,7 @@ DTEND;TZID=Australia/Brisbane:20270128T123000
 END:VEVENT
 BEGIN:VEVENT
 UID:5bed49de000403fa@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba Inclusive Social Connections
 DESCRIPTION:Toowoomba Inclusive Social Connections is listed for Thu\, 28 J
  an 2027\, 10:00 am – 2:00 pm at Groom Park Hall\, South Toowoomba. Price
@@ -903,7 +921,7 @@ DTEND;TZID=Australia/Brisbane:20270128T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:0ddfa7a0000442fa@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:🧵 The Creative Studios: Sew & Sing | Toowoomba
 DESCRIPTION:🧵 The Creative Studios: Sew & Sing | Toowoomba is listed for
   Thu\, 28 Jan 2027\, 12:00 pm – 4:00 pm at 376 Ruthven St\, Toowoomba Ci
@@ -917,7 +935,7 @@ DTEND;TZID=Australia/Brisbane:20270128T160000
 END:VEVENT
 BEGIN:VEVENT
 UID:5ab617960006766f@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:DROP IN | Make-it Space: Mystery Bag STEM Design Challenge
 DESCRIPTION:DROP IN | Make-it Space: Mystery Bag STEM Design Challenge is l
  isted for Thu\, 28 Jan 2027\, 3:30 pm – 4:30 pm at Highfields Library\, 
@@ -932,7 +950,7 @@ DTEND;TZID=Australia/Brisbane:20270128T163000
 END:VEVENT
 BEGIN:VEVENT
 UID:1e9ee27e000c8b1a@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba - Ready for the road: Guiding your learner from L to P
 DESCRIPTION:Toowoomba - Ready for the road: Guiding your learner from L to 
  P is listed for Thu\, 28 Jan 2027\, 5:00 pm – 7:00 pm at Toowoomba Sport
@@ -946,7 +964,7 @@ DTEND;TZID=Australia/Brisbane:20270128T190000
 END:VEVENT
 BEGIN:VEVENT
 UID:31424cfa000693aa@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Matcha & Ceramic Painting Workshop - Toowoomba
 DESCRIPTION:Matcha & Ceramic Painting Workshop - Toowoomba is listed for Fr
  i\, 29 Jan 2027\, 5:00 pm – 7:00 pm at Middle Ridge Uniting Church\, Cen
@@ -962,7 +980,7 @@ DTEND;TZID=Australia/Brisbane:20270129T190000
 END:VEVENT
 BEGIN:VEVENT
 UID:ed12cae80005884a@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Turkish Mosaic Lamp Workshop - Toowoomba
 DESCRIPTION:Turkish Mosaic Lamp Workshop - Toowoomba is listed for Fri\, 29
   Jan 2027\, 6:00 pm – 8:00 pm at Middle Ridge Uniting Church\, Centenary
@@ -978,7 +996,7 @@ DTEND;TZID=Australia/Brisbane:20270129T200000
 END:VEVENT
 BEGIN:VEVENT
 UID:caee2fc90007b550@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Turkish Coffee & Ceramic Painting Workshop - Toowoomba
 DESCRIPTION:Turkish Coffee & Ceramic Painting Workshop - Toowoomba is liste
  d for Sat\, 30 Jan 2027\, 9:00 am – 11:00 am at Middle Ridge Uniting Chu
@@ -993,7 +1011,7 @@ DTEND;TZID=Australia/Brisbane:20270130T110000
 END:VEVENT
 BEGIN:VEVENT
 UID:7023401200069025@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Matcha and Ceramic Painting Workshop (Toowoomba)
 DESCRIPTION:Matcha and Ceramic Painting Workshop (Toowoomba) is listed for 
  Sat\, 30 Jan 2027\, 11:00 am – 1:00 pm at Middle Ridge Uniting Church\, 
@@ -1007,7 +1025,7 @@ DTEND;TZID=Australia/Brisbane:20270130T130000
 END:VEVENT
 BEGIN:VEVENT
 UID:2142408800058535@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Turkish Mosaic Lamp Workshop (Toowoomba)
 DESCRIPTION:Turkish Mosaic Lamp Workshop (Toowoomba) is listed for Sat\, 30
   Jan 2027\, 12:00 pm – 2:00 pm at Middle Ridge Uniting Church\, Centenar
@@ -1021,7 +1039,7 @@ DTEND;TZID=Australia/Brisbane:20270130T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:e1955861000354a0@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Stand together for MND
 DESCRIPTION:Stand together for MND is listed for Sat\, 30 Jan 2027\, 3:00 p
  m – 10:00 pm at Pittsworth Showgrounds\, Pittsworth. Saturday 30 January
@@ -1036,7 +1054,7 @@ DTEND;TZID=Australia/Brisbane:20270130T220000
 END:VEVENT
 BEGIN:VEVENT
 UID:d7ff95e800044113@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:🧵 The Creative Studios: Sew & Sing | Toowoomba
 DESCRIPTION:🧵 The Creative Studios: Sew & Sing | Toowoomba is listed for
   Sun\, 31 Jan 2027\, 10:00 am – 2:00 pm at 376 Ruthven St\, Toowoomba Ci
@@ -1050,7 +1068,7 @@ DTEND;TZID=Australia/Brisbane:20270131T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:1c487c8800033094@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba\, QLD - Starts at 60 Meetup
 DESCRIPTION:Toowoomba\, QLD - Starts at 60 Meetup is listed for Tue\, 2 Feb
   2027\, 10:00 am – 12:00 pm at Federal Hotel\, Toowoomba City. Price: Fr
@@ -1063,7 +1081,7 @@ DTEND;TZID=Australia/Brisbane:20270202T120000
 END:VEVENT
 BEGIN:VEVENT
 UID:1220de2d00047d82@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Liven Carabella Information Session
 DESCRIPTION:Liven Carabella Information Session is listed for Tue\, 2 Feb 2
  027\, 11:00 am – 12:30 pm at Toowoomba Sports Club\, Toowoomba City. Joi
@@ -1078,7 +1096,7 @@ DTEND;TZID=Australia/Brisbane:20270202T123000
 END:VEVENT
 BEGIN:VEVENT
 UID:13af8b51000a1d3d@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Navigating Grants and Incentives: Unlocking Manufacturing Growth\, 
  Toowoomba
 DESCRIPTION:Navigating Grants and Incentives: Unlocking Manufacturing Growt
@@ -1094,8 +1112,24 @@ DTSTART;TZID=Australia/Brisbane:20270203T113000
 DTEND;TZID=Australia/Brisbane:20270203T143000
 END:VEVENT
 BEGIN:VEVENT
+UID:af0ced1200098b4d@whatsontoowoomba.au
+DTSTAMP:20261222T155136Z
+SUMMARY:Toowoomba - Two Day Lean Simulation Manufacturing Workshop\, Februa
+ ry 2027
+DESCRIPTION:Toowoomba - Two Day Lean Simulation Manufacturing Workshop\, Fe
+ bruary 2027 is listed for Thu\, 4 Feb 2027\, 8:30 am – 3:30 pm at Toowoo
+ mba Sports Ground\, East Toowoomba. Two-day hands on\, 'learnings by doing
+ '. Lean Manufacturing Workshop - February 2027 Price: Paid.
+URL:https://whatsontoowoomba.au/events/af0ced1200098b4d/
+LOCATION:Toowoomba Sports Ground\, Toowoomba Sports Ground\, 47 Arthur Stre
+ et\, East Toowoomba\, QLD\, 4350
+STATUS:CONFIRMED
+DTSTART;TZID=Australia/Brisbane:20270204T083000
+DTEND;TZID=Australia/Brisbane:20270204T153000
+END:VEVENT
+BEGIN:VEVENT
 UID:b9359c7f000441cd@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:🧵 The Creative Studios: Sew & Sing | Toowoomba
 DESCRIPTION:🧵 The Creative Studios: Sew & Sing | Toowoomba is listed for
   Thu\, 4 Feb 2027\, 12:00 pm – 4:00 pm at 376 Ruthven St\, Toowoomba Cit
@@ -1108,23 +1142,8 @@ DTSTART;TZID=Australia/Brisbane:20270204T120000
 DTEND;TZID=Australia/Brisbane:20270204T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:a41b68010002d50b@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
-SUMMARY:Meet the Author: Robin Bailey
-DESCRIPTION:Meet the Author: Robin Bailey is listed for Thu\, 4 Feb 2027\, 
- 2:30 pm – 3:30 pm at Oakey Library\, Oakey. Join Australian radio and te
- levision personality and author of the memoir Flamingos Aren't Born Pink: 
- A Moving and Uplifting Memoir on Heart Price: Paid.
-URL:https://whatsontoowoomba.au/events/a41b68010002d50b/
-LOCATION:Oakey Library\, Oakey Library\, 62 Campbell Street\, Oakey\, QLD\,
-  4401
-STATUS:CONFIRMED
-DTSTART;TZID=Australia/Brisbane:20270204T143000
-DTEND;TZID=Australia/Brisbane:20270204T153000
-END:VEVENT
-BEGIN:VEVENT
 UID:f9ed72c9000401aa@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:DROP IN | Bikkies and Boardgames
 DESCRIPTION:DROP IN | Bikkies and Boardgames is listed for Fri\, 5 Feb 2027
  \, 10:00 am – 12:00 pm at Toowoomba City Library\, Toowoomba City. Looki
@@ -1139,7 +1158,7 @@ DTEND;TZID=Australia/Brisbane:20270205T120000
 END:VEVENT
 BEGIN:VEVENT
 UID:c6cf3420000756ea@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:DMFS & TDFSA Darling Downs Welcome and Information Expo 2027
 DESCRIPTION:DMFS & TDFSA Darling Downs Welcome and Information Expo 2027 is
   listed for Fri\, 5 Feb 2027\, 4:00 pm – 6:00 pm at Milne Bay Cadet Hall
@@ -1154,7 +1173,7 @@ DTEND;TZID=Australia/Brisbane:20270205T180000
 END:VEVENT
 BEGIN:VEVENT
 UID:27bddf9d00075dc3@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Your Local Wedding Guide Toowoomba Expo - 7th February 2027
 DESCRIPTION:Your Local Wedding Guide Toowoomba Expo - 7th February 2027 is 
  listed for Sun\, 7 Feb 2027\, 10:00 am – 2:00 pm at The Goods Shed Toowo
@@ -1170,7 +1189,7 @@ DTEND;TZID=Australia/Brisbane:20270207T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:0abf004500033e0b@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Meet the Author: Renae Black
 DESCRIPTION:Meet the Author: Renae Black is listed for Wed\, 10 Feb 2027\, 
  2:00 pm – 3:30 pm at Highfields Library\, Highfields. Join Australian ru
@@ -1185,7 +1204,7 @@ DTEND;TZID=Australia/Brisbane:20270210T153000
 END:VEVENT
 BEGIN:VEVENT
 UID:358eec060003ae71@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Meet the Author: Renae Black
 DESCRIPTION:Meet the Author: Renae Black is listed for Fri\, 12 Feb 2027\, 
  10:00 am – 11:00 am at Toowoomba City Library\, Toowoomba City. Join Aus
@@ -1199,23 +1218,8 @@ DTSTART;TZID=Australia/Brisbane:20270212T100000
 DTEND;TZID=Australia/Brisbane:20270212T110000
 END:VEVENT
 BEGIN:VEVENT
-UID:2aabea9b0002b91b@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
-SUMMARY:Meet the Author: Renae Black
-DESCRIPTION:Meet the Author: Renae Black is listed for Fri\, 12 Feb 2027\, 
- 2:00 pm – 3:00 pm at Oakey Library\, Oakey. Join Australian rural romanc
- e author Renae Black to celebrate the launch of her new book The Two Sides
-  of Windale Mountain. Price: Paid.
-URL:https://whatsontoowoomba.au/events/2aabea9b0002b91b/
-LOCATION:Oakey Library\, Oakey Library\, 64 Campbell Street\, Oakey\, QLD\,
-  4401
-STATUS:CONFIRMED
-DTSTART;TZID=Australia/Brisbane:20270212T140000
-DTEND;TZID=Australia/Brisbane:20270212T150000
-END:VEVENT
-BEGIN:VEVENT
 UID:6494d2f80006194a@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba Speed Dating
 DESCRIPTION:Toowoomba Speed Dating is listed for Sat\, 13 Feb 2027\, 10:30 
  am – 12:30 pm at St Lukes Hall\, 152 Herries St Toowoomba City (Opposite
@@ -1231,23 +1235,23 @@ DTSTART;TZID=Australia/Brisbane:20270213T103000
 DTEND;TZID=Australia/Brisbane:20270213T123000
 END:VEVENT
 BEGIN:VEVENT
-UID:8491b2720004bc64@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+UID:1b54ec5500053495@whatsontoowoomba.au
+DTSTAMP:20261222T155136Z
 SUMMARY:The Valentine’s Eve Social for Over 40's Toowoomba
 DESCRIPTION:The Valentine’s Eve Social for Over 40's Toowoomba is listed 
- for Sat\, 13 Feb 2027\, 6:00 pm – 9:30 pm at Royal Hotel\, North Toowoom
- ba. Valentine's Eve looks good around a dinner table. Join us at The Royal
-  for good food\, easy conversation and new friends. Price: Paid.
-URL:https://whatsontoowoomba.au/events/8491b2720004bc64/
-LOCATION:Royal Hotel\, Royal Hotel\, 189 Ruthven Street\, North Toowoomba\,
-  QLD\, 4350
+ for Sat\, 13 Feb 2027\, 6:00 pm – 9:00 pm at The Bower Hotel\, Toowoomba
+  City. Valentine's Eve looks good around a dinner table. Join us at The Bo
+ wer for good food\, easy conversation and new friends. Price: Paid.
+URL:https://whatsontoowoomba.au/events/1b54ec5500053495/
+LOCATION:The Bower Hotel\, The Bower Hotel\, 604 Ruthven Street\, Toowoomba
+  City\, QLD\, 4350
 STATUS:CONFIRMED
 DTSTART;TZID=Australia/Brisbane:20270213T180000
-DTEND;TZID=Australia/Brisbane:20270213T213000
+DTEND;TZID=Australia/Brisbane:20270213T210000
 END:VEVENT
 BEGIN:VEVENT
 UID:88ddd13d0007fb1c@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Sparks Fly Singles Only Cocktail Night - Toowoomba
 DESCRIPTION:Sparks Fly Singles Only Cocktail Night - Toowoomba is listed fo
  r Sat\, 13 Feb 2027\, 7:00 pm – 9:30 pm at George Banks Rooftop Bar & Bi
@@ -1262,7 +1266,7 @@ DTEND;TZID=Australia/Brisbane:20270213T213000
 END:VEVENT
 BEGIN:VEVENT
 UID:b6dbad9f0006da9a@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba’s Endless Edit - Sunday 14th FEBRUARY\, 2027
 DESCRIPTION:Toowoomba’s Endless Edit - Sunday 14th FEBRUARY\, 2027 is lis
  ted for Sun\, 14 Feb 2027\, 8:00 am – 12:00 pm at Toowoomba Indoor Bowls
@@ -1276,7 +1280,7 @@ DTEND;TZID=Australia/Brisbane:20270214T120000
 END:VEVENT
 BEGIN:VEVENT
 UID:d6247edc0004fd9c@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Super Bowl LXI at Tatts Hotel Toowoomba | VIP Package
 DESCRIPTION:Super Bowl LXI at Tatts Hotel Toowoomba | VIP Package is listed
   for Mon\, 15 Feb 2027\, 8:30 am – 1:30 pm at Tatts Hotel\, Toowoomba Ci
@@ -1291,7 +1295,7 @@ DTEND;TZID=Australia/Brisbane:20270215T133000
 END:VEVENT
 BEGIN:VEVENT
 UID:f1d200d200064b14@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba Resin Art Class | with OzArtz - The Home of Resin
 DESCRIPTION:Toowoomba Resin Art Class | with OzArtz - The Home of Resin is 
  listed for Mon\, 22 Feb 2027\, 2:30 pm – 8:30 pm at Highfields Tavern\, 
@@ -1306,23 +1310,8 @@ DTSTART;TZID=Australia/Brisbane:20270222T143000
 DTEND;TZID=Australia/Brisbane:20270222T203000
 END:VEVENT
 BEGIN:VEVENT
-UID:6145a9200006d3ce@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
-SUMMARY:Career Advisers Seminar
-DESCRIPTION:Career Advisers Seminar is listed for Thu\, 25 Feb 2027 at UniS
- Q Ipswich Campus and UniSQ Toowoomba Campus\, Toowoomba. Join fellow caree
- r advisers\, guidance officers and educators for a day of professional lea
- rning\, networking and updates on pathways\, admissions\, scholarships…
-URL:https://whatsontoowoomba.au/events/6145a9200006d3ce/
-LOCATION:UniSQ Ipswich Campus and UniSQ Toowoomba Campus\, UniSQ Ipswich Ca
- mpus and UniSQ Toowoomba Campus
-STATUS:CONFIRMED
-DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
-END:VEVENT
-BEGIN:VEVENT
 UID:0fad233b00035336@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba Inspired Minds Lunch
 DESCRIPTION:Toowoomba Inspired Minds Lunch is listed for Fri\, 26 Feb 2027\
  , 12:00 pm – 3:00 pm at Gip's Restaurant\, Toowoomba City. Building Mome
@@ -1336,7 +1325,7 @@ DTEND;TZID=Australia/Brisbane:20270226T150000
 END:VEVENT
 BEGIN:VEVENT
 UID:034204c40007d6c5@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Champagne After Dark - Champagne Dinner - Bergen\, Toowoomba
 DESCRIPTION:Champagne After Dark - Champagne Dinner - Bergen\, Toowoomba is
   listed for Fri\, 26 Feb 2027\, 6:00 pm – 9:00 pm at Bergen Restaurant T
@@ -1350,7 +1339,7 @@ DTEND;TZID=Australia/Brisbane:20270226T210000
 END:VEVENT
 BEGIN:VEVENT
 UID:c98f7df90008b9cf@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:ACORN Qld Regional Education Day - Toowoomba
 DESCRIPTION:ACORN Qld Regional Education Day - Toowoomba is listed for Sat\
  , 27 Feb 2027\, 8:00 am – 3:30 pm at St Vincents Hospital Clinical Schoo
@@ -1365,7 +1354,7 @@ DTEND;TZID=Australia/Brisbane:20270227T153000
 END:VEVENT
 BEGIN:VEVENT
 UID:c57336d00007cb24@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Sunday Strolls in Good Company: Free Park Walk for Over 40s\, Toowo
  omba
 DESCRIPTION:Sunday Strolls in Good Company: Free Park Walk for Over 40s\, T
@@ -1382,7 +1371,7 @@ DTEND;TZID=Australia/Brisbane:20270228T103000
 END:VEVENT
 BEGIN:VEVENT
 UID:ef201f9c00062016@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:The Athlete & The Alchemist Breathwork Journey | Toowoomba
 DESCRIPTION:The Athlete & The Alchemist Breathwork Journey | Toowoomba is l
  isted for Sun\, 28 Feb 2027\, 4:00 pm – 6:00 pm at Newtown Hall\, Newtow
@@ -1395,23 +1384,8 @@ DTSTART;TZID=Australia/Brisbane:20270228T160000
 DTEND;TZID=Australia/Brisbane:20270228T180000
 END:VEVENT
 BEGIN:VEVENT
-UID:226457f70003cdc1@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
-SUMMARY:Meet the Author: Robin Bailey
-DESCRIPTION:Meet the Author: Robin Bailey is listed for Mon\, 1 Mar 2027\, 
- 2:00 pm – 3:00 pm at Toowoomba City Library\, Toowoomba City. Join Austr
- alian radio and television personality and author of the memoir Flamingos 
- Aren't Born Pink: A Moving and Uplifting Memoir on Heart Price: Paid.
-URL:https://whatsontoowoomba.au/events/226457f70003cdc1/
-LOCATION:Toowoomba City Library\, Toowoomba City Library\, 155 Herries Stre
- et\, Toowoomba City\, QLD\, 4350
-STATUS:CONFIRMED
-DTSTART;TZID=Australia/Brisbane:20270301T140000
-DTEND;TZID=Australia/Brisbane:20270301T150000
-END:VEVENT
-BEGIN:VEVENT
 UID:4f4fe9f9000330c3@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba\, QLD - Starts at 60 Meetup
 DESCRIPTION:Toowoomba\, QLD - Starts at 60 Meetup is listed for Tue\, 2 Mar
   2027\, 10:00 am – 12:00 pm at Federal Hotel\, Toowoomba City. Price: Fr
@@ -1423,8 +1397,23 @@ DTSTART;TZID=Australia/Brisbane:20270302T100000
 DTEND;TZID=Australia/Brisbane:20270302T120000
 END:VEVENT
 BEGIN:VEVENT
+UID:36a110de00071759@whatsontoowoomba.au
+DTSTAMP:20261222T155136Z
+SUMMARY:Downs & Western Industry Info Session
+DESCRIPTION:Downs & Western Industry Info Session is listed for Thu\, 4 Mar
+  2027\, 4:30 pm – 6:30 pm at Master Builders Queensland (Toowoomba)\, To
+ owoomba City. This industry info session aims to keep members informed abo
+ ut changes that may impact their business. Price: Paid.
+URL:https://whatsontoowoomba.au/events/36a110de00071759/
+LOCATION:Master Builders Queensland (Toowoomba)\, Master Builders Queenslan
+ d (Toowoomba)\, 166 Hume Street\, Toowoomba City\, QLD\, 4350
+STATUS:CONFIRMED
+DTSTART;TZID=Australia/Brisbane:20270304T163000
+DTEND;TZID=Australia/Brisbane:20270304T183000
+END:VEVENT
+BEGIN:VEVENT
 UID:f6c5d5b10007ab9b@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:GIQ Greenlife Industry Tour: Boomaroo & Toowoomba
 DESCRIPTION:GIQ Greenlife Industry Tour: Boomaroo & Toowoomba is listed for
   Fri\, 5 Mar 2027\, 9:00 am – 3:30 pm at Boomaroo Nurseries Southbrook\,
@@ -1438,7 +1427,7 @@ DTEND;TZID=Australia/Brisbane:20270305T153000
 END:VEVENT
 BEGIN:VEVENT
 UID:2de06092000692aa@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Matcha and Ceramic Painting Workshop (Toowoomba)
 DESCRIPTION:Matcha and Ceramic Painting Workshop (Toowoomba) is listed for 
  Fri\, 5 Mar 2027\, 5:00 pm – 7:00 pm at Middle Ridge Uniting Church\, Ce
@@ -1452,7 +1441,7 @@ DTEND;TZID=Australia/Brisbane:20270305T190000
 END:VEVENT
 BEGIN:VEVENT
 UID:31bfcc1400042e6c@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:An Evening of Hope
 DESCRIPTION:An Evening of Hope is listed for Fri\, 5 Mar 2027\, 6:00 pm –
   10:00 pm at Queensland Museum Cobb+Co | Toowoomba\, Toowoomba City. Price
@@ -1466,7 +1455,7 @@ DTEND;TZID=Australia/Brisbane:20270305T220000
 END:VEVENT
 BEGIN:VEVENT
 UID:6c5825d80005876a@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Turkish Mosaic Lamp Workshop (Toowoomba)
 DESCRIPTION:Turkish Mosaic Lamp Workshop (Toowoomba) is listed for Fri\, 5 
  Mar 2027\, 6:00 pm – 8:00 pm at Middle Ridge Uniting Church\, Centenary 
@@ -1480,7 +1469,7 @@ DTEND;TZID=Australia/Brisbane:20270305T200000
 END:VEVENT
 BEGIN:VEVENT
 UID:78d87fc20007b6b0@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Turkish Coffee & Ceramic Painting Workshop (Toowoomba)
 DESCRIPTION:Turkish Coffee & Ceramic Painting Workshop (Toowoomba) is liste
  d for Sat\, 6 Mar 2027\, 9:00 am – 11:00 am at Middle Ridge Uniting Chur
@@ -1494,7 +1483,7 @@ DTEND;TZID=Australia/Brisbane:20270306T110000
 END:VEVENT
 BEGIN:VEVENT
 UID:cec8a7a90006915d@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Matcha and Ceramic Painting Workshop (Toowoomba)
 DESCRIPTION:Matcha and Ceramic Painting Workshop (Toowoomba) is listed for 
  Sat\, 6 Mar 2027\, 11:00 am – 1:00 pm at Middle Ridge Uniting Church\, C
@@ -1508,7 +1497,7 @@ DTEND;TZID=Australia/Brisbane:20270306T130000
 END:VEVENT
 BEGIN:VEVENT
 UID:e150845f00058645@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Turkish Mosaic Lamp Workshop (Toowoomba)
 DESCRIPTION:Turkish Mosaic Lamp Workshop (Toowoomba) is listed for Sat\, 6 
  Mar 2027\, 12:00 pm – 2:00 pm at Middle Ridge Uniting Church\, Centenary
@@ -1522,7 +1511,7 @@ DTEND;TZID=Australia/Brisbane:20270306T140000
 END:VEVENT
 BEGIN:VEVENT
 UID:001fefb50004c08b@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:HOMECOMING | YIN & CACAO TOUR | TOOWOOMBA
 DESCRIPTION:HOMECOMING | YIN & CACAO TOUR | TOOWOOMBA is listed for Sun\, 7
   Mar 2027\, 2:00 pm – 4:30 pm at Oaks Toowoomba Hotel\, Toowoomba City. 
@@ -1536,7 +1525,7 @@ DTEND;TZID=Australia/Brisbane:20270307T163000
 END:VEVENT
 BEGIN:VEVENT
 UID:ef8a6aa300048b55@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Pure Elevated: Strategic Foiling - QLD
 DESCRIPTION:Pure Elevated: Strategic Foiling - QLD is listed for Mon\, 8 Ma
  r 2027\, 9:30 am – 4:30 pm at Studio CA Hairdressing\, Toowoomba City. M
@@ -1551,7 +1540,7 @@ DTEND;TZID=Australia/Brisbane:20270308T163000
 END:VEVENT
 BEGIN:VEVENT
 UID:4d672f7d000a6d46@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Connect and Learn - Preserving Produce: Zucchinis 10 Ways
 DESCRIPTION:Connect and Learn - Preserving Produce: Zucchinis 10 Ways is li
  sted for Mon\, 15 Mar 2027\, 6:30 pm – 8:30 pm at Level 3 Meeting Rooms\
@@ -1565,7 +1554,7 @@ DTEND;TZID=Australia/Brisbane:20270315T203000
 END:VEVENT
 BEGIN:VEVENT
 UID:597785de00044e89@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:VAC Workshop Toowoomba  16th March
 DESCRIPTION:VAC Workshop Toowoomba 16th March is listed for Tue\, 16 Mar 20
  27\, 9:00 am – 1:00 pm at Toowoomba City Library\, Toowoomba City. V.A.C
@@ -1579,7 +1568,7 @@ DTEND;TZID=Australia/Brisbane:20270316T130000
 END:VEVENT
 BEGIN:VEVENT
 UID:e399e85c0007997d@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Keeping Your Cool Community Seminar - Toowoomba (Westbrook)
 DESCRIPTION:Keeping Your Cool Community Seminar - Toowoomba (Westbrook) is 
  listed for Tue\, 16 Mar 2027\, 6:30 pm – 8:00 pm at Westbrook Community 
@@ -1594,7 +1583,7 @@ DTEND;TZID=Australia/Brisbane:20270316T200000
 END:VEVENT
 BEGIN:VEVENT
 UID:bd7a11640008b582@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Introduction to Integrated Management System Workshop - Toowoomba
 DESCRIPTION:Introduction to Integrated Management System Workshop - Toowoom
  ba is listed for Thu\, 18 Mar 2027\, 8:30 am – 4:30 pm at Toowoomba Spor
@@ -1609,7 +1598,7 @@ DTEND;TZID=Australia/Brisbane:20270318T163000
 END:VEVENT
 BEGIN:VEVENT
 UID:d8deafa40002d192@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:NamiiCon 2027
 DESCRIPTION:NamiiCon 2027 is listed for Sun\, 21 Mar 2027\, 10:00 am – 4:
  00 pm at Wilsonton State High School\, Wilsonton Heights. Price: Free–$5
@@ -1622,23 +1611,8 @@ DTSTART;TZID=Australia/Brisbane:20270321T100000
 DTEND;TZID=Australia/Brisbane:20270321T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:fd0cb283000533fd@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
-SUMMARY:Sunday Smarts at The Irish: Trivia for Over 40s\, Toowoomba
-DESCRIPTION:Sunday Smarts at The Irish: Trivia for Over 40s\, Toowoomba is 
- listed for Sun\, 21 Mar 2027\, 5:00 pm – 7:30 pm at The Irish\, Toowoomb
- a City. Trivia is back by popular demand! Join us at The Irish for a Sunda
- y afternoon of tricky but fun questions and new friends. Price: Paid.
-URL:https://whatsontoowoomba.au/events/fd0cb283000533fd/
-LOCATION:The Irish\, The Irish\, 80 Russell Street\, Toowoomba City\, QLD\,
-  4350
-STATUS:CONFIRMED
-DTSTART;TZID=Australia/Brisbane:20270321T170000
-DTEND;TZID=Australia/Brisbane:20270321T193000
-END:VEVENT
-BEGIN:VEVENT
 UID:4b3fb61f0006eb6b@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Spirit Whispers Toowoomba April 3\, 2027
 DESCRIPTION:Spirit Whispers Toowoomba April 3\, 2027 is listed for Sat\, 3 
  Apr 2027\, 12:00 am – 9:15 pm at Highfields Cultural Centre - Rogers Roo
@@ -1652,7 +1626,7 @@ DTEND;TZID=Australia/Brisbane:20270403T211500
 END:VEVENT
 BEGIN:VEVENT
 UID:14ca1c62000331ba@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba\, QLD - Starts at 60 Meetup
 DESCRIPTION:Toowoomba\, QLD - Starts at 60 Meetup is listed for Tue\, 6 Apr
   2027\, 10:00 am – 12:00 pm at Federal Hotel\, Toowoomba City. Price: Fr
@@ -1665,7 +1639,7 @@ DTEND;TZID=Australia/Brisbane:20270406T120000
 END:VEVENT
 BEGIN:VEVENT
 UID:b8ad17680009ad29@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Barefoot and Bowled Over: Barefoot Bowls for Over 40s\, Toowoomba
 DESCRIPTION:Barefoot and Bowled Over: Barefoot Bowls for Over 40s\, Toowoom
  ba is listed for Sat\, 10 Apr 2027\, 5:30 pm – 8:00 pm at Rink 46 home o
@@ -1680,7 +1654,7 @@ DTEND;TZID=Australia/Brisbane:20270410T200000
 END:VEVENT
 BEGIN:VEVENT
 UID:87251c0a00054a5c@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Neil Diamond musical 'A Beautiful Noise' day trip
 DESCRIPTION:Neil Diamond musical 'A Beautiful Noise' day trip is listed for
   Thu\, 15 Apr 2027\, 10:00 am – 6:00 pm at Discovery Coaches\, Toowoomba
@@ -1693,24 +1667,8 @@ DTSTART;TZID=Australia/Brisbane:20270415T100000
 DTEND;TZID=Australia/Brisbane:20270415T180000
 END:VEVENT
 BEGIN:VEVENT
-UID:7b484fc900071710@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
-SUMMARY:Sunday Strolls in Good Company: Free Park Walk for Over 40s\, Toowo
- omba
-DESCRIPTION:Sunday Strolls in Good Company: Free Park Walk for Over 40s\, T
- oowoomba is listed for Sun\, 18 Apr 2027\, 8:30 am – 10:30 am at Queens 
- Park\, East Toowoomba. A relaxed Sunday morning walk around Queens Park\, 
- then coffee and chats at Park House. Free\, friendly and all welcome.…
-URL:https://whatsontoowoomba.au/events/7b484fc900071710/
-LOCATION:Queens Park\, Queens Park\, Margaret St\, East Toowoomba\, QLD\, 4
- 350
-STATUS:CONFIRMED
-DTSTART;TZID=Australia/Brisbane:20270418T083000
-DTEND;TZID=Australia/Brisbane:20270418T103000
-END:VEVENT
-BEGIN:VEVENT
 UID:3196246f00029136@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Open Heavens - Rich in Life!
 DESCRIPTION:Open Heavens - Rich in Life! is listed for Sat\, 1 May 2027\, 4
  :00 pm – 8:30 pm at 311 Cooby Dam Rd\, Meringandan. *POSTPONED UNTIL MAY
@@ -1725,7 +1683,7 @@ DTEND;TZID=Australia/Brisbane:20270501T203000
 END:VEVENT
 BEGIN:VEVENT
 UID:273bfa9500033185@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba\, QLD - Starts at 60 Meetup
 DESCRIPTION:Toowoomba\, QLD - Starts at 60 Meetup is listed for Tue\, 4 May
   2027\, 10:00 am – 12:00 pm at Federal Hotel\, Toowoomba City. Price: Fr
@@ -1737,8 +1695,25 @@ DTSTART;TZID=Australia/Brisbane:20270504T100000
 DTEND;TZID=Australia/Brisbane:20270504T120000
 END:VEVENT
 BEGIN:VEVENT
+UID:c96b309600072c9f@whatsontoowoomba.au
+DTSTAMP:20261222T155136Z
+SUMMARY:Tee\, Talk and Good Company: Simulator Golf for Over 40s\, Toowoomb
+ a
+DESCRIPTION:Tee\, Talk and Good Company: Simulator Golf for Over 40s\, Toow
+ oomba is listed for Sat\, 8 May 2027\, 5:00 pm – 7:00 pm at X-Golf Toowo
+ omba\, Toowoomba City. Swing\, laugh and meet new people at X Golf Toowoom
+ ba. Simulator golf\, club hire and food included. No golf experience neede
+ d.…
+URL:https://whatsontoowoomba.au/events/c96b309600072c9f/
+LOCATION:X-Golf Toowoomba\, X-Golf Toowoomba\, 3 Keefe Street\, Toowoomba C
+ ity\, QLD\, 4350
+STATUS:CONFIRMED
+DTSTART;TZID=Australia/Brisbane:20270508T170000
+DTEND;TZID=Australia/Brisbane:20270508T190000
+END:VEVENT
+BEGIN:VEVENT
 UID:9be0c3580005afa1@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:CIM CTF Creation Challenge & Hands-On Workshop - Toowoomba
 DESCRIPTION:CIM CTF Creation Challenge & Hands-On Workshop - Toowoomba is l
  isted for Sat\, 15 May 2027\, 10:30 am – 1:00 pm at Toowoomba\, Toowoomb
@@ -1751,7 +1726,7 @@ DTEND;TZID=Australia/Brisbane:20270515T130000
 END:VEVENT
 BEGIN:VEVENT
 UID:c51ddb6400057d3a@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Brett Blake - Flasher Than A Rat With A Gold Tooth - Toowoomba
 DESCRIPTION:Brett Blake - Flasher Than A Rat With A Gold Tooth - Toowoomba 
  is listed for Sat\, 15 May 2027\, 7:30 pm – 8:30 pm at The Irish\, Toowo
@@ -1764,7 +1739,7 @@ DTEND;TZID=Australia/Brisbane:20270515T203000
 END:VEVENT
 BEGIN:VEVENT
 UID:406339de00030a4e@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Kirsty Webeck - Count Me In - Toowoomba
 DESCRIPTION:Kirsty Webeck - Count Me In - Toowoomba is listed for Wed\, 26 
  May 2027\, 7:30 pm – 8:30 pm at The Irish\, Toowoomba City. Price: $35
@@ -1777,7 +1752,7 @@ DTEND;TZID=Australia/Brisbane:20270526T203000
 END:VEVENT
 BEGIN:VEVENT
 UID:96a8cf0800050882@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Pure Expert: Blonde Expert - QLD (Toowoomba)
 DESCRIPTION:Pure Expert: Blonde Expert - QLD (Toowoomba) is listed for Mon\
  , 14 June 2027\, 9:30 am – 4:30 pm at Studio CA Hairdressing\, Toowoomba
@@ -1791,21 +1766,23 @@ DTSTART;TZID=Australia/Brisbane:20270614T093000
 DTEND;TZID=Australia/Brisbane:20270614T163000
 END:VEVENT
 BEGIN:VEVENT
-UID:42019ff80003f6b8@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
-SUMMARY:Year 10 – 12 Experience UniSQ Toowoomba
-DESCRIPTION:Year 10 – 12 Experience UniSQ Toowoomba is listed for Thu\, 1
- 7 June 2027\, 9:00 am – 2:30 pm at UniSQ Toowoomba\, Toowoomba. Price: S
- ee listing.
-URL:https://whatsontoowoomba.au/events/42019ff80003f6b8/
-LOCATION:UniSQ Toowoomba\, UniSQ Toowoomba
+UID:96d0120a00062cb7@whatsontoowoomba.au
+DTSTAMP:20261222T155136Z
+SUMMARY:Roll the Dice in Good Company: Board Games for Over 40s\, Toowoomba
+DESCRIPTION:Roll the Dice in Good Company: Board Games for Over 40s\, Toowo
+ omba is listed for Sun\, 20 June 2027\, 5:00 pm – 7:30 pm at The Irish\,
+  Toowoomba City. Pull up a chair at The Irish for a Sunday afternoon of bo
+ ard games\, easy chats and new friends. Come solo\, tables sorted on…
+URL:https://whatsontoowoomba.au/events/96d0120a00062cb7/
+LOCATION:The Irish\, The Irish\, 80 Russell Street\, Toowoomba City\, QLD\,
+  4350
 STATUS:CONFIRMED
-DTSTART;TZID=Australia/Brisbane:20270617T090000
-DTEND;TZID=Australia/Brisbane:20270617T143000
+DTSTART;TZID=Australia/Brisbane:20270620T170000
+DTEND;TZID=Australia/Brisbane:20270620T193000
 END:VEVENT
 BEGIN:VEVENT
 UID:901bd5a1000266a8@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Jesus Christ Superstar
 DESCRIPTION:Jesus Christ Superstar is listed for Thu\, 24 June 2027 at The 
  Empire\, Toowoomba. Andrew Lloyd Webber and Tim Rice’s global rock music
@@ -1820,7 +1797,7 @@ DTEND;VALUE=DATE:20270625
 END:VEVENT
 BEGIN:VEVENT
 UID:225c18f5000277ef@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Toowoomba West Special School Cent Sale
 DESCRIPTION:Toowoomba West Special School Cent Sale is listed for Sun\, 25 
  July 2027\, 11:30 am at Toowoomba City. Doors open at 10:30 am and the sal
@@ -1832,20 +1809,8 @@ STATUS:CONFIRMED
 DTSTART;TZID=Australia/Brisbane:20270725T113000
 END:VEVENT
 BEGIN:VEVENT
-UID:5bd009060002f3ba@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
-SUMMARY:2027 Toowoomba Open Day
-DESCRIPTION:2027 Toowoomba Open Day is listed for Sat\, 14 Aug 2027 at UniS
- Q Toowoomba\, Toowoomba. Price: See listing.
-URL:https://whatsontoowoomba.au/events/5bd009060002f3ba/
-LOCATION:UniSQ Toowoomba\, UniSQ Toowoomba
-STATUS:CONFIRMED
-DTSTART;VALUE=DATE:20270814
-DTEND;VALUE=DATE:20270815
-END:VEVENT
-BEGIN:VEVENT
 UID:9d1e7e0700042d55@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:An Intimate Evening With Blake Pavey - Toowoomba
 DESCRIPTION:An Intimate Evening With Blake Pavey - Toowoomba is listed for 
  Wed\, 8 Sept 2027\, 7:30 pm – 8:30 pm at The Irish\, Toowoomba City. Pri
@@ -1858,7 +1823,7 @@ DTEND;TZID=Australia/Brisbane:20270908T203000
 END:VEVENT
 BEGIN:VEVENT
 UID:7faaffb60005ddd7@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:RRR Women Conference 2027: Many voices one table
 DESCRIPTION:RRR Women Conference 2027: Many voices one table is listed for 
  Thu\, 16 Sept 2027\, 9:00 am – Fri\, 17 Sept\, 5:00 pm at Toowoomba Show
@@ -1871,7 +1836,7 @@ DTEND;TZID=Australia/Brisbane:20270917T170000
 END:VEVENT
 BEGIN:VEVENT
 UID:f303bada0005899c@whatsontoowoomba.au
-DTSTAMP:20261222T020818Z
+DTSTAMP:20261222T155136Z
 SUMMARY:Pure Expert: Correction Expert - QLD (Toowoomba)
 DESCRIPTION:Pure Expert: Correction Expert - QLD (Toowoomba) is listed for 
  Mon\, 11 Oct 2027\, 9:30 am – 4:00 pm at Studio CA Hairdressing\, Toowoo
@@ -1883,5 +1848,22 @@ LOCATION:Studio CA Hairdressing\, Studio CA Hairdressing\, 12 Prescott Stre
 STATUS:CONFIRMED
 DTSTART;TZID=Australia/Brisbane:20271011T093000
 DTEND;TZID=Australia/Brisbane:20271011T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:c2f150ea00074406@whatsontoowoomba.au
+DTSTAMP:20261222T155136Z
+SUMMARY:Axes\, Daggers and Good Company: Axe Throwing for Over 40s\, Toowoo
+ mba
+DESCRIPTION:Axes\, Daggers and Good Company: Axe Throwing for Over 40s\, To
+ owoomba is listed for Sat\, 23 Oct 2027\, 3:45 pm – 8:00 pm at The Axe N
+  Dagger\, Toowoomba City. Try something brand new at Axe N Dagger. Axes\, 
+ daggers\, expert coaching and lots of laughs\, then optional dinner with n
+ ew…
+URL:https://whatsontoowoomba.au/events/c2f150ea00074406/
+LOCATION:The Axe N Dagger\, The Axe N Dagger\, 13 Laurel Street\, Toowoomba
+  City\, QLD\, 4350
+STATUS:CONFIRMED
+DTSTART;TZID=Australia/Brisbane:20271023T154500
+DTEND;TZID=Australia/Brisbane:20271023T200000
 END:VEVENT
 END:VCALENDAR
