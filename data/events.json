@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:28:51.264Z",
+  "generatedAt": "2026-12-23T15:46:14.339Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,10 +27,10 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 68,
+      "kept": 66,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 68 earlier listing(s) from this source."
+        "Kept 66 earlier listing(s) from this source."
       ]
     },
     {
@@ -99,56 +99,11 @@
       "error": null,
       "notes": [
         "Facebook and Instagram are not fetched. List those sales through the share form.",
-        "Gumtree not used: robots.txt for https://www.gumtree.com.au returned HTTP 403"
+        "Gumtree HTTP 403; not parsed."
       ]
     }
   ],
   "events": [
-    {
-      "id": "1d408c080003bb5e",
-      "kind": "event",
-      "title": "Coffee and Connect - The Weekly Pause",
-      "start": "2026-12-23T09:30:00+10:00",
-      "end": "2026-12-23T10:30:00+10:00",
-      "allDay": false,
-      "venue": "15-17 Kitchener St",
-      "suburb": "East Toowoomba",
-      "address": "15-17 Kitchener St, 15-17 Kitchener Street, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/coffee-and-connect-the-weekly-pause-tickets-2004101791407",
-      "summary": "Take a break, grab a coffee, and chill with other carers to reset for your week."
-    },
-    {
-      "id": "1f4bee3900058cc5",
-      "kind": "event",
-      "title": "The Society for Tactical Regrets and Perilous Renewal",
-      "start": "2026-12-23T15:30:00+10:00",
-      "end": "2026-12-23T17:30:00+10:00",
-      "allDay": false,
-      "venue": "158 Margaret St",
-      "suburb": "Toowoomba City",
-      "address": "158 Margaret St, 158 Margaret Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "young-adults",
-        "adults"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/the-society-for-tactical-regrets-and-perilous-renewal-tickets-1982486449337",
-      "summary": "An ongoing series of one-shot D&D games for teenagers and young adult players of all skill levels."
-    },
     {
       "id": "c3b6b3f3000491be",
       "kind": "event",
