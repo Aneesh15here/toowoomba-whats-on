@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:46:14.339Z",
+  "generatedAt": "2026-12-24T00:20:48.722Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,12 +25,13 @@
     },
     {
       "id": "eventbrite",
-      "ok": false,
-      "parsed": 0,
-      "kept": 66,
-      "error": "Eventbrite HTTP 405",
+      "ok": true,
+      "parsed": 80,
+      "kept": 69,
+      "error": null,
       "notes": [
-        "Kept 66 earlier listing(s) from this source."
+        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
+        "Stopped after at most 4 public result pages."
       ]
     },
     {
@@ -175,6 +176,28 @@
       "summary": "Kick back with some coffee, meet cool people, and get your creative juices flowing with art, gardening and creative fun!"
     },
     {
+      "id": "5ef8c3380003baf5",
+      "kind": "event",
+      "title": "Coffee and Connect - The Weekly Pause",
+      "start": "2026-12-30T09:30:00+10:00",
+      "end": "2026-12-30T10:30:00+10:00",
+      "allDay": false,
+      "venue": "15-17 Kitchener St",
+      "suburb": "East Toowoomba",
+      "address": "15-17 Kitchener St, 15-17 Kitchener Street, East Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/coffee-and-connect-the-weekly-pause-tickets-2004101792410",
+      "summary": "Take a break, grab a coffee, and chill with other carers to reset for your week."
+    },
+    {
       "id": "a3136fd10003ab56",
       "kind": "event",
       "title": "Values, Vibes & Vision Boards",
@@ -195,6 +218,29 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/values-vibes-vision-boards-tickets-2006689861394",
       "summary": "Join Cody (she/her) in her cottagecore era for some wholesome arvo fun to start 2027 with good vibes."
+    },
+    {
+      "id": "297bbf5500058c38",
+      "kind": "event",
+      "title": "The Society for Tactical Regrets and Perilous Renewal",
+      "start": "2026-12-30T15:30:00+10:00",
+      "end": "2026-12-30T17:30:00+10:00",
+      "allDay": false,
+      "venue": "158 Margaret St",
+      "suburb": "Toowoomba City",
+      "address": "158 Margaret St, 158 Margaret Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "young-adults",
+        "adults"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/the-society-for-tactical-regrets-and-perilous-renewal-tickets-1982486450340",
+      "summary": "An ongoing series of one-shot D&D games for teenagers and young adult players of all skill levels."
     },
     {
       "id": "2729400500055bd9",
@@ -846,30 +892,6 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/qld-2-carers-the-mindful-stitching-project-toowoomba-tickets-2005232374010",
       "summary": "Create your own stitching square and help form a collaborative piece celebrating our caring community"
-    },
-    {
-      "id": "752f09210008ce03",
-      "kind": "event",
-      "title": "Puppets, Play & Imagination with Marianne Buchanan @ Goombungee Library",
-      "start": "2027-01-14T14:30:00+10:00",
-      "end": "2027-01-14T15:30:00+10:00",
-      "allDay": false,
-      "venue": "Goombungee Library",
-      "suburb": "Goombungee",
-      "address": "Goombungee Library, 89 Mocatta Street, Goombungee, QLD, 4354",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/puppets-play-imagination-with-marianne-buchanan-goombungee-library-tickets-2004805001728",
-      "summary": "Step into a world of colourful characters, playful storytelling and creative adventure!"
     },
     {
       "id": "cdd6d7590004d50c",
@@ -2201,6 +2223,30 @@
       "sourceUrl": "https://events.humanitix.com/the-athlete-and-the-alchemist-breathwork-journey-or-toowoomba"
     },
     {
+      "id": "226457f70003cdc1",
+      "kind": "event",
+      "title": "Meet the Author: Robin Bailey",
+      "start": "2027-03-01T14:00:00+10:00",
+      "end": "2027-03-01T15:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba City Library",
+      "suburb": "Toowoomba City",
+      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/meet-the-author-robin-bailey-tickets-2006046509110",
+      "summary": "Join Australian radio and television personality and author of the memoir Flamingos Aren't Born Pink: A Moving and Uplifting Memoir on Heart"
+    },
+    {
       "id": "4f4fe9f9000330c3",
       "kind": "event",
       "title": "Toowoomba, QLD - Starts at 60 Meetup",
@@ -2573,6 +2619,28 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/namiicon-2027"
+    },
+    {
+      "id": "fd0cb283000533fd",
+      "kind": "event",
+      "title": "Sunday Smarts at The Irish: Trivia for Over 40s, Toowoomba",
+      "start": "2027-03-21T17:00:00+10:00",
+      "end": "2027-03-21T19:30:00+10:00",
+      "allDay": false,
+      "venue": "The Irish",
+      "suburb": "Toowoomba City",
+      "address": "The Irish, 80 Russell Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/sunday-smarts-at-the-irish-trivia-for-over-40s-toowoomba-tickets-2006095915887",
+      "summary": "Trivia is back by popular demand! Join us at The Irish for a Sunday afternoon of tricky but fun questions and new friends."
     },
     {
       "id": "4b3fb61f0006eb6b",
