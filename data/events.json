@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:20:48.722Z",
+  "generatedAt": "2026-12-24T15:41:14.507Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,13 +25,12 @@
     },
     {
       "id": "eventbrite",
-      "ok": true,
-      "parsed": 80,
-      "kept": 69,
-      "error": null,
+      "ok": false,
+      "parsed": 0,
+      "kept": 68,
+      "error": "Eventbrite HTTP 405",
       "notes": [
-        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
-        "Stopped after at most 4 public result pages."
+        "Kept 68 earlier listing(s) from this source."
       ]
     },
     {
@@ -105,30 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "c3b6b3f3000491be",
-      "kind": "event",
-      "title": "Holiday Sing Along & Social Gathering",
-      "start": "2026-12-24T10:00:00+10:00",
-      "end": "2026-12-24T11:00:00+10:00",
-      "allDay": false,
-      "venue": "Wellways Toowoomba",
-      "suburb": "East Toowoomba",
-      "address": "Wellways Toowoomba, 15-17 Kitchener Street, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "music"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/holiday-sing-along-social-gathering-tickets-2004561441232",
-      "summary": "Celebrate the season with music, connection and festive cheer."
-    },
     {
       "id": "7d0163170003e624",
       "kind": "event",
