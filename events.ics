@@ -15,32 +15,6 @@ TZNAME:AEST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:highfields-parkrun-20261226@whatsontoowoomba.au
-DTSTAMP:20261224T154114Z
-SUMMARY:Highfields parkrun
-DESCRIPTION:Highfields parkrun is listed for Sat\, 26 Dec 2026\, 7:00 am at
-  Highfields Sports and Recreation Park\, Highfields. A free Saturday 5 km 
- at Highfields Sports and Recreation Park on Barracks Road. Price: Free.
-URL:https://whatsontoowoomba.au/things-to-do/highfields-parkrun/
-LOCATION:Highfields Sports and Recreation Park\, 220 Barracks Road\, Highfi
- elds\, QLD\, 4352
-STATUS:CONFIRMED
-DTSTART;TZID=Australia/Brisbane:20261226T070000
-END:VEVENT
-BEGIN:VEVENT
-UID:toowoomba-parkrun-20261226@whatsontoowoomba.au
-DTSTAMP:20261224T154114Z
-SUMMARY:Toowoomba parkrun
-DESCRIPTION:Toowoomba parkrun is listed for Sat\, 26 Dec 2026\, 7:00 am at 
- Queens Park\, East Toowoomba. A free 5 km every Saturday morning on the pa
- ths through Queens Park. Register once with parkrun and bring a barcode. P
- rice: Free.
-URL:https://whatsontoowoomba.au/things-to-do/toowoomba-parkrun/
-LOCATION:Queens Park\, Lindsay Street\, East Toowoomba\, QLD\, 4350
-STATUS:CONFIRMED
-DTSTART;TZID=Australia/Brisbane:20261226T070000
-END:VEVENT
-BEGIN:VEVENT
 UID:7d0163170003e624@whatsontoowoomba.au
 DTSTAMP:20261224T154114Z
 SUMMARY:Book club\, Board Games & Connect
@@ -143,6 +117,32 @@ LOCATION:Flipp'd\, Flipp'd\, 2 Club Lane\, Toowoomba City\, QLD\, 4350
 STATUS:CONFIRMED
 DTSTART;TZID=Australia/Brisbane:20261231T180000
 DTEND;TZID=Australia/Brisbane:20261231T203000
+END:VEVENT
+BEGIN:VEVENT
+UID:highfields-parkrun-20270102@whatsontoowoomba.au
+DTSTAMP:20261224T154114Z
+SUMMARY:Highfields parkrun
+DESCRIPTION:Highfields parkrun is listed for Sat\, 2 Jan 2027\, 7:00 am at 
+ Highfields Sports and Recreation Park\, Highfields. A free Saturday 5 km a
+ t Highfields Sports and Recreation Park on Barracks Road. Price: Free.
+URL:https://whatsontoowoomba.au/things-to-do/highfields-parkrun/
+LOCATION:Highfields Sports and Recreation Park\, 220 Barracks Road\, Highfi
+ elds\, QLD\, 4352
+STATUS:CONFIRMED
+DTSTART;TZID=Australia/Brisbane:20270102T070000
+END:VEVENT
+BEGIN:VEVENT
+UID:toowoomba-parkrun-20270102@whatsontoowoomba.au
+DTSTAMP:20261224T154114Z
+SUMMARY:Toowoomba parkrun
+DESCRIPTION:Toowoomba parkrun is listed for Sat\, 2 Jan 2027\, 7:00 am at Q
+ ueens Park\, East Toowoomba. A free 5 km every Saturday morning on the pat
+ hs through Queens Park. Register once with parkrun and bring a barcode. Pr
+ ice: Free.
+URL:https://whatsontoowoomba.au/things-to-do/toowoomba-parkrun/
+LOCATION:Queens Park\, Lindsay Street\, East Toowoomba\, QLD\, 4350
+STATUS:CONFIRMED
+DTSTART;TZID=Australia/Brisbane:20270102T070000
 END:VEVENT
 BEGIN:VEVENT
 UID:9f8ae63e00058586@whatsontoowoomba.au
