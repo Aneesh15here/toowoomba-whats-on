@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:18:29.605Z",
+  "generatedAt": "2026-12-27T23:51:27.701Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "error": null,
       "notes": [
         "Facebook and Instagram are not fetched. List those sales through the share form.",
-        "Gumtree HTTP 403; not parsed."
+        "Gumtree not used: robots.txt for https://www.gumtree.com.au was not readable"
       ]
     }
   ],
