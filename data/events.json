@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:19:53.183Z",
+  "generatedAt": "2026-12-30T16:03:26.849Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,13 +25,12 @@
     },
     {
       "id": "eventbrite",
-      "ok": true,
-      "parsed": 80,
-      "kept": 66,
-      "error": null,
+      "ok": false,
+      "parsed": 0,
+      "kept": 64,
+      "error": "Eventbrite HTTP 405",
       "notes": [
-        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
-        "Stopped after at most 4 public result pages."
+        "Kept 64 earlier listing(s) from this source."
       ]
     },
     {
@@ -105,51 +104,6 @@
     }
   ],
   "events": [
-    {
-      "id": "a3136fd10003ab56",
-      "kind": "event",
-      "title": "Values, Vibes & Vision Boards",
-      "start": "2026-12-30T14:00:00+10:00",
-      "end": "2026-12-30T17:00:00+10:00",
-      "allDay": false,
-      "venue": "New Leaf Social Work",
-      "suburb": "Toowoomba City",
-      "address": "New Leaf Social Work, 158 Margaret St, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/values-vibes-vision-boards-tickets-2006689861394",
-      "summary": "Join Cody (she/her) in her cottagecore era for some wholesome arvo fun to start 2027 with good vibes."
-    },
-    {
-      "id": "297bbf5500058c38",
-      "kind": "event",
-      "title": "The Society for Tactical Regrets and Perilous Renewal",
-      "start": "2026-12-30T15:30:00+10:00",
-      "end": "2026-12-30T17:30:00+10:00",
-      "allDay": false,
-      "venue": "158 Margaret St",
-      "suburb": "Toowoomba City",
-      "address": "158 Margaret St, 158 Margaret Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "young-adults",
-        "adults"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/the-society-for-tactical-regrets-and-perilous-renewal-tickets-1982486450340",
-      "summary": "An ongoing series of one-shot D&D games for teenagers and young adult players of all skill levels."
-    },
     {
       "id": "2729400500055bd9",
       "kind": "event",
