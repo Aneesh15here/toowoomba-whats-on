@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:03:26.849Z",
+  "generatedAt": "2026-12-31T01:01:45.246Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -46,8 +46,8 @@
     {
       "id": "meetup",
       "ok": true,
-      "parsed": 5,
-      "kept": 1,
+      "parsed": 6,
+      "kept": 2,
       "error": null,
       "notes": [
         "Reads the public find page for au--toowoomba. Disallowed query strings are not used."
@@ -1624,7 +1624,10 @@
       ],
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/turkish-coffee-ceramic-painting-workshop-toowoomba-tickets-2004937823000",
-      "summary": "Brew Turkish coffee in hot sand, enjoy Turkish delight & baklava and a fun fortune reading, then try ceramic painting."
+      "summary": "Brew Turkish coffee in hot sand, enjoy Turkish delight & baklava and a fun fortune reading, then try ceramic painting.",
+      "alsoFrom": [
+        "meetup"
+      ]
     },
     {
       "id": "7023401200069025",
