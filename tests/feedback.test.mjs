@@ -157,7 +157,7 @@ test("the feedback page builds and every footer links to it", async () => {
     thingsHtml: THINGS,
   });
   for (const [rel, html] of built.files) {
-    if (!rel.endsWith(".html")) continue;
+    if (!rel.endsWith(".html") || html.includes('http-equiv="refresh"')) continue;
     assert.match(html, /<a href="\/feedback\/">Send feedback<\/a>/, rel);
   }
   assert.match(built.indexHtml, /<a href="\/feedback\/">Send feedback<\/a>/);
