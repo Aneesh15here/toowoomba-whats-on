@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:23:37.062Z",
+  "generatedAt": "2027-01-01T16:39:57.492Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -25,12 +25,13 @@
     },
     {
       "id": "eventbrite",
-      "ok": false,
-      "parsed": 0,
-      "kept": 62,
-      "error": "Eventbrite HTTP 405",
+      "ok": true,
+      "parsed": 80,
+      "kept": 68,
+      "error": null,
       "notes": [
-        "Kept 62 earlier listing(s) from this source."
+        "Reads the public Toowoomba destination page as a browser document. schema.org JSON-LD supplies the events, and embedded page data supplies start times. HTTP 405 is retried: Eventbrite returns 405 for a POST of this page, for GET /api/v3/destination/search/, and for some non-browser GETs. The disallowed /api/v3/destination/events/ path is not requested.",
+        "Stopped after at most 4 public result pages."
       ]
     },
     {
@@ -151,28 +152,6 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/vapiano-grand-central-pizza-kids-tickets-2005620432704",
       "summary": "Vapiano's Pizza Kids Masterclasses are back! This school holiday, we’re bringing the fun to the weekdays!"
-    },
-    {
-      "id": "590614040003f42c",
-      "kind": "event",
-      "title": "Life After Caring Group (Toowoomba)",
-      "start": "2027-01-04T12:30:00+10:00",
-      "end": "2027-01-04T14:00:00+10:00",
-      "allDay": false,
-      "venue": "Wellways Toowoomba",
-      "suburb": "East Toowoomba",
-      "address": "Wellways Toowoomba, 17 Kitchener Street, East Toowoomba, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/life-after-caring-group-toowoomba-tickets-2003754715293",
-      "summary": "A safe space to connect with other Carers and share stories and support each other after the caring journey changes"
     },
     {
       "id": "d207a9140003e4c9",
@@ -358,6 +337,29 @@
       "sourceUrl": "https://events.humanitix.com/toowoomba-inclusive-community-connections"
     },
     {
+      "id": "9f789d2f00058cc8",
+      "kind": "event",
+      "title": "The Society for Tactical Regrets and Perilous Renewal",
+      "start": "2027-01-06T15:30:00+10:00",
+      "end": "2027-01-06T17:30:00+10:00",
+      "allDay": false,
+      "venue": "158 Margaret St",
+      "suburb": "Toowoomba City",
+      "address": "158 Margaret St, 158 Margaret Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "young-adults",
+        "adults"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/the-society-for-tactical-regrets-and-perilous-renewal-tickets-1982486451343",
+      "summary": "An ongoing series of one-shot D&D games for teenagers and young adult players of all skill levels."
+    },
+    {
       "id": "24615ba1000a9bb9",
       "kind": "event",
       "title": "De-stress & Rejuvenate with Heartfulness meditation @Toowoomba city library",
@@ -447,6 +449,30 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/toowoomba-inclusive-community-connections"
+    },
+    {
+      "id": "8695596400023f6c",
+      "kind": "event",
+      "title": "DROP IN | Puppets!",
+      "start": "2027-01-07T14:00:00+10:00",
+      "end": "2027-01-07T15:00:00+10:00",
+      "allDay": false,
+      "venue": "Highfields Library",
+      "suburb": "Highfields",
+      "address": "Highfields Library, 32 Obrien Road, Highfields, QLD, 4352",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/drop-in-puppets-tickets-2004630920045",
+      "summary": "Come along this school holidays to create your own puppet!"
     },
     {
       "id": "83245d3400052218",
@@ -1748,15 +1774,15 @@
       "sourceUrl": "https://events.humanitix.com/the-creative-studios-sew-and-sing-or-toowoomba"
     },
     {
-      "id": "f9ed72c9000401aa",
+      "id": "a41b68010002d50b",
       "kind": "event",
-      "title": "DROP IN | Bikkies and Boardgames",
-      "start": "2027-02-05T10:00:00+10:00",
-      "end": "2027-02-05T12:00:00+10:00",
+      "title": "Meet the Author: Robin Bailey",
+      "start": "2027-02-04T14:30:00+10:00",
+      "end": "2027-02-04T15:30:00+10:00",
       "allDay": false,
-      "venue": "Toowoomba City Library",
-      "suburb": "Toowoomba City",
-      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
+      "venue": "Oakey Library",
+      "suburb": "Oakey",
+      "address": "Oakey Library, 62 Campbell Street, Oakey, QLD, 4401",
       "price": "Paid",
       "ageGroups": [
         "families"
@@ -1768,8 +1794,8 @@
         "education"
       ],
       "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/drop-in-bikkies-and-boardgames-tickets-2006091206802",
-      "summary": "Looking for a way to give your brain a workout and meet new people over a cuppa and bit of friendly competition?"
+      "sourceUrl": "https://www.eventbrite.com.au/e/meet-the-author-robin-bailey-tickets-2006044221267",
+      "summary": "Join Australian radio and television personality and author of the memoir Flamingos Aren't Born Pink: A Moving and Uplifting Memoir on Heart"
     },
     {
       "id": "c6cf3420000756ea",
@@ -1864,6 +1890,30 @@
       "summary": "Join Australian rural romance author Renae Black to celebrate the launch of her new book The Two Sides of Windale Mountain."
     },
     {
+      "id": "2aabea9b0002b91b",
+      "kind": "event",
+      "title": "Meet the Author: Renae Black",
+      "start": "2027-02-12T14:00:00+10:00",
+      "end": "2027-02-12T15:00:00+10:00",
+      "allDay": false,
+      "venue": "Oakey Library",
+      "suburb": "Oakey",
+      "address": "Oakey Library, 64 Campbell Street, Oakey, QLD, 4401",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/meet-the-author-renae-black-tickets-2006676068138",
+      "summary": "Join Australian rural romance author Renae Black to celebrate the launch of her new book The Two Sides of Windale Mountain."
+    },
+    {
       "id": "6494d2f80006194a",
       "kind": "event",
       "title": "Toowoomba Speed Dating",
@@ -1884,28 +1934,6 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/toowoomba-speed-dating-tickets-2004759704242",
       "summary": "Meet local singles in person, spark a real connection, and see where the day takes you at Sober Socials Speed Dating!"
-    },
-    {
-      "id": "1b54ec5500053495",
-      "kind": "event",
-      "title": "The Valentine’s Eve Social for Over 40's Toowoomba",
-      "start": "2027-02-13T18:00:00+10:00",
-      "end": "2027-02-13T21:00:00+10:00",
-      "allDay": false,
-      "venue": "The Bower Hotel",
-      "suburb": "Toowoomba City",
-      "address": "The Bower Hotel, 604 Ruthven Street, Toowoomba City, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/the-valentines-eve-social-for-over-40s-toowoomba-tickets-2006018911565",
-      "summary": "Valentine's Eve looks good around a dinner table. Join us at The Bower for good food, easy conversation and new friends."
     },
     {
       "id": "88ddd13d0007fb1c",
@@ -1973,6 +2001,31 @@
       "source": "eventbrite",
       "sourceUrl": "https://www.eventbrite.com.au/e/super-bowl-lxi-at-tatts-hotel-toowoomba-vip-package-tickets-2005522453646",
       "summary": "Watch Super Bowl LXI live and loud on every screen at Tatts! Your $89 VIP ticket includes a 4-hour food and beverage package."
+    },
+    {
+      "id": "7b15d8290007bef3",
+      "kind": "event",
+      "title": "Keeping Your Cool Community Seminar - Toowoomba (Wilsonton)",
+      "start": "2027-02-17T18:30:00+10:00",
+      "end": "2027-02-17T20:00:00+10:00",
+      "allDay": false,
+      "venue": "Wesleyan Methodist Church",
+      "suburb": "Toowoomba City",
+      "address": "Wesleyan Methodist Church, 267 North Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "faith",
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/keeping-your-cool-community-seminar-toowoomba-wilsonton-tickets-2005109629879",
+      "summary": "Practical tools & strategies you can use straight away to control your temper, resolve conflict, for new levels of peace & intimacy at home."
     },
     {
       "id": "f1d200d200064b14",
@@ -2131,6 +2184,30 @@
       "categories": [],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/the-athlete-and-the-alchemist-breathwork-journey-or-toowoomba"
+    },
+    {
+      "id": "226457f70003cdc1",
+      "kind": "event",
+      "title": "Meet the Author: Robin Bailey",
+      "start": "2027-03-01T14:00:00+10:00",
+      "end": "2027-03-01T15:00:00+10:00",
+      "allDay": false,
+      "venue": "Toowoomba City Library",
+      "suburb": "Toowoomba City",
+      "address": "Toowoomba City Library, 155 Herries Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "education"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/meet-the-author-robin-bailey-tickets-2006046509110",
+      "summary": "Join Australian radio and television personality and author of the memoir Flamingos Aren't Born Pink: A Moving and Uplifting Memoir on Heart"
     },
     {
       "id": "4f4fe9f9000330c3",
@@ -2436,30 +2513,6 @@
       "summary": "V.A.C.® Therapy Skills Training\nFull Day, 4 CPD points"
     },
     {
-      "id": "e399e85c0007997d",
-      "kind": "event",
-      "title": "Keeping Your Cool Community Seminar - Toowoomba (Westbrook)",
-      "start": "2027-03-16T18:30:00+10:00",
-      "end": "2027-03-16T20:00:00+10:00",
-      "allDay": false,
-      "venue": "Westbrook Community Hall",
-      "suburb": "Westbrook",
-      "address": "Westbrook Community Hall, 114 Main Street, Westbrook, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "education"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/keeping-your-cool-community-seminar-toowoomba-westbrook-tickets-2006365128108",
-      "summary": "Practical tools & strategies you can use straight away to control your temper, resolve conflict, for new levels of peace & intimacy at home."
-    },
-    {
       "id": "bd7a11640008b582",
       "kind": "event",
       "title": "Introduction to Integrated Management System Workshop - Toowoomba",
@@ -2643,6 +2696,28 @@
       "summary": "One of our biggest hits of 2026 is back. Kick off your shoes for barefoot bowls, then dinner with new friends at Rink 46."
     },
     {
+      "id": "7b484fc900071710",
+      "kind": "event",
+      "title": "Sunday Strolls in Good Company: Free Park Walk for Over 40s, Toowoomba",
+      "start": "2027-04-18T08:30:00+10:00",
+      "end": "2027-04-18T10:30:00+10:00",
+      "allDay": false,
+      "venue": "Queens Park",
+      "suburb": "East Toowoomba",
+      "address": "Queens Park, Margaret St, East Toowoomba, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/sunday-strolls-in-good-company-free-park-walk-for-over-40s-toowoomba-tickets-2006239704964",
+      "summary": "A relaxed Sunday morning walk around Queens Park, then coffee and chats at Park House. Free, friendly and all welcome."
+    },
+    {
       "id": "3196246f00029136",
       "kind": "event",
       "title": "Open Heavens - Rich in Life!",
@@ -2688,6 +2763,30 @@
       ],
       "source": "humanitix",
       "sourceUrl": "https://events.humanitix.com/toowoomba-qld-starts-at-60-meetup"
+    },
+    {
+      "id": "c96b309600072c9f",
+      "kind": "event",
+      "title": "Tee, Talk and Good Company: Simulator Golf for Over 40s, Toowoomba",
+      "start": "2027-05-08T17:00:00+10:00",
+      "end": "2027-05-08T19:00:00+10:00",
+      "allDay": false,
+      "venue": "X-Golf Toowoomba",
+      "suburb": "Toowoomba City",
+      "address": "X-Golf Toowoomba, 3 Keefe Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "sport"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/tee-talk-and-good-company-simulator-golf-for-over-40s-toowoomba-tickets-2006236119239",
+      "summary": "Swing, laugh and meet new people at X Golf Toowoomba. Simulator golf, club hire and food included. No golf experience needed."
     },
     {
       "id": "9be0c3580005afa1",
@@ -2841,6 +2940,28 @@
       "source": "council",
       "sourceUrl": "https://www.tr.qld.gov.au/Places-and-activities/Things-to-see-and-do/Events-and-special-days/Australian-citizenship-ceremony",
       "summary": "Australian citizenship ceremony. Citizenship ceremony process. Thursday, 17 June - 10am and 2pm"
+    },
+    {
+      "id": "96d0120a00062cb7",
+      "kind": "event",
+      "title": "Roll the Dice in Good Company: Board Games for Over 40s, Toowoomba",
+      "start": "2027-06-20T17:00:00+10:00",
+      "end": "2027-06-20T19:30:00+10:00",
+      "allDay": false,
+      "venue": "The Irish",
+      "suburb": "Toowoomba City",
+      "address": "The Irish, 80 Russell Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/roll-the-dice-in-good-company-board-games-for-over-40s-toowoomba-tickets-2007561940807",
+      "summary": "Pull up a chair at The Irish for a Sunday afternoon of board games, easy chats and new friends. Come solo, tables sorted on arrival."
     },
     {
       "id": "901bd5a1000266a8",
@@ -3138,6 +3259,30 @@
       "source": "library",
       "sourceUrl": "https://www.tr.qld.gov.au/Places-and-activities/Libraries/Library-programs-and-events/First-5-Forever-and-0-5-year-sessions",
       "summary": "First 5 Forever and 0-5 year sessions. Read + Play. Cecil Plains Library: Friday 23 October, 6 November, 20 November, and 4 December, 10am – 10.30am"
+    },
+    {
+      "id": "c2f150ea00074406",
+      "kind": "event",
+      "title": "Axes, Daggers and Good Company: Axe Throwing for Over 40s, Toowoomba",
+      "start": "2027-10-23T15:45:00+10:00",
+      "end": "2027-10-23T20:00:00+10:00",
+      "allDay": false,
+      "venue": "The Axe N Dagger",
+      "suburb": "Toowoomba City",
+      "address": "The Axe N Dagger, 13 Laurel Street, Toowoomba City, QLD, 4350",
+      "price": "Paid",
+      "ageGroups": [
+        "families"
+      ],
+      "communities": [
+        "multicultural"
+      ],
+      "categories": [
+        "sport"
+      ],
+      "source": "eventbrite",
+      "sourceUrl": "https://www.eventbrite.com.au/e/axes-daggers-and-good-company-axe-throwing-for-over-40s-toowoomba-tickets-2007563577703",
+      "summary": "Try something brand new at Axe N Dagger. Axes, daggers, expert coaching and lots of laughs, then optional dinner with new friends."
     },
     {
       "id": "42446a00000bbb83",
