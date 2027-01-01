@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:22:59.188Z",
+  "generatedAt": "2027-01-01T01:23:37.062Z",
   "timezone": "Australia/Brisbane",
   "sources": [
     {
@@ -27,20 +27,20 @@
       "id": "eventbrite",
       "ok": false,
       "parsed": 0,
-      "kept": 63,
+      "kept": 62,
       "error": "Eventbrite HTTP 405",
       "notes": [
-        "Kept 63 earlier listing(s) from this source."
+        "Kept 62 earlier listing(s) from this source."
       ]
     },
     {
       "id": "humanitix",
       "ok": false,
       "parsed": 0,
-      "kept": 46,
+      "kept": 44,
       "error": "Humanitix page had no event data",
       "notes": [
-        "Kept 46 earlier listing(s) from this source."
+        "Kept 44 earlier listing(s) from this source."
       ]
     },
     {
@@ -86,7 +86,7 @@
     {
       "id": "multicultural",
       "ok": true,
-      "parsed": 8,
+      "parsed": 5,
       "kept": 0,
       "error": null,
       "notes": []
@@ -99,35 +99,11 @@
       "error": null,
       "notes": [
         "Facebook and Instagram are not fetched. List those sales through the share form.",
-        "Gumtree not used: robots.txt for https://www.gumtree.com.au returned HTTP 403"
+        "Gumtree HTTP 403; not parsed."
       ]
     }
   ],
   "events": [
-    {
-      "id": "2729400500055bd9",
-      "kind": "event",
-      "title": "WorshipHIM NYE 2026 (Toowoomba)",
-      "start": "2026-12-30T18:00:00+10:00",
-      "end": "2027-01-01T10:00:00+10:00",
-      "allDay": false,
-      "venue": "Toowoomba Showgrounds Caravan Park",
-      "suburb": "Glenvale",
-      "address": "Toowoomba Showgrounds Caravan Park, Glenvale Road, Glenvale, QLD, 4350",
-      "price": "Paid",
-      "ageGroups": [
-        "families"
-      ],
-      "communities": [
-        "multicultural"
-      ],
-      "categories": [
-        "faith"
-      ],
-      "source": "eventbrite",
-      "sourceUrl": "https://www.eventbrite.com.au/e/worshiphim-nye-2026-toowoomba-tickets-2003224258683",
-      "summary": "Join us as we gather to worship, pray, and celebrate the coming of 2027 together in the beautiful town of Toowoomba."
-    },
     {
       "id": "9f8ae63e00058586",
       "kind": "event",
@@ -1601,10 +1577,7 @@
       ],
       "source": "meetup",
       "sourceUrl": "https://www.meetup.com/gold-coast-meetup-and-explore-the-community-meetup-group/events/317788000/",
-      "summary": "NOA - Matcha, Coffee & Art – Gold Coast",
-      "alsoFrom": [
-        "humanitix"
-      ]
+      "summary": "NOA - Matcha, Coffee & Art – Gold Coast"
     },
     {
       "id": "2142408800058535",
@@ -1630,10 +1603,7 @@
       ],
       "source": "meetup",
       "sourceUrl": "https://www.meetup.com/gold-coast-meetup-and-explore-the-community-meetup-group/events/317788001/",
-      "summary": "NOA - Matcha, Coffee & Art – Gold Coast",
-      "alsoFrom": [
-        "humanitix"
-      ]
+      "summary": "NOA - Matcha, Coffee & Art – Gold Coast"
     },
     {
       "id": "d7ff95e800044113",
